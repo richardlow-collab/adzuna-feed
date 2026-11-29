@@ -9084,75 +9084,6 @@
     <date><![CDATA[2026-11-25T19:43:22.760Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
-    <title><![CDATA[Senior AI Engineer]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b07382df97554ba59b6f5f0]]></id>
     <title><![CDATA[Technical Lead- Application Development]]></title>
     <description><![CDATA[<h3>What you will do</h3>
@@ -18984,20 +18915,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-23T18:40:51.954Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b0487243a79ac87f0e97b91]]></id>
-    <title><![CDATA[Data Center Technician]]></title>
-    <description><![CDATA[<p>Contributes to issue tracking through escalations, asking questions, and seeking guidance on timely resolution of issues from more experienced technicians. Participates in daily safety briefings, completes required training aligned to the role and workload including safety training, complies with safety procedures (e.g., equipment use, lifting, electrical hazards, ladder/rolling stair use). Completes assigned tickets efficiently and in alignment with Key Performance Indicators (KPIs) while meeting established Service Level Agreements (SLAs) with guidance from other technicians. Complies with security and data management procedures and policies with guidance from other technicians and completes the required security training. Maintains a strong client focus to understand the impact of their work when completing tickets and assigned tasks. Contributes to a positive and effective team environment by sharing information with others, contributing to regular team meetings, asking questions, and staying apprised of the status of others' work. Has pride and a sense of accountability for the service quality, completeness, and ownership of the data center facilities. Embodies our culture and values. Completed High/Secondary School, GED, an apprenticeship/vocational qualification, or equivalent experience and basic knowledge of computer hardware and components. Ability to work shifts, including shift assignments during non-standard business hours that may include evening, nighttime, weekends, and/or holidays These requirements include, but are not limited to the following specialized security screenings: 1+ years' experience supporting IT equipment or related technology. Applicable certifications: CompTIA (A+, Server+, Network+), Basic Structure Cabling (BSC).</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b0487243a79ac87f0e97b91?src=adzuna]]></url>
-    <location><![CDATA[Pune, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-23T18:34:12.906Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b04852ca97bf0afbc1af00e]]></id>
@@ -35262,75 +35179,6 @@
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
-    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6afb68a8c442b427d9e81c37]]></id>
     <title><![CDATA[Senior System Engineer]]></title>
     <description><![CDATA[<p>Singapore, Singapore</p>
@@ -36567,190 +36415,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T19:25:17.862Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb55974277856cc9f201cd]]></id>
-    <title><![CDATA[Lead Engineer- Data Center Power distribution]]></title>
-    <description><![CDATA[<h3>Dear Aspirant!</h3>
-<p><b>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</b></p>
-<h3>We are looking for: Lead Electrical Engineer - Data Center Power Distribution</h3>
-<h3>You’ll make an impact by</h3>
-<h3>AI Strategy and Architecture.</h3>
-<ul>
-<li>Creating basic designs and supervising detailed designs in the field of low and medium voltage distributors, E-houses and busduct systems.</li>
-<li>Understanding technical requirements from specifications and converting them into appropriate basic designs.</li>
-<li>Reviewing technical basic and detail designs.</li>
-<li>Ensuring that installations are designed and delivered in accordance with the specified requirements.</li>
-<li>Planning project work and preparing progress reports.</li>
-<li>Managing and supervising fellow engineers for detail engineering.</li>
-<li>Proactively liaising with the client and the sales and quotation team.</li>
-<li>Maintaining financial status and preparing additional work quotations.</li>
-<li>Organising and attending factory tests (FAT) with the customer.</li>
-<li>Managing any sub-suppliers and Siemens factories.</li>
-<li>Initiating and developing improvement proposals.</li>
-</ul>
-<h3>Use your skills to move the world forward!</h3>
-<ul>
-<li>Degree in electrical engineering (Bachelor or Master level).</li>
-<li>8+ years' work experience as a (lead) engineer.</li>
-<li>Knowledge of low-voltage electrical distribution boards, distribution boards, transformers and electrical protective devices.</li>
-<li>You are creative and able to communicate ideas and inspire/motivate people.</li>
-<li>Accurate, critical and have broad technical knowledge and interest.</li>
-<li>Flexible working attitude, practical and result oriented.</li>
-<li>Stress-resistant and able to act within a pressured environment.</li>
-<li>Excellent knowledge of the English language, both written and spoken.</li>
-</ul>
-<h3>Create a better #TomorrowWithUs!</h3>
-<p>This role is based in Chennai, where you’ll get the chance to work with teams impacting entire cities, countries - and the shape of things to come.</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.**</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb55974277856cc9f201cd?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>23</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T19:12:23.544Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb5596862a60ba0516cb82]]></id>
-    <title><![CDATA[Project Planner and Scheduler- Data Centers APAC]]></title>
-    <description><![CDATA[<h3>Dear Aspirant!</h3>
-<p><b>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</b></p>
-<h3>We are looking for: Project Planner and Scheduler- Data Centers APAC</h3>
-<h3>You’ll make an impact by</h3>
-<h3>AI Strategy and Architecture.</h3>
-<ul>
-<li>Supporting project managers to plan projects during the execution phase by translating the scope and converting it into a Schedule with the needed resourcing plan</li>
-<li>Create project schedules that outline milestones, tasks, timelines, critical path and resources for all projects</li>
-<li>Collaborate with relevant functions to accurately forecast the resources needed for each project</li>
-<li>Create project scenarios, Identify and communicate potential risks and support the development of mitigation strategies</li>
-<li>Continuously support Project Managers / Support teams to help them maintain project schedules throughout the execution phase</li>
-<li>Maintained structured documentation and progress tracking to support smooth execution in a fast‑changing, high‑pressure environment.</li>
-<li>Responsible for monitoring schedules, S-curves &amp; histogram, which helps facilitate Management and project management team to review and track progress to ensure that projects are completed efficiently and within established timelines</li>
-<li>Develop and continuously improve planning processes, approaches, and tools.</li>
-</ul>
-<h3>Use your skills to move the world forward!</h3>
-<ul>
-<li>BTech/ degree in Electrical Engineering or equivalent</li>
-<li>Minimum 5 years’ experience in creating plan, scheduling, monitoring and supporting project planning within Data center, offshore/ construction environment.</li>
-<li>Advanced proficiency with planning software (e.g., Primavera P6, Microsoft Project, Planview,).</li>
-<li>Certification in Primavera P6 Project Management (preferred)</li>
-<li>Advanced excel skills.</li>
-<li>Power BI skills is a plus</li>
-<li>Knowledge of planning methodologies, project management and sales processes.</li>
-<li>Basic understanding of engineering, procurement, manufacturing, and construction work processes.</li>
-<li>Professional verbal and written communication skills for effective cross-functional collaboration and reporting.</li>
-<li>Analytical thinking and attention to detail.</li>
-<li>A positive and enthusiastic attitude.</li>
-</ul>
-<h3>Create a better #TomorrowWithUs!</h3>
-<p>This role is based in Chennai, where you’ll get the chance to work with teams impacting entire cities, countries - and the shape of things to come.</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.**</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb5596862a60ba0516cb82?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T19:12:22.928Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb55969fb0cfd336abdc99]]></id>
-    <title><![CDATA[Lead Engineer - Data center power distribution]]></title>
-    <description><![CDATA[<h3>Dear Aspirant!</h3>
-<p><b>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</b></p>
-<h3>We are looking for: Lead Electrical Engineer - Data Center Power Distribution</h3>
-<h3>You’ll make an impact by</h3>
-<h3>AI Strategy and Architecture.</h3>
-<ul>
-<li>Creating basic designs and supervising detailed designs in the field of low and medium voltage distributors, E-houses and busduct systems.</li>
-<li>Understanding technical requirements from specifications and converting them into appropriate basic designs.</li>
-<li>Reviewing technical basic and detail designs.</li>
-<li>Ensuring that installations are designed and delivered in accordance with the specified requirements.</li>
-<li>Planning project work and preparing progress reports.</li>
-<li>Managing and supervising fellow engineers for detail engineering.</li>
-<li>Proactively liaising with the client and the sales and quotation team.</li>
-<li>Maintaining financial status and preparing additional work quotations.</li>
-<li>Organising and attending factory tests (FAT) with the customer.</li>
-<li>Managing any sub-suppliers and Siemens factories.</li>
-<li>Initiating and developing improvement proposals.</li>
-</ul>
-<h3>Use your skills to move the world forward!</h3>
-<ul>
-<li>Degree in electrical engineering (Bachelor or Master level).</li>
-<li>8+ years' work experience as a (lead) engineer.</li>
-<li>Knowledge of low-voltage electrical distribution boards, distribution boards, transformers and electrical protective devices.</li>
-<li>You are creative and able to communicate ideas and inspire/motivate people.</li>
-<li>Accurate, critical and have broad technical knowledge and interest.</li>
-<li>Flexible working attitude, practical and result oriented.</li>
-<li>Stress-resistant and able to act within a pressured environment.</li>
-<li>Excellent knowledge of the English language, both written and spoken.</li>
-</ul>
-<h3>Create a better #TomorrowWithUs!</h3>
-<p>This role is based in Chennai, where you’ll get the chance to work with teams impacting entire cities, countries - and the shape of things to come.</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.**</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb55969fb0cfd336abdc99?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>23</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T19:12:22.023Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb5594cd76feee2ad6339a]]></id>
-    <title><![CDATA[Lead Engineer- Data Center Power Distribution]]></title>
-    <description><![CDATA[<h3>Dear Aspirant!</h3>
-<p><b>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</b></p>
-<h3>We are looking for: Lead Electrical Engineer - Data Center Power Distribution</h3>
-<h3>You’ll make an impact by</h3>
-<h3>AI Strategy and Architecture.</h3>
-<ul>
-<li>Creating basic designs and supervising detailed designs in the field of low and medium voltage distributors, E-houses and busduct systems.</li>
-<li>Understanding technical requirements from specifications and converting them into appropriate basic designs.</li>
-<li>Reviewing technical basic and detail designs.</li>
-<li>Ensuring that installations are designed and delivered in accordance with the specified requirements.</li>
-<li>Planning project work and preparing progress reports.</li>
-<li>Managing and supervising fellow engineers for detail engineering.</li>
-<li>Proactively liaising with the client and the sales and quotation team.</li>
-<li>Maintaining financial status and preparing additional work quotations.</li>
-<li>Organising and attending factory tests (FAT) with the customer.</li>
-<li>Managing any sub-suppliers and Siemens factories.</li>
-<li>Initiating and developing improvement proposals.</li>
-</ul>
-<h3>Use your skills to move the world forward!</h3>
-<ul>
-<li>Degree in electrical engineering (Bachelor or Master level).</li>
-<li>8+ years' work experience as a (lead) engineer.</li>
-<li>Knowledge of low-voltage electrical distribution boards, distribution boards, transformers and electrical protective devices.</li>
-<li>You are creative and able to communicate ideas and inspire/motivate people.</li>
-<li>Accurate, critical and have broad technical knowledge and interest.</li>
-<li>Flexible working attitude, practical and result oriented.</li>
-<li>Stress-resistant and able to act within a pressured environment.</li>
-<li>Excellent knowledge of the English language, both written and spoken.</li>
-</ul>
-<h3>Create a better #TomorrowWithUs!</h3>
-<p>This role is based in Chennai, where you’ll get the chance to work with teams impacting entire cities, countries - and the shape of things to come.</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.**</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb5594cd76feee2ad6339a?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>23</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T19:12:20.967Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb515f69df2be9f273bc4e]]></id>
@@ -138082,45 +137746,6 @@
     <date><![CDATA[2026-09-23T18:42:36.449Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6ab41d9b8c73734df121c24b]]></id>
-    <title><![CDATA[Senior Executive - Service Revenue]]></title>
-    <description><![CDATA[<p>As the Senior Executive - Service Revenue, you will play a vital role in developing and executing strategies to maximize revenue from our AMC offerings. Your expertise will be instrumental in identifying new business opportunities, negotiating contracts, and ensuring customer satisfaction. This role offers a unique opportunity to contribute to the company's growth and success in the electrical and digital systems industry.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Develop and implement revenue-generating strategies for AMC products and services.</li>
-<li>Conduct market research and analysis to identify potential customers and industry trends.</li>
-<li>Build and maintain strong relationships with existing and prospective clients.</li>
-<li>Negotiate and close deals, ensuring profitable sales and contract terms.</li>
-<li>Monitor and analyze sales performance, identifying areas for improvement.</li>
-<li>Collaborate with the marketing team to create effective sales campaigns.</li>
-<li>Provide excellent customer service and support throughout the sales process.</li>
-<li>Stay updated with industry developments and competitor activities.</li>
-<li>Prepare sales reports and present findings to the management team.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>A minimum of 2 years of experience in a similar sales or business development role.</li>
-<li>Any relevant undergraduate degree, preferably in business, marketing, or a related field.</li>
-<li>Proven track record of successful sales and revenue generation.</li>
-<li>Excellent communication and negotiation skills.</li>
-<li>Strong analytical abilities and attention to detail.</li>
-<li>Ability to work independently and manage multiple projects.</li>
-<li>Proficiency in using CRM systems and sales tools.</li>
-<li>Knowledge of the electrical and digital systems industry is an advantage.</li>
-<li>Strong problem-solving and conflict resolution skills.</li>
-<li>A results-driven and customer-centric approach to work.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ab41d9b8c73734df121c24b?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-23T18:42:35.127Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6ab41d973e2c0106e597f4eb]]></id>
     <title><![CDATA[Territory Manager - Sales (Trade)]]></title>
     <description><![CDATA[<p>As a Territory Manager for IN - NOVATEUR ELECTRICAL &amp; DIGITAL SYSTEMS PRIVATE LIMITED (NEDS), you will play a crucial role in our L7 - IN - LEGRAND - Trade Sales department. Your primary objective is to boost sales, expand our distribution network, and foster long-lasting customer relationships within your assigned territory. This role is pivotal in executing our market coverage and sales strategies to meet and exceed our sales targets.</p>
@@ -138157,46 +137782,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-23T18:42:31.624Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6ab41d9649925d35a516b526]]></id>
-    <title><![CDATA[Sr. Executive - Sales]]></title>
-    <description><![CDATA[<p>As a Sr. Executive - Sales, you will play a crucial role in expanding our client base and achieving sales targets. Your commercial acumen and industry knowledge will be key in identifying new business opportunities and onboard new Original Equipment Manufacturers (OEMs) and panel builders. You will act as a trusted advisor, offering technical consultation and ensuring customer satisfaction.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Identify and onboard new OEMs and panel builders specializing in power products.</li>
-<li>Generate leads through market research, industry events, and networking.</li>
-<li>Build and maintain strong relationships with existing clients to ensure repeat business.</li>
-<li>Address customer queries and concerns promptly, acting as the primary point of contact.</li>
-<li>Develop and execute sales strategies tailored to the power product industry.</li>
-<li>Achieve sales targets and drive revenue growth through strategic partnerships.</li>
-<li>Offer technical expertise and provide product demonstrations and training.</li>
-<li>Lead pricing and contract negotiations to secure profitable deals.</li>
-<li>Customize proposals based on client requirements and project specifications.</li>
-<li>Stay updated on industry trends and competitors, analyzing market needs.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's degree in Business, Sales, or a related field.</li>
-<li>Minimum 5 years of experience in sales, preferably in the power product industry.</li>
-<li>Strong commercial acumen with a proven track record of achieving sales targets.</li>
-<li>Excellent communication and interpersonal skills, with the ability to build relationships.</li>
-<li>Proficiency in market research and lead generation techniques.</li>
-<li>Ability to work independently and manage multiple projects simultaneously.</li>
-<li>Strong negotiation and contract management skills.</li>
-<li>Knowledge of power products and their applications is an advantage.</li>
-<li>Familiarity with CRM systems and sales reporting tools.</li>
-<li>A proactive and results-driven approach to work.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ab41d9649925d35a516b526?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-23T18:42:30.702Z]]></date>
   </job>
   <job>
     <id><![CDATA[6ab41639f33035aeadc1c1b7]]></id>
@@ -222650,5 +222235,735 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-04T18:38:31.602Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1027e54d1ecb38ed123e]]></id>
+    <title><![CDATA[Engineering Manager: Chiller Product Development]]></title>
+    <description><![CDATA[<h3>Engineering Manager: Chiller Product Development, Pune</h3>
+<p>Johnson Controls delivers solutions that support smart, healthy, and sustainable buildings. In this role, you will help shape chiller product development with a focus on performance, reliability, manufacturability, and customer value.</p>
+<p>You will lead a team working at the intersection of mechanical design, validation, and production readiness, contributing to product improvements and new product introduction in a fast-moving engineering environment.</p>
+<h3>Role Overview</h3>
+<p>As Engineering Manager: Chiller Product Development, you will lead mechanical and design engineering activities for industrial refrigeration and chiller products. You will own key parts of the product development lifecycle, guide technical decisions, and partner closely with cross-functional teams to bring robust, cost-effective, and compliant solutions to market.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Lead and develop a team of mechanical and design engineers supporting chiller product development.</li>
+<li>Own the end-to-end development process from concept, design, prototyping, and testing through production release.</li>
+<li>Prepare and review 3D models, engineering drawings, fabrication drawings, BOMs, and supporting technical documentation.</li>
+<li>Generate and review pressure vessel and heat exchanger drawings and specifications to meet order and product requirements.</li>
+<li>Collaborate with manufacturing, quality, supply chain, procurement, marketing, and customer-facing teams to align engineering output with business needs.</li>
+<li>Drive product improvements that enhance performance, cost-effectiveness, reliability, and manufacturability.</li>
+<li>Support validation activities, design reviews, and engineering changes for new and existing products.</li>
+<li>Evaluate technologies, materials, and design approaches that strengthen product competitiveness.</li>
+<li>Support field and service teams with technical expertise and issue resolution when needed.</li>
+<li>Mentor team members and build engineering capability through coaching, review, and feedback.</li>
+</ul>
+<h3>How You Will Do It</h3>
+<ul>
+<li>You will take ownership of outcomes with accountability, safety, and integrity, ensuring engineering decisions are practical, traceable, and aligned to quality expectations.</li>
+<li>You will stay close to the work by engaging with design, manufacturing, and service teams early, so issues are identified and removed before they affect customers.</li>
+<li>You will use structured product development methods such as stage-gate thinking, DFMEA, and DVP&amp;R to keep programs disciplined and well controlled.</li>
+<li>You will encourage clear feedback, root-cause problem solving, and continuous improvement across product design, testing, and release activities.</li>
+<li>You will win as one team by collaborating across functions, building trust with stakeholders, and valuing diverse technical perspectives.</li>
+<li>You will keep documentation current and precise, including drawings, specifications, change records, and engineering deliverables.</li>
+<li>You will balance technical depth with practical execution, ensuring designs are ready for production and supportable in the field.</li>
+</ul>
+<h3>Qualifications</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Mechanical Engineering.</li>
+<li>10&amp;#43; years of experience in industrial refrigeration or chiller product design and development.</li>
+<li>At least 3 years of experience in a leadership or managerial role.</li>
+<li>Strong knowledge of thermodynamics, heat transfer, and refrigeration cycles.</li>
+<li>Proficiency in CAD tools such as AutoCAD and Creo.</li>
+<li>Experience with product development processes including DFMEA, DVP&amp;R, and stage-gate methodologies.</li>
+<li>Experience creating and reviewing engineering drawings, BOMs, and technical documentation.</li>
+<li>Excellent communication, project management, and team leadership skills.</li>
+</ul>
+<h3>Nice to Have</h3>
+<ul>
+<li>Experience with ASHRAE, ISO, PED, ASME, or API requirements in product development or compliance work.</li>
+<li>Exposure to pressure vessel and heat exchanger design for industrial refrigeration applications.</li>
+<li>Experience supporting manufacturing, procurement, or field issue resolution in a product development environment.</li>
+<li>Familiarity with continuous improvement practices in an engineering or manufacturing setting.</li>
+</ul>
+<h3>Why Join Us</h3>
+<p>Join a collaborative team where your engineering leadership can directly influence product performance, reliability, and customer outcomes. You will have the opportunity to work across disciplines, support meaningful product improvements, and contribute to a culture that values safety, development, and practical innovation.</p>
+<p>If you are ready to lead chiller product development and make an impact, we invite you to apply.</p>
+<p>Regenerate job description</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1027e54d1ecb38ed123e?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:31.416Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1026e0d35829405c4f97]]></id>
+    <title><![CDATA[Technical Lead I]]></title>
+    <description><![CDATA[<p><b>Technical Lead - Water Cooled Product</b></p>
+<p><b>A.</b> <b>MAJOR</b><b> RESPONSIBILITIES:</b></p>
+<p>Based on the long-term plan of product development, establish, and develop water Cooled Chiller product development technical team, and constantly improve the technical ability Work with the Engineering Manager to set the annual work goals and supervise the implementation Assist Water Cooled product management department to make water Cooled product development plan and roadmap, and implement them Organize the Department to carry out Water Cooled product development and innovation according to the requirements of JCI process, coordinate the progress and resources of Water-Cooled product development projects, and timely introduce and develop new products to meet the market needs Lead or participate in global Water-Cooled product development and improvement projects and activities, coordinate project schedule and resources, Responsible for technical review of non-standard contract design, detailed design of non-standard order, timely delivery of technical documents related to Water Cooled Chiller Do a good job in communication, coordination and cooperation with relevant departments, analyze the opportunities of products in production and use, organize CI, CR, VAVE for products Provide technical support for manufacturing and maintenance service, provide technical documents related to products in time, coordinate and solve technical problems of products Abide by the company's ethics policy, company system, policy and process, and comply with the quality requirements related to the position Advocate the construction of corporate culture in the Department Implement the company's safety, environmental protection and health management regulations; Identify and rectify the environmental factors and hazards of the post, and remember the major risks and important environmental factors of the company; Effective implementation of the company's safety, environmental protection and health management objectives and management programs Complete the task temporarily assigned by the superior.</p>
+<p><b>B</b><b>. REQUIREMENT PROFILE: </b> <b>Qualifications: education background, work experience, ability and skills</b></p>
+<p>1.Education background: Bachelor’s degree or above</p>
+<ul>
+<li>Working experience: more than 8 years’ experience in Water Cooled Chiller Design and Development</li>
+</ul>
+<p>3.Abilities and skills:</p>
+<p> - Familiar with related product technical knowledge, at least five years of Water conditioning and refrigeration system development experience;</p>
+<p> - Familiar with all kinds of domestic and international technical standards of related products;</p>
+<p> - Good written and oral communication skills, as well as the ability to make full use of various resources;</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1026e0d35829405c4f97?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:30.959Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1026e23418c259270600]]></id>
+    <title><![CDATA[OTC Functional Analyst]]></title>
+    <description><![CDATA[<h3>OTC Functional Analyst</h3>
+<p>At Johnson Controls, you will help support the systems and processes that enable customers to move from order to cash with accuracy, speed, and confidence. You will work with cross-functional teams to improve business performance, strengthen operational reliability, and support the day-to-day flow of Oracle Fusion OTC processes.</p>
+<h3>Role Overview</h3>
+<p>As an OTC Functional Analyst, you will support and improve Order-to-Cash processes across areas such as order management, invoicing, receipts, customer master data, and month-end activities. This role is well suited for a professional with 4-6 years of experience who enjoys solving business problems, working closely with stakeholders, and turning functional requirements into effective system support and process improvements.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Support Oracle Fusion Order-to-Cash processes and contribute to stable, efficient business operations.</li>
+<li>Analyze functional requirements and help translate them into practical system solutions and process enhancements.</li>
+<li>Work with business and technical teams to support order management, invoicing, customer receipts, and related OTC activities.</li>
+<li>Assist with issue resolution, root cause analysis, and post-go-live support for business-critical processes.</li>
+<li>Support month-end close activities for OTC-related subledger processes, including reconciliation and documentation support.</li>
+<li>Partner with stakeholders to improve process reliability, data quality, and end-user experience.</li>
+<li>Contribute to testing, validation, and change support for system updates and process changes.</li>
+<li>Document functional flows, business rules, and support activities clearly and consistently.</li>
+</ul>
+<h3>How You Will Do It</h3>
+<ul>
+<li>You will stay close to the business process, listen carefully to user needs, and remove friction where it affects customers or operations.</li>
+<li>You will own your work with accountability, accuracy, safety-minded thinking, and integrity in every step.</li>
+<li>You will use a continuous-improvement mindset, asking questions, challenging gaps, and helping the team solve problems early.</li>
+<li>You will collaborate openly across business and technology teams, building trust and aligning different perspectives toward one outcome.</li>
+<li>You will support structured issue handling, clear documentation, and disciplined follow-through from analysis through resolution.</li>
+<li>You will contribute to reliable delivery by working methodically through testing, validation, and operational support activities.</li>
+</ul>
+<h3>Qualifications</h3>
+<ul>
+<li>Bachelor’s degree in Information Technology, Business Administration, Finance, or a related field.</li>
+<li>4-6 years of experience in an OTC functional analyst, business analyst, or similar role.</li>
+<li>Strong understanding of Order-to-Cash processes and their impact across the business.</li>
+<li>Experience supporting Oracle Fusion OTC processes, including order management, invoicing, receipts, or related finance activities.</li>
+<li>Ability to analyze business requirements, identify process gaps, and support functional solutions.</li>
+<li>Experience working with customer master data and month-end close activities.</li>
+<li>Strong communication skills with the ability to work across business and technical teams.</li>
+<li>Solid problem-solving skills, attention to detail, and a structured approach to documentation and follow-up.</li>
+</ul>
+<h3>Nice to Have</h3>
+<ul>
+<li>Hands-on exposure to Oracle Fusion Financials AR or Oracle Fusion Order Management.</li>
+<li>Experience with invoice processing, receipt handling, or AR subledger support.</li>
+<li>Familiarity with DevOps or Agile ways of working.</li>
+<li>Experience supporting testing cycles, change requests, or post-go-live operational support.</li>
+</ul>
+<h3>Why Join Us</h3>
+<p>You will be part of a team that values practical problem-solving, customer impact, and continuous improvement. At Johnson Controls, your ideas and collaboration can help strengthen the processes that keep business moving and customers supported.</p>
+<p>If you are ready to bring your OTC expertise to a role where your work can make a real difference, we encourage you to apply.</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1026e23418c259270600?src=adzuna]]></url>
+    <location><![CDATA[Bangalore, Karnataka]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>1</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:30.472Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b0d59868f496098b13250]]></id>
+    <title><![CDATA[Manager, Project Engineering]]></title>
+    <description><![CDATA[<p>This role is responsible for the execution and delivery of projects, overseeing project planning, site operations, resource coordination, financial control, risk management, and team leadership to ensure safe, quality, and profitable project outcomes.</p>
+<p><b>Project Management</b>:</p>
+<ul>
+<li>Lead and manage multiple projects simultaneously in a timely manner including budgeting and end to end execution from sales handover to delivery.</li>
+<li>Plan and allocate resources for end-to-end project execution, including defining project scope, setting objectives and milestones for deliverables.</li>
+<li>Proactively assess the project milestones and develop counter measures / solutions to mitigate any risks for achieving the deliverables or resolve site issues and ensure compliance with specifications.</li>
+<li>Drive continuous improvement in project delivery, resource utilization, and operational efficiency.</li>
+<li>Maintain high standards of quality control by conducting site inspections to identify and mitigate potential project risks and issues proactively, ensuring minimal impact on project timelines, quality, and sales forecast.</li>
+<li>Conduct regular safety assessments and ensure compliance with safety standards throughout the project lifecycle.</li>
+</ul>
+<p><b>Team Leadership</b>: Manage a team of 7 project engineers to deliver project excellence and oversee their performance appraisals and developing project leadership capability.</p>
+<p><b>Design and Engineering</b>: Drive both design and engineering activities in accordance with contractual commitments and deliverables.</p>
+<p><b>Financial Control</b>:</p>
+<ul>
+<li>Monitor and report project, margin, cash flow, forecasting and manage costs control to meet project requirements.</li>
+<li>Lead contract administration, variable orders, claims, and commercial risk management.</li>
+<li>Ensure project delivery aligns with the sales forecast.</li>
+<li>Ensure project billing and payment activities remain on track.</li>
+</ul>
+<p><b>Communication</b>:</p>
+<ul>
+<li>Establish strong relationships with clients, stakeholders, external vendors and subcontractors to ensure smooth project execution.</li>
+<li>Communicate project milestones, timelines, and deliverables in a timely fashion to stakeholders.</li>
+</ul>
+<p><b>Cross-Collaboration</b>:</p>
+<ul>
+<li>Lead project engineers to ensure proper handover to service maintenance team upon completion for DLP commencement.</li>
+<li>- <b>Minimum Requirements</b></li>
+<li>Practical knowledge in leading and managing the execution of processes, projects and tactics</li>
+<li>Broad HVAC knowledge and skills within a specific technical or professional discipline</li>
+<li>University Degree or equivalent experience and a minimum of 5 years prior relevant experience</li>
+</ul>
+<p><b>Carrier is An Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or veteran status, age or any other federally protected class.</b></p>
+<p><b>Job Applicant's Privacy Notice:</b></p>
+<p>Click on this [link](https://www.corporate.carrier.com/legal/privacy-notice-job-applicant/) to read the Job Applicant's Privacy Notice</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b0d59868f496098b13250?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Carrier]]></company>
+    <category>12</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:26:33.589Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b0c511126f7aed639d282]]></id>
+    <title><![CDATA[Senior Engineer, Systems - Datacenter]]></title>
+    <description><![CDATA[<p>Location: Sydney, New South Wales, Australia</p>
+<p>In our ‘always on’ world, we believe it’s essential to have a genuine connection with the work you do.</p>
+<p>Systems Engineer is to provide technical assistance in the following areas, develop and review high level design, solution positioning, Product Selection and provide technical support to conduct product demos, proof of concept set ups as well as training and workshops and other thought leadership activities.</p>
+<p><b>You will Make an Impact by:</b></p>
+<ul>
+<li>Provide product and technical support to external and internal customers as contributing team member</li>
+<li>Provide pre-sales technical support for development and implementation of complex products/applications/solutions for CommScope product lines, to include modification of product application to meet customer network configuration</li>
+<li>Provide technical assistance through sales presentations, product demonstrations, installation, and maintenance of CommScope products</li>
+<li>Provide product and application training to end users, channel partners, and system integrators.</li>
+<li>Provide post-sales technical expertise during installation, implementation, testing, and maintenance of CommScope products</li>
+</ul>
+<p><b>You will Excite us if you Have:</b></p>
+<ul>
+<li>Bachelor degree/Diploma in Electronics, Electrical, Telecommunication, Computer or appropriate field or local equivalent.</li>
+<li>A minimum of 8 years structured cabling system design experience</li>
+<li>Possess current industry technical certification (preferred) (BICSI RCDD, BICSI DCDC, BICSI OSP, FTTH)</li>
+<li>Computer and office skill required (MS Office, Window Unix OS, Web programming and Database, Visio or CAD Drawing)</li>
+<li>Knowledgeable of local building, electrical and data-communication codes and regulations (e.g. NEC, CSA, IBC)</li>
+<li>Knowledgeable of local structured cabling standards (e.g. ANSI/TIA 568 series, ISO 11801 series, ANSI/TIA-942-B)</li>
+<li>Working knowledge of Data Center functional areas (MDA, HDA, EDA, ZDA, EF) and familiar with data center industry trends</li>
+<li>Subject matter expert in many Cabling Solution and product ranges across assigned CommScope Concentration(s)</li>
+<li>Knowledge in telecommunication TCP/IP, networking</li>
+<li>Ability to influence, train, and mentor channel partners and system integration partners</li>
+<li>Deal closing skills to assist sales force Influence outcome of a tender response technically through product expertise combined with strategic thinking in commercial landscape</li>
+<li>Ability to create and deliver sales and training presentations with confidence and customer-facing skill</li>
+<li>Excellent verbal and written communication skills</li>
+<li>Strong interpersonal skills including the ability to establish and maintain relationships</li>
+<li>Test procedure and field test equipment for copper and fiber knowledge require</li>
+<li>Excellent problem-solving skills are important in this role drive for results in addressing customer challenges important</li>
+<li>Project management experience required</li>
+<li>Possess vehicle and driving license</li>
+</ul>
+<p>Why CommScope:</p>
+<p>CommScope is on a quest to deliver connectivity that empowers how we live, work, and learn.Our employees push the boundaries of communications technology that enables game-changing discoveries like 5G, the Internet of Things, and gigabit speeds for everyone, everywhere.With our unmatched expertise in copper, fiber, and wireless infrastructure, our global clients rely on us to outperform today and be ready for the needs of tomorrow.</p>
+<p>If you want to grow your career alongside bright, passionate, and caring people who strive to create what's next…..come connect to your future at CommScope.</p>
+<p>CommScope is an Equal Opportunity Employer (EEO), including people with disabilities and veterans. If you are seeking an accommodation for the application or interview process, please contact us to submit your request at talentacquisition@commscope.com. You can also learn more about CommScope’s accommodation process and EEO policy at[https://jobs.commscope.com/eeo](https://jobs.commscope.com/eeo)</p>
+<p><b>Learn more about how we're on a quest to connect the future and build what's next.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b0c511126f7aed639d282?src=adzuna]]></url>
+    <location><![CDATA[Sydney, New South Wales]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[CommScope]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:22:09.523Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b09c6bae8727075a96255]]></id>
+    <title><![CDATA[Senior Software Engineer (Java Full Stack Developer), Bangalore]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
+<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
+<p><b>About Caterpillar</b></p>
+<p>Caterpillar Inc. is the world’s leading manufacturer of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives.</p>
+<p>For nearly 100 years, we’ve been helping customers build a better, more sustainable world and are committed and contributing to a reduced-carbon future. Our innovative products and services, backed by our global dealer network, provide exceptional value that helps customers succeed.</p>
+<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
+<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
+<h3>Job Summary</h3>
+<p>We are seeking a highly skilled and motivated <b>Senior Software Engineer – Java Full Stack Developer</b> to join <b>App Services for DT&amp;D GCIO – Cat IT Division </b>team. The successful candidate will be responsible for designing, developing, and maintaining robust and scalable applications. Experience in Manufacturing or Supply Chain domains is a strong advantage.</p>
+<p>The preference for this role is to be based out of <b>Bangalore – Caterpillar PSN</b></p>
+<p><b>This position requires candidate to work a 5-day -a -week schedule.</b></p>
+<p><b>Shift Timing : 01:00-10:00PM IST</b></p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Design, develop, and maintain full stack Java applications, including both frontend and backend components.</li>
+<li>Cross collaboration with different teams to enhance applications from legacy components to latest updated frameworks/architectures and design patterns.</li>
+<li>Ensure the scalability, performance, and reliability of applications.</li>
+<li>Manage applications source code with Continuous Integration/Continuous Deployment (CI/CD) pipelines.</li>
+<li>Adhere to security directives and enable security concepts in application lifecycle, vulnerability remediation processes and minimize overall risk for the enterprise solutions.</li>
+<li>Competent to perform all programming, project management, and development assignments without close supervision.</li>
+<li>Works directly on complex application/technical problem identification and resolution, including responding to off-shift and weekend support calls.</li>
+<li>Participate in code reviews, testing, and debugging to maintain code quality.</li>
+<li>Support and enhance existing applications.</li>
+<li>Contribute to architectural decisions and technology selection.</li>
+<li>Document software designs, processes, and implementation details.</li>
+<li>Stay current with emerging technologies and industry trends.</li>
+</ul>
+<h3>Required Qualifications</h3>
+<ul>
+<li>Bachelor’s degree in computer science, Information Technology, or a related field.</li>
+<li>Experience with design, analysis, programming, integration, debugging, testing, and implementation activities to deliver software solutions to business.</li>
+<li>Proven experience in Java development for both frontend and backend systems.</li>
+<li>Strong experience with Angular.</li>
+<li>Experience with Spring boot, Hibernate, and other Java frameworks.</li>
+<li>Knowledge of RESTful APIs and microservices architecture.</li>
+<li>Familiarity with relational databases and SQL.</li>
+<li>Experience with architecture and design of large-scale systems with focus on performance, scalability, high-availability, reliability, and fault tolerance.</li>
+<li>Experience using AI tools like Microsoft Copilot for software development and testing. Understanding and experience in using AI/GenAI for automation.</li>
+<li>Experience with security concepts implementation in application development and deployment on Cloud platforms such as AWS.</li>
+<li>Experience with vulnerability remediation and ability to automate security measures in application development.</li>
+<li>Excellent problem-solving and analytical skills.</li>
+<li>Strong communication and collaboration abilities.</li>
+<li>Knowledge of cloud platforms such as AWS or Azure.</li>
+</ul>
+<h3>Preferred Skills</h3>
+<ul>
+<li>Experience working in Manufacturing or Supply Chain domains.</li>
+<li>Understanding of DevOps practices and CI/CD pipelines.</li>
+<li>Exposure to Agile development methodologies.</li>
+<li>Ability to quickly learn and adapt to new technologies.</li>
+<li>Knowledge in AWS Glue, Step Functions, Lambdas, Athena, S3, AWS RDS MySQL, ECR</li>
+<li>Experience with implementing SonarQube, CodeQL, Artifactory/XRay, Fortify tools.</li>
+<li>AWS Certification (e.g., AWS Certified Developer)</li>
+<li>Familiarity with Docker / Kubernetes</li>
+</ul>
+<p>**Skill Descriptors Decision Making and Critical Thinking:** Knowledge of the decision-making process and associated tools and techniques; ability to accurately analyze situations and reach productive decisions based on informed judgment. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Applies an assigned technique for critical thinking in a decision-making process.</li>
+<li>Identifies, obtains, and organizes relevant data and ideas.</li>
+<li>Participates in documenting data, ideas, players, stakeholders, and processes.</li>
+<li>Recognizes, clarifies, and prioritizes concerns.</li>
+<li>Assists in assessing risks, benefits and consideration of alternatives.</li>
+</ul>
+<p><b>Effective Communications:</b> Understanding of effective communication concepts, tools and techniques; ability to effectively transmit, receive, and accurately interpret ideas, information, and needs through the application of appropriate communication behaviors. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Delivers helpful feedback that focuses on behaviors without offending the recipient.</li>
+<li>Listens to feedback without defensiveness and uses it for own communication effectiveness.</li>
+<li>Makes oral presentations and writes reports needed for own work.</li>
+<li>Avoids technical jargon when inappropriate.</li>
+<li>Looks for and considers non-verbal cues from individuals and groups.</li>
+</ul>
+<p><b>Software Development:</b> Knowledge of software development tools and activities; ability to produce software products or systems in line with product requirements. <b>Level Extensive Experience:</b></p>
+<ul>
+<li>Conducts walkthroughs and monitors effectiveness and quality of the development activities.</li>
+<li>Elaborates on multiple-development toolkits for traditional and web-based software.</li>
+<li>Has participated in development of multiple or large software products.</li>
+<li>Contrasts advantages and drawbacks of different development languages and tools.</li>
+<li>Estimates and monitors development costs based on functional and technical requirements.</li>
+<li>Provides consulting on both selection and utilization of developers' workbench tools.</li>
+</ul>
+<p><b>Software Development Life Cycle:</b> Knowledge of software development life cycle; ability to use a structured methodology for delivering and managing new or enhanced software products to the marketplace. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Describes similarities and differences of life cycle for new product development vs. new release.</li>
+<li>Identifies common issues, problems, and considerations for each phase of the life cycle.</li>
+<li>Works with a formal life cycle methodology.</li>
+<li>Explains phases, activities, dependencies, deliverables, and key decision points.</li>
+<li>Interprets product development plans and functional documentation.</li>
+</ul>
+<p><b>Software Integration Engineering:</b> Knowledge of software integration processes and functions; ability to design, develop and maintain interfaces and linkage to alternative platforms and software packages. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Has experience with designing data exchange interfaces to and from software product.</li>
+<li>Describes tools and techniques for extraction, transformation and loading of electronic data.</li>
+<li>Cites examples of common linkage requirements for software products and vendors.</li>
+<li>Works with integrating software into the customer or partner framework and infrastructure.</li>
+<li>Participates in the development of technology interfaces and bridges.</li>
+</ul>
+<p><b>Software Product Design/Architecture:</b> Knowledge of software product design; ability to convert market requirements into the software product design. <b>Level Extensive Experience:</b></p>
+<ul>
+<li>Demonstrates experience with the architecture and design of major or multiple products.</li>
+<li>Describes major software architecture alternatives and considerations.</li>
+<li>Explains design considerations for commercial database systems, operating systems and web.</li>
+<li>Displays experience in estimating the cost of a specific design of a proposed product.</li>
+<li>Facilitates design reviews and walkthroughs.</li>
+<li>Analyzes benefits and drawbacks of specific software designs and architecture.</li>
+</ul>
+<p><b>Software Product Technical Knowledge:</b> Knowledge of technical aspects of a software products; ability to design, configure and integrate technical aspects of software products. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Maintains and utilizes data related to install base configurations and environments.</li>
+<li>Solicits customer feedback; reports and monitors bugs and implementation issues.</li>
+<li>Participates in defining and conducting technical acceptance tests.</li>
+<li>Participates in creating technical requirements for software development and deployment.</li>
+<li>Explains basic environment and product configuration options.</li>
+</ul>
+<p><b>Software Product Testing:</b> Knowledge of software product testing; ability to design, plan, and execute testing strategies and tactics to ensure software product quality and adherence to stated requirements. <b>Level Working Knowledge:</b></p>
+<ul>
+<li>Participates in test readiness reviews, functional, volume, and load testing.</li>
+<li>Describes key features and aspects of a specific testing discipline or methodology.</li>
+<li>Tests software components for compliance with functional requirements and design specifications.</li>
+<li>Explains procedures for documenting test activities and results (e.g. errors, non-conformance, etc.)</li>
+<li>Conducts functional and performance testing on aspects of assigned products.</li>
+</ul>
+<p><b>What you will get:</b></p>
+<ul>
+<li>Work Life Harmony</li>
+<li>Earned and medical leave.</li>
+<li>Relocation assistance</li>
+</ul>
+<p><b>Holistic Development</b></p>
+<ul>
+<li>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</li>
+<li>Career developments opportunities with global prospects</li>
+</ul>
+<p><b>Health and Wellness</b></p>
+<ul>
+<li>Medical coverage -Medical, life and personal accident coverage</li>
+<li>Employee mental wellness assistance program</li>
+</ul>
+<p><b>Financial Wellness</b></p>
+<ul>
+<li>Employee investment plan</li>
+<li>Pay for performance -Annual incentive Bonus plan.</li>
+</ul>
+<p><b>Additional Information:</b></p>
+<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at www.caterpillar.com/careers</p>
+<p>Caterpillar is an Equal Opportunity Employer (EEO)</p>
+<p>EEO/AA Employer. All qualified individuals, including minorities, females, veterans and individuals with disabilities - are encouraged to apply.</p>
+<p>This position requires working onsite five days a week.</p>
+<p>Visa Sponsorship is not available for this position.</p>
+<p><b>Posting Dates:</b></p>
+<p>Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b09c6bae8727075a96255?src=adzuna]]></url>
+    <location><![CDATA[Bangalore, Karnataka]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Caterpillar]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:11:18.696Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b0820469b8aa67a943269]]></id>
+    <title><![CDATA[Lead Engineer]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>The Lead Engineer supports the operations, maintenance, reliability, security, and capacity management of StarHub's Cable Landing Stations and submarine cable facilities. The role coordinates and overssees technical activities involving submarine cable systems, colocation facilities, interconnection services, and supporting infrastructure while ensuring compliance with regulatory, consortium, and operational requirements. The Lead Engineer provides technical guidance, mentors junior engineers, drives continuous improvement initiatives, and coordinates with internal and external stakeholders to maintain high service availability and operational excellence.</p>
+<h3>JOB DESCRIPTION</h3>
+<p>**a. Lead the operations and maintenance of submarine cable systems, cable landing stations, and associated infrastructure. b. Support the implementation and planning of telecommunications system in the StarHub cable landing station. c. Lead fault management, troubleshooting, restoration, and service recovery activities for submarine cable systems and CLS facilities. d. 24 x 7 standby with on call duties for cable station operations requirement, submarine cable systems (dry and wet segment) fault localizations and fault repair supports and coordination. e. Oversee and provide support on the implementation of M&amp;E, building facilities, outside plant infrastructure systems in the cable station f. On-board representatives on vessel for submarine cable projects or repairs. g. Coordinate with and submit reports to submarine cable consortia NOC and NA regarding consortia related activities. h. Lead submarine cable and equipment room projects site survey/inspection, installation, and commissioning. i. Lead the planning, implementation, and management of colocation services, interconnection facilities, cross-connect services, and customer requirements within CLS facilities. j. Oversee equipment room facilities request to ensure efficient planning and allocation of floor space and power in the cable station. k. Support the implementation of colocation projects in the cable station. l. Review the process and procedure, and work with the relevant stakeholders to achieve better efficiency for cable consortia, backhaul and colocation services (space, power, and interconnection) in the cable station. m. Lead the team in maintaining and updating documentation of all submarine cable facilities, test equipment and spare plants including colocation customers’ colocation facilities and interconnection services in the cable station. n. Review and analyze cable station space and power usage and highlights for future requirements. o. Mentor, coach, and develop junior engineers through structured knowledge sharing, technical training, and on-the-job learning.</p>
+<h3>JOB REQUIREMENTS</h3>
+<p>a. Degree in Electrical/Electronics/ Communication Engineering b. Minimum 5-8 years of experience in submarine cable systems, transmission networks, cable landing station operations, telecommunications infrastructure, or related engineering fields. c. Demonstrated leadership experience in managing technical operations, projects, and multi-stakeholder environments. d. Strong knowledge of cable landing station operations, colocation facilities, transmission systems, power and cooling infrastructure, and physical security requirements. e. Experience in mentoring, coaching, and developing engineering teams. f. Team player, self-motivated and able to work independently</p>
+<h3>Qualifications</h3>
+<p><i>[ Please copy from Word Pad instead of Word Document ]</i></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b0820469b8aa67a943269?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[StarHub]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:04:16.582Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a99e1b522814c30ff4e3548]]></id>
+    <title><![CDATA[Technical Services Manager]]></title>
+    <description><![CDATA[<p>Want to be a part of Asia Pacific &amp; Middle East's (APME) largest, most innovative, and rapidly growing data centre company?</p>
+<p>AirTrunk is a hyperscale data centre company with a powerful purpose - to scale and sustain the relentless growth of the region’s digital future. We do this by continuously redefining and delivering the digital infrastructure that meet the needs of our customers - the world’s most transformational companies. And we’re doing so sustainably, for today and tomorrow.</p>
+<p>Having opened Australia’s first and largest hyperscale data centres in 2017, we set our eyes on rapid expansion and now operate a platform of hyperscale data centres across the APME region. With backing from our investors, including Blackstone, this is just the beginning…</p>
+<p>Come join the A-Team at AirTrunk, where the cloud meets the ground.</p>
+<h3><b>Your Impact</b></h3>
+<p>As Technical Services Manager (TSM) reporting to our Senior Technical Service Manager (STSM), you will work closely with our Operations team, making an impact in a number of ways:</p>
+<ul>
+<li>Supporting the STSM in relation to all aspects of data centre operations to achieve 100% uptime and compliance with customer SLAs</li>
+</ul>
+<ul>
+<li>Work as part of a multi-disciplinary team of managers, technicians and third party vendors to plan, manage and supervise maintenance activities, both planned and reactive, on a nominated site.</li>
+<li>First point of contact for AirTrunk’s customers in respect of works planning, incident management and reporting</li>
+</ul>
+<h3>What You'll Do</h3>
+<p>Either a portion of the data centre site or a portfolio of customers will be allocated to each Technical Service Manager (TSM). The TSM then runs this sub-section of the site, reporting and raising issues/tasks to the STSM as required;</p>
+<ul>
+<li>Lead all aspects of the planning and coordination of all preventive maintenance and repair works, ensure change management and incident management procedures are followed; coordinate activities as required with customers</li>
+</ul>
+<ul>
+<li>Coordinate with the Development team to run construction activity and installations, to ensure system design, installation and testing adhere to operational standards</li>
+</ul>
+<ul>
+<li>Ensure adherence to site operating procedures (SOP, MOP, EOP) and any other documentation required by law, e.g. SWMS</li>
+</ul>
+<ul>
+<li>Ensure compliance with site held accreditations, including, but not limited to, ISMS, ISO, SOC2, PCI.</li>
+<li>Maintain compliance with local regulatory requirements including environmental, building, fire, electrical, hydraulic, occupational health &amp; safety</li>
+</ul>
+<ul>
+<li>Primary operational contact for customers and local point of escalation during emergency events and day-to-day operations</li>
+</ul>
+<ul>
+<li>Attend witness testing of all equipment during commissioning to validate sequence of operations and receipt of all operational documentation</li>
+</ul>
+<ul>
+<li>Manage the provisioning of data centre services including connectivity, power services, deployment and any additional services to be delivered to customers</li>
+</ul>
+<ul>
+<li>Lead minor capital projects for customers/internal purposes</li>
+</ul>
+<ul>
+<li>Supervise operational metrics, data and analyse risks</li>
+</ul>
+<ul>
+<li>Conduct regular property inspections</li>
+</ul>
+<ul>
+<li>Take part in the 'on call' incident response roster</li>
+</ul>
+<h3>What You'll Bring</h3>
+<ul>
+<li>5+ years of mechanical and electrical experience in data centres (preferred), facilities, engineering operations, trades or related fields</li>
+</ul>
+<ul>
+<li>Ability to establish and review Method of Procedure documents, incident reports, emergency event summaries, root cause analysis reports, and O&amp;M manuals</li>
+</ul>
+<ul>
+<li>Ideally, successfully run 3rd party service providers and negotiate quote/pricing for services</li>
+</ul>
+<ul>
+<li>Familiar with working with Customer Portals, BMS, Computerized Maintenance Management Systems</li>
+</ul>
+<ul>
+<li>Have Own Security NV1 Clearance or ability to get one</li>
+</ul>
+<ul>
+<li>Excellent collaborator with strong communication skills in English</li>
+</ul>
+<ul>
+<li>Exceptionally flexible, forward-thinking and motivated by change</li>
+</ul>
+<ul>
+<li>Effective customer management skills and meeting chair experience</li>
+</ul>
+<p><b>The AirTrunk Culture</b></p>
+<p>Working at AirTrunk is a once in a lifetime opportunity to fast-track your career and amplify your impact. Whilst you’re helping scale our region’s digital future, we’ll help you Grow@Hyperscale and unleash your full potential.</p>
+<p>The pace in which we operate means you’ll feel an electric atmosphere at AirTrunk. We are a team of challengers and collaborative problem solvers who break new ground every day. We do this by living our values, going above and beyond, and being dynamic, transparent, and responsive.</p>
+<p>Every AirTrunker brings their own unique background and diverse perspective to find solutions to problems that matter. We make sure you have everything you need to make your mark and thrive in a flexible and safe working environment, where everyone feels welcome. Our benefits empower AirTrunkers to stay positively charged.</p>
+<p>Now’s your chance to [Grow@Hyperscale](mailto:Grow@Hyperscale).</p>
+<p><b><i>To all recruitment agencies: AirTrunk does not accept agency resumes. Please do not forward resumes to our jobs alias, AirTrunk employees or any other organisation location. AirTrunk is not responsible for any fees related to unsolicited resumes.</b></i></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a99e1b522814c30ff4e3548?src=adzuna]]></url>
+    <location><![CDATA[Sydney, New South Wales]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[AirTrunk]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-03T21:08:05.138Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a99e1b583d5fa9b08fd398d]]></id>
+    <title><![CDATA[Service Delivery Coordinator]]></title>
+    <description><![CDATA[<p>Want to be a part of Asia Pacific &amp; Middle East's (APME) largest, most innovative, and rapidly growing data centre company?</p>
+<p>AirTrunk is a hyperscale data centre company with a powerful purpose - to scale and sustain the relentless growth of the region’s digital future. We do this by continuously redefining and delivering the digital infrastructure that meet the needs of our customers - the world’s most transformational companies. And we’re doing so sustainably, for today and tomorrow.</p>
+<p>Having opened Australia’s first and largest hyperscale data centres in 2017, we set our eyes on rapid expansion and now operate a platform of hyperscale data centres across the APME region. With backing from our investors, including Blackstone, this is just the beginning…</p>
+<p>Come join the A-Team at AirTrunk, where the cloud meets the ground.</p>
+<h3>Your Impact</h3>
+<p>As a Service Delivery Coordinator, you will report to the Service Delivery Director and be responsible for supporting the Service Delivery Managers/ Directors and Data Centre Operations Teams in all aspects of the Data Centre facility operations for the Asia region. Site based role.</p>
+<p>Your main objectives will be to:</p>
+<ul>
+<li>Assist with onboarding new customers by coordinating introductory meetings, providing portal and Authorized Access List (AAL) requirement training, and assist with customer deliveries.</li>
+<li>Work with site Operations and Service Delivery teams to prepare customer reports, including Operations, SLA, Security, Escalation, change management, Smart Hands Services, and other requirements as required by the customer.</li>
+<li>Maintain customer trust payment task records (including cleaning, waste, rack energisations) ensuring the vendors are paid and clients are billed.</li>
+<li>Respond to customer requests and collaborate with the Operations team to resolve issues and escalations effectively.</li>
+<li>Support the Building Services Manager/Coordinator to ensure continuity of Soft Service Functions during periods of leave or unavailability.</li>
+<li>Schedule, coordinate and lead ongoing customer meetings and events.</li>
+<li>Maintain accurate and pertinent contact information for all customers.</li>
+<li>Prepare correspondence, memos, programs, organise &amp; attend meetings and take minutes. Develop and maintain sufficient technical knowledge to enable accurate input to minutes, correspondence and reporting.</li>
+<li>Document and track all certificates of insurance for customers.</li>
+<li>Coordinate access, logistics, meeting room bookings, maintenance and Smart Hands requests in coordination with the Facilities Manager and Operations Team.</li>
+<li>Assist in maintaining lease related files &amp; uploading documentation on SharePoint</li>
+</ul>
+<ul>
+<li>Ensure continuity of Operations through cross coverage for the SDC role.</li>
+<li>Establish and maintain positive relationships through regular interaction with internal and external customers and vendors.</li>
+<li>Use initiative to work across multiple teams, customers and stakeholders to ensure AirTrunk deliver best-in-class operational customer services.</li>
+<li>Take ownership in the role and relationship with customers. Ensure customer interactions are efficient, clear, straightforward and time critical.</li>
+</ul>
+<h3>What You'll Do</h3>
+<p>As the Service Delivery Coordinator, your daily responsibilities will include, but not limited to, the following key tasks, along with tackling a variety of other exciting challenges:</p>
+<ul>
+<li>Facilitate and document customer and operations meetings, and ensure all actions are recorded.</li>
+<li>Track progress and completion with action owners until completion.</li>
+<li>Respond to customer queries and work requests promptly and diligently. Ensure ongoing issues are followed up, tracked and closed out.</li>
+<li>Update and maintain trackers for customer-related auxiliary costs.</li>
+<li>Prepare customer and operational reports, ensuring accuracy and timely delivery.</li>
+<li>Draft customer supplemental service orders and proposals.</li>
+<li>Raise purchase order (PO) requests for vendors.</li>
+<li>Review customer contractual clauses to ensure compliance by the operations team.</li>
+<li>Assist in customer audits, ensuring main stakeholders are available and necessary documentation is prepared and available.</li>
+<li>Provide general administrative support required for the Service Delivery Team.</li>
+<li>Assist in resolving defects and ad hoc items in the customer’s ancillary spaces (offices, storerooms, SOR, shredder rooms).</li>
+<li>Ensure customer site interfacing documents and contact details are kept up to date.</li>
+<li>Facilitate onboarding and training of new customers in AirTrunk service management tools and operational processes.</li>
+<li>Liaise with AirTrunk Finance team to ensure customer purchase orders (POs) and invoices are accurate and processed in a timely manner.</li>
+<li>Ensure customer security protocols (e.g. government security clearances) are strictly adhered too and process customer access requests within agreed timeframes.</li>
+</ul>
+<h3>What You'll Bring</h3>
+<p>To perform this role successfully, the suitably experienced individual must understand and demonstrate the basic tenets of leadership. The items in the list below are representative of the knowledge, skill, and/or ability required for satisfactorily meet the expectations of the role.</p>
+<ul>
+<li>Role will be based in Sydney, Australia. *Onsite – Fulltime, key to fulfilling duties for this role.</li>
+<li>Capability to learn and ramp up quickly, particularly in the first 6 months.</li>
+<li>You are an excellent communicator with the ability to effectively respond to sensitive issues, complex inquiries or complaints from customers, peers and management.</li>
+<li>You have strong time/organizational skills</li>
+</ul>
+<ul>
+<li>Ability to comprehend, analyse and interpret complex operational documents with attention to detail.</li>
+<li>Ability to understand that goals to be aligned to department and</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a99e1b583d5fa9b08fd398d?src=adzuna]]></url>
+    <location><![CDATA[Sydney, New South Wales]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[AirTrunk]]></company>
+    <category>11</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-03T21:08:05.133Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a99d98a0c2046dac072c4b8]]></id>
+    <title><![CDATA[Customer Success Manager (Critical Infrastructure)]]></title>
+    <description><![CDATA[<ul>
+<li>Fantastic opportunity to enter the rapidly growing Data Centre industry.</li>
+<li>Build lasting partnerships in a high-growth technology sector.</li>
+<li>Inclusive, supportive team culture with strong employee benefits</li>
+</ul>
+<h3>About us</h3>
+<p>Established in 2007, CDC Data Centres is Australia and New Zealand’s leading operator of secure, world-class data centre facilities. CDC plays a unique role in the fabric of the nations in which we operate, and we take this responsibility very seriously.</p>
+<p>With multiple facilities across Australia and New Zealand, CDC’s diversified operations provide large-scale secure data centre campuses that support co-location, dedicated and hyperscale compute environments, with all campuses interconnected with high-speed carrier grade networks.</p>
+<p>At CDC, we are passionate about creating an inclusive workplace that promotes and values diversity. We believe that everyone’s unique experiences enable us to deliver meaningful benefits for our people, our clients and communities. Our mission is to attract, retain and grow the world’s best data centre team.</p>
+<p>Our people are committed, tenacious and meticulous in supporting our customers. Together, we configure the landscape to meet the security, reliability, connectivity and sustainability needs for today and tomorrow.</p>
+<h3>About the role</h3>
+<p>We are looking for an experienced individual who genuinely enjoys building relationships and takes pride in helping customers succeed. In this role, you will play a central part in supporting CDC’s customers across the full customer lifecycle, ensuring their experience with us is seamless, consistent and positive.</p>
+<p>This is a highly visible, collaborative role where you will become a trusted partner to our customers and a key connector within CDC. You will work closely with teams across operations, delivery and commercial to bring people together, anticipate needs, manage risks early and deliver outcomes that go above and beyond expectations.</p>
+<p>Reporting to the Head of Customer Success, you will have end to end ownership of customer satisfaction and the opportunity to continuously improve how we deliver for our customers, strengthening relationships and helping CDC show up at its best every day.</p>
+<p><b>Other responsibilities include:</b></p>
+<ul>
+<li>Build and maintain strong, trusted relationships with customers and partners, ensuring a consistent, high quality experience throughout their journey with CDC</li>
+<li>Work collaboratively across CDC to bring the right teams together and support seamless, well coordinated customer outcomes</li>
+<li>Strengthen CDC’s presence across multiple customer environments by partnering closely with customer stakeholders and on site teams</li>
+<li>Support delivery of customer contracts in line with agreed KPIs, helping ensure commitments are clearly understood, tracked and met</li>
+<li>Coordinate and facilitate monthly business reviews, quarterly operational and security audits, and other customer compliance activities</li>
+<li>Respond promptly and professionally to customer enquiries, including operational matters and coordination of project quotes or proposals</li>
+<li>Stay connected to industry developments and represent CDC with professionalism, modelling our DNA and leadership fundamentals in every interaction</li>
+</ul>
+<p><b>What’s in it for you:</b></p>
+<p>CDC offers excellent employment conditions and benefits such as:</p>
+<ul>
+<li><b>CDC Academy</b> -Make your mark by enhancing your professional development with the CDC Academy. Enrol in specialised training courses that will help you develop skills and ensure you thrive in your chosen career.</li>
+<li><b>CDC Day</b> - An additional day of paid leave dedicated to nurturing your health and wellbeing.</li>
+<li><b>Parental Leave</b> - Inclusive and above legislative tenure of parental leave entitlements to help you start, grow and care for your family.</li>
+<li><b>Volunteer Leave</b> - Make a meaningful difference with 2 days of volunteering leave for any cause or charity of your choice.</li>
+<li><b>Employment Assistance Program</b> - Be confident that you and your family are supported with access to our comprehensive Employee Assistance Program.</li>
+<li><b>CDC Social Events</b> - CDC’s offers staff and their family’s inclusive events that nurtures relationships, connection and friendships across the business. CDC hosts BBQs, family picnics and community events, bringing together CDC staff in different settings.</li>
+</ul>
+<h3>About you</h3>
+<p>You are an experienced customer success professional who enjoys ownership, thrives in complex environments and takes pride in delivering great outcomes for customers. You bring a calm, structured approach, build trust easily, and are motivated by making things work well, consistently.</p>
+<ul>
+<li>Solid experience in customer success and/or service delivery and project coordination, ideally within technology or critical environments</li>
+<li>Extensive experience supporting large or enterprise customers with engagement with leaders and wider internal &amp; stakeholders</li>
+<li>Demonstrated growth in customer or service management roles, with the confidence to lead conversations and take accountability</li>
+<li>Strong capability across contract management, SLA management and performance reporting</li>
+<li>Clear, confident written and verbal communication, with the ability to engage effectively across technical and non technical stakeholders</li>
+<li>A solutions focused mindset with strong problem solving ability and attention to detail</li>
+<li>A genuine commitment to customer satisfaction, taking ownership of outcomes and nurturing long term stakeholder relationships</li>
+<li>Experience working closely with delivery leads to ensure aligned, consistent communication and progress across active projects</li>
+</ul>
+<p><b>Essential:</b></p>
+<p>Australian Citizenship with ability to obtain and maintain a NV1 Security Clearance.</p>
+<p><b>How to Apply:</b></p>
+<p>If you are looking for an opportunity to play a vital role in a fast-growing Australian Technology company and be part of our amazing team, please submit your resume and cover letter by clicking Apply.</p>
+<p>We are committed to fostering a diverse and inclusive workplace where all individuals are valued and respected. We believe that diversity of backgrounds, perspectives, and experiences leads to innovation and success. We actively promote equality and strive to create a welcoming environment for all employees. We are dedicated to building a team that reflects the diversity of our community and encourages everyone to bring their authentic selves to work.</p>
+<p><b>Closing Date</b>: 11.59pm Sunday, 18 October 2026</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a99d98a0c2046dac072c4b8?src=adzuna]]></url>
+    <location><![CDATA[Canberra, Australian Capital Territory]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[CDC]]></company>
+    <category>2</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-03T20:33:14.609Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a99d550cfd8ddf666c8fa19]]></id>
+    <title><![CDATA[Senior manager - Group Internal Audit, Technology]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<p><b>Company:</b> Singtel Group</p>
+<p><i>An empowering career at Singtel begins with a Hello. Our purpose, to Empower Every Generation, connects people to the possibilities they need to excel. Every "hello" at Singtel opens doors to new initiatives, growth, and BIG possibilities that takes your career to new heights. So, when you say hello to us, you are really empowered to say…“Hello BIG Possibilities”.</i></p>
+<p><b>Be a Part of Something BIG!</b></p>
+<ul>
+<li>*</li>
+</ul>
+<p>The Senior Manager, Group Internal Audit – Technology is a senior specialist role within Singtel Group Internal Audit, reporting directly to the Audit director, and is responsible for providing independent, objective, and risk-based assurance over Singtel’s technology, cybersecurity, and digital environments. The Senior Manager leads and delivers complex technology and cybersecurity audits, engagements, overseeing audit planning, execution and reporting, and providing robust and evidence-based challenge to key stakeholders. The role contributes to the development of the technology audit plan and ensures audit outcomes are high quality, actionable, and support effective risk management and control improvement. Audit outputs contribute directly to management assurance, Audit Committee reporting, and regulatory disclosures. Group Internal Audit operates as a key pillar of Singtel’s corporate governance framework and reports functionally to the Singtel Group Audit Committee.</p>
+<p><b>Make an Impact by</b></p>
+<p><i>*</i>*</p>
+<ul>
+<li>Lead end-to-end delivery of complex, risk-based technology and cybersecurity audits across Singtel Group.</li>
+<li>Develop Audit Planning Memorandums (APMs), defining audit objectives, scope, risks, and audit approach.</li>
+<li>Design and implement audit programs and procedures aligned to Group Internal Audit methodology and professional standards.</li>
+<li>Assess the design and operating effectiveness of IT general controls, application controls, cybersecurity controls, and technology governance frameworks.</li>
+<li>Evaluate major technology initiatives and systems under development to ensure appropriate governance, controls, documentation, and security-by-design.</li>
+<li>Provide independent assurance over cybersecurity risk management, including protection of networks, cloud environments, systems, and sensitive data.</li>
+<li>Assess compliance with relevant laws, regulations, industry standards, and Singtel policies (e.g. data protection, cybersecurity, technology risk).</li>
+<li>Identify emerging technology risks and assess Singtel’s control maturity and risk posture.</li>
+<li>Perform control advisory reviews for significant in-flight programs and strategic initiatives where required.</li>
+<li>Identify root causes of control deficiencies and develop practical, commercially grounded recommendations.</li>
+<li>Prepare high-quality audit reports with minimal supervision and ensure alignment and agreement of findings with senior management.</li>
+<li>Lead audit kick-off and closing meetings with senior executives, ensuring clear communication of objectives, scope, findings, and risk implications.</li>
+<li>Provide clear, credible challenge to senior stakeholders while maintaining strong professional relationships and audit independence.</li>
+<li>Escalate significant or high-risk matters to the Audit Director and support Audit Committee reporting.</li>
+<li>Coach, train, and review the work of less experienced auditors, embedding audit methodology, quality standards, and professional judgement.</li>
+<li>Provide technical leadership in technology and cybersecurity auditing across the function.</li>
+<li>Contribute to the development and continuous improvement of technology audit methodology, tools, and practices.</li>
+<li>Oversee tracking and validation of management action plans and perform follow-up reviews to ensure timely and effective remediation.</li>
+<li>Support annual audit planning, resource management, and prioritisation of technology audit coverage.</li>
+<li>Contribute to ad-hoc assignments, investigations, and Audit Committee-related matters as required.</li>
+<li>Stay current on emerging technology, cybersecurity threats, and industry developments, applying insights to strengthen audit coverage and impact.</li>
+</ul>
+<p><b>Skills for Success</b></p>
+<ul>
+<li>Bachelor’s degree in computer science, Information Systems, Engineering, or related discipline.</li>
+<li>Professional certification such as CISA, CISSP, CISM, or CIA.</li>
+<li>Extensive experience in technology audit, IT risk, cybersecurity, or internal audit, preferably within large, complex organisations.</li>
+<li>Strong understanding of telecommunications, digital platforms, and large-scale technology environments.</li>
+<li>Hands-on experience auditing cloud environments (AWS, Azure, GCP) and modern architectures.</li>
+<li>Proven ability to lead complex audits and engage credibly with senior management.</li>
+<li>Excellent analytical, report writing, and influencing skills.</li>
+</ul>
+<p><b>Rewards that Go Beyond</b></p>
+<ul>
+<li>Flexible work arrangements</li>
+</ul>
+<ul>
+<li>Full suite of health and wellness benefits</li>
+</ul>
+<ul>
+<li>Ongoing training and development programs</li>
+</ul>
+<ul>
+<li>Internal mobility opportunities</li>
+</ul>
+<p><i>*</i>*</p>
+<p><i>*</i>*</p>
+<p><b>Are you ready to say hello to BIG Possibilities?</b></p>
+<p><b>Take the leap with Singtel to unlock new opportunities and accelerate your growth. Apply now and start your empowering career!</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a99d550cfd8ddf666c8fa19?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>1</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-03T20:15:12.087Z]]></date>
   </job>
 </jobs>
