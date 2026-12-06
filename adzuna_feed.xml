@@ -27795,75 +27795,6 @@
     <date><![CDATA[2026-11-25T19:43:22.760Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
-    <title><![CDATA[Senior AI Engineer]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
     <title><![CDATA[Transformation & Continuous Improvement Specialist]]></title>
     <description><![CDATA[<p>IND | Bangalore | 12/3, Bommasandra</p>
@@ -48961,20 +48892,6 @@
     <date><![CDATA[2026-11-17T19:09:22.637Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6afca400bb1e43d9467c1401]]></id>
-    <title><![CDATA[Category Manager - Network Cabling]]></title>
-    <description><![CDATA[<p>Lead end-to-end sourcing for network cabling, including technical specification review, supplier identification and qualification, tendering, commercial evaluation, negotiation and contracting for both cabling materials and installation labour. Partner with engineering, design, construction and data centre operations teams to translate technical requirements into clear scopes of work, bills of materials, installation standards, acceptance criteria and supplier obligations. Evaluate cabling contractors and manufacturers on technical capability, installation quality, safety, capacity, delivery performance, commercial value and compliance with applicable standards. Manage network cabling contracts through delivery, including changes, risks, milestones, service levels, claims, cost controls and performance improvement. Build strategic relationships with cabling manufacturers, distributors and installation partners, using KPIs and scorecards to improve quality, availability, cost and delivery. Bring Ability to apply technical expertise to sourcing and contracting decisions to sourcing decisions, challenge specifications and supplier proposals constructively, and identify practical alternatives without compromising operational reliability. Manage the financial and commercial aspects of contracts, including purchase orders, invoices, forecasts, benchmarking and cost-saving opportunities. Prepare quarterly spend, supplier-performance and contract-management reviews for data centre stakeholders. Support the tracking and commercial management of data centre maintenance, repair, upgrade and project activities. Apply prior project-management or account-management experience to coordinate stakeholders, manage suppliers and drive work from scope definition through contract execution and delivery. Identify and implement efficiency opportunities across technical systems, operational workflows and resource deployment to improve performance, reduce costs and support scalable data centre operations. Capture local subject-matter expertise and promote consistent adoption of network cabling and contracting best practices. Contribute to improvements in Operations and Service Level Agreement processes, services and solutions for CO+I. Coordinate closely with data centre field operations and cross-functional teams to maintain alignment and support successful delivery. Capabilities Important to Success Network cabling expertise: Strong knowledge of structured cabling system of structured cabling systems, components, installation methods, testing, commissioning, quality requirements and the supplier landscape. Technical-to-commercial capability: Ability to convert engineering and delivery requirements into procurement strategies, scopes, tender documents, evaluation criteria and contracts. Project or account leadership: Demonstrated experience managing complex customer, supplier or project outcomes, with strong ownership of scope, schedule, cost, risk and stakeholder expectations. Commercial judgement: Ability to compare labour rates, material pricing, productivity assumptions, supplier capacity and total cost while protecting technical quality and operational outcomes. Stakeholder influence: Communicate credibly with technical specialists, suppliers, senior managers and operational leaders, including influencing without formal authority. Flexibility and adaptability: Anticipate change, manage ambiguity and adjust plans, priorities and sourcing approaches as technical or operational requirements evolve. Team contribution: Contribute technical insight and constructive challenge, then support agreed decisions and shared delivery outcomes. Experience in network cabling, telecommunications, physical IT infrastructure, or related technical environments. Experience managing suppliers, contracts, projects, programs, or customer engagements. Experience supporting sourcing, procurement, contract management, vendor management, or commercial activities. Ability to interpret technical specifications and translate them into supplier requirements and scopes of work. Relevant degree, technical diploma, trade certification, or equivalent practical experience. Demonstrated 2years of experience working with critical environment infrastructure such as UPS systems, generators, air handling units, structured cabling, servers, networking equipment, and data center capacity management. We recognize that candidates may develop relevant skills through a variety of professional, technical, military, apprenticeship, or educational experiences. We encourage applicants who meet many, but not all, qualifications to apply Bachelor's degree, technical diploma, trade certification, or equivalent experience in Computer Science, Telecommunications, Electrical Engineering, Mechanical Engineering, Information Technology, or a related field. 2+ years experience with critical environment maintenance and repair cost management 2+ years experience with industry program and project management skills Experience supporting data center construction, commissioning, expansion, maintenance, or operational projects Experience using reporting and data analysis tools such as Power BI, Excel, or similar analytical platforms</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afca400bb1e43d9467c1401?src=adzuna]]></url>
-    <location><![CDATA[Hyderabad, Telangana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-17T18:59:12.065Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6afca3ff3e14a7b38db03667]]></id>
     <title><![CDATA[CE Field Service Engineer (FSE)]]></title>
     <description><![CDATA[<p>As a successful CO+I CE Field Service Engineer, your success will be measured by: Data Center Operations Ensures compliance with data center business units and service-level policies. Engages with appropriate teams and resources to execute tasks or projects. Manages programs associated with area of responsibility. Demonstrates conscientiousness on cost adheres to budget requirements; keeps costs reasonable and contributes to staying within budget. Follows and adheres to safety and security policies and procedures. Reports immediately any safety or security issues or concerns. Participates in Root Cause Analysis (RCA) process as appropriate. Deliver on cost/energy efficiency initiatives Support delivery of the Datacenter's Emergency Preparedness and Response plans and act as an escalation point for all facilities-related issues within our leased datacenters Coordinate, plan, schedule, and supervise CE audits and compliance verification as needed Ensure routine reporting to effectively manage and analyze our Power/Temperature/Relative Humidity, and SLA monitoring Establish and enhance strong working relationships and engagement with our Engineering Groups (EGs), and Landlord partners (including contributing to MBRs, QBRs) Work with regional and global peers to share and build best practices across the entire datacenter portfolio Provides mentorship across data centers for specific expertise. Contributes to a positive team environment by learning and adopting best practices. Contributes constructively during team meetings and in cross-disciplinary collaborations within the service team. Supports escalation of issues to appropriate owner. High School Diploma or equivalent AND 2+ year(s) industry experience in a datacenter or other critical environment facility, OR 3+ years industry experience and college course work. These requirements include, but are not limited to the following specialized security screenings: Citizenship Verification: This position requires verification of Australian Citizenship to meet federal government security requirements. NV1/2, PV Clearance Assessment: This position may require an enhanced background check conducted through the Australian Government Security Vetting Agency. 3+ years' experience in Critical Environment infrastructures (e.g., UPS, Generator, AHU) Bachelor's Degree or Technical College certification in mechanical or electrical engineering and/or services Experience working on large scale CE projects Experience with the operation of IT infrastructure (Servers, SANs, Networking, etc.)</p>]]></description>
@@ -50307,75 +50224,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
-    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb68a8c442b427d9e81c37]]></id>
@@ -138351,36 +138199,6 @@
     <date><![CDATA[2026-09-24T19:36:05.687Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6ab578bb46801422476cd242]]></id>
-    <title><![CDATA[Head of Engineering - Data Centres]]></title>
-    <description><![CDATA[<p>As Australia's digital economy continues to accelerate, Siemens is playing a critical role in enabling the next generation of data centre infrastructure. Through our Electrification &amp; Automation business, we deliver innovative power distribution, automation, digitalisation and energy solutions that help hyperscale, colocation and enterprise customers build resilient, sustainable and high-performing facilities.</p>
-<p>Siemens are looking for a highly experienced Head of Engineering to lead the technical direction and engineering excellence of our Data Centre business across Australia. Sitting within Siemens' Electrification &amp; Automation business, you'll own the integrity of integrated power solutions spanning Power Train Units (PTUs), Low Voltage (LV) and Medium Voltage (MV) switchgear, and Busway systems — ensuring these systems are engineered, integrated and delivered to the standards mission-critical infrastructure demands. This is not a single-product specialist role — it's a leadership position for someone who can see across the full system and take ownership of how it all comes together. The successful candidate will be responsible for:</p>
-<h3>Key responsibilities</h3>
-<ul>
-<li>Leading and growing a multidisciplinary engineering team, building capability across MV, LV, PTU, and Busway design disciplines to support Australia's rapidly growing data centre pipeline</li>
-<li>Acting as the technical authority for integrated power solutions, with particular focus on protection, control &amp; automation (PC&amp;A) — including relay protection schemes, interlocking, and SCADA/EPMS integration</li>
-<li>Reviewing, supervising, and formally approving engineering design documentation — single line diagrams, protection studies, relay setting reports, and general arrangement drawings — under Registered Engineer authority</li>
-<li>Leading development of productised, standardised, and scalable design solutions for data centre applications to reduce engineering lead time and improve delivery consistency</li>
-<li>Engaging directly with consulting engineers and design houses to influence and support specification of Siemens equipment and solutions ahead of tender</li>
-<li>Partnering with tendering, delivery, and solution architecture teams to embed engineering expertise across every stage of the project and bid lifecycle</li>
-<li>Championing a zero-harm safety culture and ensuring full compliance with Siemens and Australian regulatory standards, including AS/NZS 61439, AS/NZS 3000 and relevant IEC standards</li>
-</ul>
-<p>You'll have proven experience in engineering leadership within the data centre, utilities, or mission-critical infrastructure sector, with deep technical grounding in MV/LV electrical systems, PTUs, switchgear, protection, and control. You hold Registered Engineer status (CPEng/NER or equivalent state registration), enabling you to take formal design authority and sign-off responsibility. You're experienced translating complex system integration requirements into clear engineering direction, and you understand how to balance rigorous technical governance with the pace of a fast-growing business. A tertiary qualification in Electrical Engineering or a related discipline is required.</p>
-<p>You take ownership of engineering quality and integration risk across every phase of the project lifecycle, and you thrive on solving problems that sit at the boundary between disciplines rather than within a single one. You bring teams together, mentor emerging engineers, and communicate technical concepts with confidence to commercial, delivery, and customer audiences alike. You hold yourself to uncompromising standards in safety, design integrity, and engineering excellence.</p>
-<p>A strong network across the Australian data centre ecosystem — including consulting engineers, design houses, hyperscale providers, and Tier 1 contractors — will be a significant advantage in this role.</p>
-<p>Siemens are committed to ensuring our workplace reflects the communities in which we operate, that everyone has access to the same opportunities and is treated fairly, and that we actively empower the voices of every individual voice.</p>
-<p>We strive to provide a safe working environment for each member of our diverse team and commit to continuously develop our ways of working on this journey. From our Innovate Reconciliation Action Plan to our diverse cultural celebrations, LGBTQIA+ education and support to our gender equity initiatives, we strive to make our workplace an inclusive environment where every individual feels empowered and heard. You can learn more about Siemens' commitment to diversity and sustainability in Australia and New Zealand here.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ab578bb46801422476cd242?src=adzuna]]></url>
-    <location><![CDATA[Sydney, New South Wales]]></location>
-    <country><![CDATA[AU]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-24T19:23:39.818Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6ab575b1605a86ef3ca8b91d]]></id>
     <title><![CDATA[Senior Network Developer]]></title>
     <description><![CDATA[<h3>Job Description</h3>
@@ -221588,5 +221406,234 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-04T18:43:29.480Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b11510068f2769baa5cd7]]></id>
+    <title><![CDATA[Global Operations Center Support Specialist]]></title>
+    <description><![CDATA[<p><b>Firmus Technologies</b></p>
+<p>Firmus Technologies is a global leader pioneering the solution to AI’s energy challenge, founded in Australia in 2019 by a visionary team of entrepreneurs. Our mission is to create the most energy-efficient AI infrastructure, combining cutting edge technology with a steadfast commitment to sustainability.</p>
+<p>Through ground-breaking research and development, we invented a verticalized AI Factory - a new class of digital infrastructure that replaces traditional data centres. Built on new approaches to liquid cooling, energy management, water use and modular construction methodology, the Firmus AI Factory delivers low-cost AI tokens across Asia-Pacific.</p>
+<p><b>Firmus AI Cloud</b></p>
+<p>We provide customers access to energy savings via our large-scale GPU cloud, Firmus AI Cloud. Rated Silver in The GPU Cloud ClusterMAX™ Rating System, our cloud empowers developers, enterprise, education and government users to train AI models with unmatched efficiency and cost savings. With an ever-growing list of services and applications, we are committed to building a cloud experience for our customers that is market-leading, proprietary and built to scale.</p>
+<h3>ROLES AND RESPONSIBILITIES</h3>
+<p>As a Global Operations Centre (GOC) Support Specialist, your primary responsibility is to support network operations, server hardware and alerts from the data centre facilities. You’ll work in a 24x7 shift-based environment, ensuring timely responses, incident resolution, and adherence to service level agreements (SLAs). Below are some key tasks you can expect to be responsible for:</p>
+<p><b>Network Monitoring &amp; Operations</b></p>
+<ul>
+<li>Manage tier-1 network monitoring round the clock.</li>
+<li>Monitor the performance and health of data centre, networks, and hardware systems.</li>
+<li>Identify potential issues and troubleshoot technical problems promptly to minimise downtime.</li>
+<li>Log, update, and progress tickets to resolution.</li>
+<li>Collaborate with cross-functional teams to deploy, repair, and maintain data centre infrastructure.</li>
+</ul>
+<p><b>Incident Management &amp; Escalation</b></p>
+<ul>
+<li>Follow escalation procedures during critical incidents.</li>
+<li>Act as the point of contact for significant events or technical escalations.</li>
+<li>Coordinate and supervise data centre maintenance efforts, collaborating with internal and external parties.</li>
+</ul>
+<p><b>Documentation &amp; Communication</b></p>
+<ul>
+<li>Compile daily monitoring and operational tasks into documents.</li>
+<li>Ensure compliance with physical security procedures, including visitor management and equipment movement.</li>
+<li>Maintain access logs and service reports.</li>
+<li>Track equipment movement in and out of data centres and warehouse facilities.</li>
+</ul>
+<p><b>Quality Assurance &amp; Assessment</b></p>
+<ul>
+<li>Ensure subcontractors deliver quality services and meet contractual obligations.</li>
+<li>Conduct routine assessments of data centre infrastructure systems and critical facilities.</li>
+<li>Perform other duties as assigned by line managers.</li>
+</ul>
+<h3>SKILLS AND EXPERIENCE</h3>
+<ul>
+<li>Holds a Diploma or Professional certification in Electrical, Mechanical, Computer Science, Information Technology, or possess equivalent experience.</li>
+<li>Demonstrates a career path marked by continuous personal development with at least two years of experience in data centres or 24x7 critical environment management.</li>
+<li>Able to work shifts, including weekends and public holidays.</li>
+<li>Has a basic understanding and experience with electrical and mechanical systems commonly used in a data centre.</li>
+<li>Proficient in network and server hardware troubleshooting.</li>
+<li>Possesses a working knowledge of physical IT infrastructure components.</li>
+<li>Comfortable working on rotating shifts.</li>
+<li>Have working knowledge and experience with monitoring and ticketing tools.</li>
+<li>Demonstrates good problem-solving and communication skills.</li>
+<li>Proven ability to work effectively under direction.</li>
+</ul>
+<p><b>Location &amp; Reporting</b></p>
+<ul>
+<li>Based in: Singapore</li>
+</ul>
+<ul>
+<li>Reporting to: Senior Operations Manager, Singapore</li>
+</ul>
+<p><b>Employment Basis</b></p>
+<p>Full-time</p>
+<h3>Diversity</h3>
+<p>At Firmus, we are committed to building a diverse and inclusive workplace. We encourage applications from candidates of all backgrounds who are passionate about creating a more sustainable future through innovative engineering solutions.</p>
+<p>Join us in our mission to revolutionize the AI industry through sustainable practices and cutting-edge engineering. Apply now to be part of shaping the future of sustainable AI infrastructure.</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b11510068f2769baa5cd7?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Firmus Technologies]]></company>
+    <category>2</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:43:29.463Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1027f50d0332917a30a0]]></id>
+    <title><![CDATA[Technical Lead I (Chiller - Air Cooled, Water Cooled)]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>Technical Lead II <b> Prod Dev (Air Cooled / Water cooled)</b></p>
+<p><b>About Johnson Controls</b></p>
+<p>At Johnson Controls, we transform the environments where people live, work, learn and play. From optimizing building performance to improving safety and enhancing comfort, we drive the outcomes that matter most. Dedicated to protecting the environment, we deliver our promise in industries such as healthcare, education, data centers and manufacturing. With a global team of 100,000 experts in more than 150 countries and over 130 years of innovation, we are the power behind our customers’ mission.</p>
+<p><b>How you will do it/Responsibilities:</b></p>
+<ul>
+<li>Based on the long-term plan of product development, establish, and develop Air Cooled Chiller product development technical team, and constantly improve the technical ability</li>
+</ul>
+<ul>
+<li>Work with the Engineering Manager to set the annual work goals and supervise the implementation</li>
+</ul>
+<ul>
+<li>Assist Air Cooled product management department to make Air Cooled product development plan and roadmap, and implement them</li>
+</ul>
+<ul>
+<li>Organize the Department to carry out Air Cooled product development and innovation according to the requirements of JCI process, coordinate the progress and resources of Air-Cooled product development projects, and timely introduce and develop new products to meet the market needs</li>
+</ul>
+<ul>
+<li>Lead or participate in global Air-Cooled product development and improvement projects and activities, coordinate project schedule and resources,</li>
+</ul>
+<ul>
+<li>Responsible for technical review of non-standard contract design, detailed design of non-standard order, timely delivery of technical documents related to Air Cooled Chiller</li>
+</ul>
+<ul>
+<li>Do a good job in communication, coordination and cooperation with relevant departments, analyze the opportunities of products in production and use, organize CI, CR, VAVE for products</li>
+</ul>
+<ul>
+<li>Provide technical support for manufacturing and maintenance service, provide technical documents related to products in time, coordinate and solve technical problems of products</li>
+</ul>
+<ul>
+<li>Abide by the company's ethics policy, company system, policy and process, and comply with the quality requirements related to the position</li>
+</ul>
+<ul>
+<li>Advocate the construction of corporate culture in the Department</li>
+</ul>
+<ul>
+<li>Implement the company's safety, environmental protection and health management regulations; Identify and rectify the environmental factors and hazards of the post, and remember the major risks and important environmental factors of the company; Effective implementation of the company's safety, environmental protection and health management objectives and management programs</li>
+</ul>
+<ul>
+<li>Complete the task temporarily assigned by the superior.</li>
+</ul>
+<p><b>What we look for</b></p>
+<p><b>Required</b></p>
+<ul>
+<li>Education background: Bachelor’s degree or above</li>
+</ul>
+<ul>
+<li>Working experience: 8&amp;#43; years’ experience in Air Cooled Chiller Design and Development</li>
+</ul>
+<p>Abilities and skills:</p>
+<ul>
+<li>Ø - Familiar with related product technical knowledge, at least four years of air conditioning and refrigeration system development experience;</li>
+<li>Ø - Familiar with all kinds of domestic and international technical standards of related products;</li>
+<li>Ø - Good written and oral communication skills, as well as the ability to make full use of various resources;</li>
+</ul>
+<p>Johnson Controls is an equal employment opportunity and affirmative action employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, protected veteran status, status as a qualified individual with a disability, or any other characteristic protected by law. For more information, please view EEO is the Law. If you are an individual with a disability and you require an accommodation during the application process, please visit [www.johnsoncontrols.com/tomorrowneedsyou](http://www.johnsoncontrols.com/tomorrowneedsyou).</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1027f50d0332917a30a0?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:31.602Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1027e54d1ecb38ed123e]]></id>
+    <title><![CDATA[Engineering Manager: Chiller Product Development]]></title>
+    <description><![CDATA[<h3>Engineering Manager: Chiller Product Development, Pune</h3>
+<p>Johnson Controls delivers solutions that support smart, healthy, and sustainable buildings. In this role, you will help shape chiller product development with a focus on performance, reliability, manufacturability, and customer value.</p>
+<p>You will lead a team working at the intersection of mechanical design, validation, and production readiness, contributing to product improvements and new product introduction in a fast-moving engineering environment.</p>
+<h3>Role Overview</h3>
+<p>As Engineering Manager: Chiller Product Development, you will lead mechanical and design engineering activities for industrial refrigeration and chiller products. You will own key parts of the product development lifecycle, guide technical decisions, and partner closely with cross-functional teams to bring robust, cost-effective, and compliant solutions to market.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Lead and develop a team of mechanical and design engineers supporting chiller product development.</li>
+<li>Own the end-to-end development process from concept, design, prototyping, and testing through production release.</li>
+<li>Prepare and review 3D models, engineering drawings, fabrication drawings, BOMs, and supporting technical documentation.</li>
+<li>Generate and review pressure vessel and heat exchanger drawings and specifications to meet order and product requirements.</li>
+<li>Collaborate with manufacturing, quality, supply chain, procurement, marketing, and customer-facing teams to align engineering output with business needs.</li>
+<li>Drive product improvements that enhance performance, cost-effectiveness, reliability, and manufacturability.</li>
+<li>Support validation activities, design reviews, and engineering changes for new and existing products.</li>
+<li>Evaluate technologies, materials, and design approaches that strengthen product competitiveness.</li>
+<li>Support field and service teams with technical expertise and issue resolution when needed.</li>
+<li>Mentor team members and build engineering capability through coaching, review, and feedback.</li>
+</ul>
+<h3>How You Will Do It</h3>
+<ul>
+<li>You will take ownership of outcomes with accountability, safety, and integrity, ensuring engineering decisions are practical, traceable, and aligned to quality expectations.</li>
+<li>You will stay close to the work by engaging with design, manufacturing, and service teams early, so issues are identified and removed before they affect customers.</li>
+<li>You will use structured product development methods such as stage-gate thinking, DFMEA, and DVP&amp;R to keep programs disciplined and well controlled.</li>
+<li>You will encourage clear feedback, root-cause problem solving, and continuous improvement across product design, testing, and release activities.</li>
+<li>You will win as one team by collaborating across functions, building trust with stakeholders, and valuing diverse technical perspectives.</li>
+<li>You will keep documentation current and precise, including drawings, specifications, change records, and engineering deliverables.</li>
+<li>You will balance technical depth with practical execution, ensuring designs are ready for production and supportable in the field.</li>
+</ul>
+<h3>Qualifications</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Mechanical Engineering.</li>
+<li>10&amp;#43; years of experience in industrial refrigeration or chiller product design and development.</li>
+<li>At least 3 years of experience in a leadership or managerial role.</li>
+<li>Strong knowledge of thermodynamics, heat transfer, and refrigeration cycles.</li>
+<li>Proficiency in CAD tools such as AutoCAD and Creo.</li>
+<li>Experience with product development processes including DFMEA, DVP&amp;R, and stage-gate methodologies.</li>
+<li>Experience creating and reviewing engineering drawings, BOMs, and technical documentation.</li>
+<li>Excellent communication, project management, and team leadership skills.</li>
+</ul>
+<h3>Nice to Have</h3>
+<ul>
+<li>Experience with ASHRAE, ISO, PED, ASME, or API requirements in product development or compliance work.</li>
+<li>Exposure to pressure vessel and heat exchanger design for industrial refrigeration applications.</li>
+<li>Experience supporting manufacturing, procurement, or field issue resolution in a product development environment.</li>
+<li>Familiarity with continuous improvement practices in an engineering or manufacturing setting.</li>
+</ul>
+<h3>Why Join Us</h3>
+<p>Join a collaborative team where your engineering leadership can directly influence product performance, reliability, and customer outcomes. You will have the opportunity to work across disciplines, support meaningful product improvements, and contribute to a culture that values safety, development, and practical innovation.</p>
+<p>If you are ready to lead chiller product development and make an impact, we invite you to apply.</p>
+<p>Regenerate job description</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1027e54d1ecb38ed123e?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:31.416Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1026e0d35829405c4f97]]></id>
+    <title><![CDATA[Technical Lead I]]></title>
+    <description><![CDATA[<p><b>Technical Lead - Water Cooled Product</b></p>
+<p><b>A.</b> <b>MAJOR</b><b> RESPONSIBILITIES:</b></p>
+<p>Based on the long-term plan of product development, establish, and develop water Cooled Chiller product development technical team, and constantly improve the technical ability Work with the Engineering Manager to set the annual work goals and supervise the implementation Assist Water Cooled product management department to make water Cooled product development plan and roadmap, and implement them Organize the Department to carry out Water Cooled product development and innovation according to the requirements of JCI process, coordinate the progress and resources of Water-Cooled product development projects, and timely introduce and develop new products to meet the market needs Lead or participate in global Water-Cooled product development and improvement projects and activities, coordinate project schedule and resources, Responsible for technical review of non-standard contract design, detailed design of non-standard order, timely delivery of technical documents related to Water Cooled Chiller Do a good job in communication, coordination and cooperation with relevant departments, analyze the opportunities of products in production and use, organize CI, CR, VAVE for products Provide technical support for manufacturing and maintenance service, provide technical documents related to products in time, coordinate and solve technical problems of products Abide by the company's ethics policy, company system, policy and process, and comply with the quality requirements related to the position Advocate the construction of corporate culture in the Department Implement the company's safety, environmental protection and health management regulations; Identify and rectify the environmental factors and hazards of the post, and remember the major risks and important environmental factors of the company; Effective implementation of the company's safety, environmental protection and health management objectives and management programs Complete the task temporarily assigned by the superior.</p>
+<p><b>B</b><b>. REQUIREMENT PROFILE: </b> <b>Qualifications: education background, work experience, ability and skills</b></p>
+<p>1.Education background: Bachelor’s degree or above</p>
+<ul>
+<li>Working experience: more than 8 years’ experience in Water Cooled Chiller Design and Development</li>
+</ul>
+<p>3.Abilities and skills:</p>
+<p> - Familiar with related product technical knowledge, at least five years of Water conditioning and refrigeration system development experience;</p>
+<p> - Familiar with all kinds of domestic and international technical standards of related products;</p>
+<p> - Good written and oral communication skills, as well as the ability to make full use of various resources;</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1026e0d35829405c4f97?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T18:38:30.959Z]]></date>
   </job>
 </jobs>
