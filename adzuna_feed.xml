@@ -1,6 +1,255 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <jobs>
   <job>
+    <id><![CDATA[6b15b83df701d6503d9819f0]]></id>
+    <title><![CDATA[Senior Technical Specialist]]></title>
+    <description><![CDATA[<p><b>Date: </b>27 Nov 2026</p>
+<h3>Location</h3>
+<p>Macquarie Park, Australia</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<ul>
+<li>Location: 100% on site at Macquarie Park, Sydney</li>
+</ul>
+<p>Optus is an Australian telecommunications company, delivering more than 11 million services to our customers every day across mobile, broadband and digital solutions.</p>
+<p>Operating within a Tier 2 Network Operations team, the specialist provides 24x7 support on a rotating roster based in Network Operations Centre in Macquarie Park. In addition to resolving complex technical issues and mentoring less experienced team members, the role requires strong collaboration with managed service providers, equipment vendors, and internal engineering teams to support the implementation of network strategies, solution onboarding, and ongoing operational improvements.</p>
+<h3>What You’ll Do</h3>
+<ul>
+<li>Lead resolution of complex or high-severity network faults, particularly when not resolvable by the Managed Service Supplier.</li>
+<li>Provide technical oversight and direction during major incidents to ensure timely restoration of service.</li>
+<li>Manage escalations from Service Assurance Managers, ensuring clear communication and prioritisation of critical incidents.</li>
+<li>Conduct end-to-end Problem Management including root cause analysis, corrective actions, and closure with suppliers and vendors.</li>
+<li>Protect revenue and customer experience through proactive fault reduction across the Transport network.</li>
+<li>Provide input into network expansion and upgrade planning, including assessment and approval of new technologies.</li>
+<li>Drive changes to network design and implementation to improve quality, performance, and reliability.</li>
+<li>Validate and govern planned works (hardware/software changes) to align with quality and performance standards.</li>
+<li>Collaborate with Engineering teams, Managed Services, and Vendors to deliver network strategy and operational improvements.</li>
+<li>Review and sign off on new technology architecture/design to ensure operational supportability.</li>
+<li>Analyse and report on service levels and KPIs, identifying performance issues and improvement actions.</li>
+<li>Deliver training on new tools, technologies, and operational practices to internal staff and managed service partners.</li>
+<li>Authorise and manage security access for vendors and managed service partners.</li>
+<li>Represent Optus as a technical authority in Change Advisory Boards, approving significant network changes.</li>
+<li>Identify and support automation opportunities to enhance customer experience and operational efficiency.</li>
+<li>Audit and fine-tune network alarms to improve monitoring effectiveness and support automation.</li>
+<li>Provide input into tool and platform strategy to ensure alignment with operational outcomes.</li>
+<li>Act as the primary technical escalation point and decision-maker during shifts when operational leaders are unavailable.</li>
+</ul>
+<h3>What You Bring</h3>
+<ul>
+<li>A Bachelor’s Degree (or higher) in Engineering, Telecommunications, or a related field.</li>
+<li>10+ years’ hands-on experience in maintaining and troubleshooting multi-vendor IP and/or Carrier Ethernet networks (Nokia, Cisco, Huawei).</li>
+<li>Solid understanding of IP and/or Carrier Ethernet network protocols and technologies including BGP, OSPF, IS-IS, MPLS, LDP, Segment Routing, and related control/data plane mechanisms.</li>
+<li>Solid understanding of Layer 2 services (VPLS, Epipe, etc.) and Layer 3 services (L3VPN, EVPN), along with Quality of Service (QoS) mechanisms.</li>
+<li>Experience with network automation tools such as Python and Ansible is highly desirable.</li>
+<li>Vendor certifications (e.g., CCNP, NRS II) are desirable.</li>
+<li>Strong understanding of service operations, including performance and fault management.</li>
+<li>Demonstrated ability to lead and resolve high-severity incidents and cross-domain technical issues.</li>
+<li>Experience managing vendors, delivering projects, and influencing across internal and external stakeholders.</li>
+<li>Strong verbal and written communication skills, including the ability to translate technical detail for business leaders.</li>
+<li>Ability to work independently, take ownership of issues, and implement practical, timely solutions.</li>
+<li>Proven leadership in mentoring, guiding peers, and fostering collaborative team environments.</li>
+<li>Familiarity with automation in Service Assurance processes is highly regarded.</li>
+</ul>
+<h3>The good stuff…</h3>
+<ul>
+<li>Competitive remuneration and employee discounts. Make life easier (and more affordable) with $80 monthly credit and 25% off Optus products and unique shopping discounts with our retail partners.</li>
+<li>Vibrant and collaborative office campus that includes cafes, convenience store, chill out zones, GP, post office, gym and on-site childcare centre.</li>
+<li>Competitive leave policies, including additional 'Connected’ days to focus on culture, family, health, community, or whatever’s important to you.</li>
+<li>We support growing families with inclusive, carer-neutral paid Parental Leave of up to 16 weeks.</li>
+<li>Build meaningful connections through employee-led networks and diversity initiatives including Culture Connect, Elevate Women, Disability Network and Express Yourself (LGBTQIA+).</li>
+<li>Put your wellbeing first with free access to counselling and support services, 24/7 — in-person, by phone, SMS, or video.</li>
+<li>Free Optus bus from Macquarie University Metro Station (every 6-8 minutes); morning and afternoon.</li>
+</ul>
+<p>At Optus, we are strengthened by others and that means valuing diversity and saying ‘yes’ to embracing individual differences.</p>
+<p>We are committed to ensuring that our application process provides an equal employment opportunity to all job seekers, including individuals from diverse gender, cultural and linguistic backgrounds, individuals with a disability, individuals identifying as being part of the LGBTQIA+ community, individuals who may have served in the armed forces or who identify as Aboriginal and/or Torres Strait Islander.</p>
+<p>We also want to do our best to make our recruitment process inclusive.</p>
+<p>If you require any adjustments or accessibility support to participate fairly and equitably in the recruitment process, please email AccessibleRecruitment@optus.com.au or call 1800 309 170.</p>
+<p>For more information on Diversity, Inclusion &amp; Belonging at Optus, please visit [https://www.optus.com.au/about/inclusion-diversity](https://www.optus.com.au/about/inclusion-diversity)</p>
+<p>#LI-EB1</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b15b83df701d6503d9819f0?src=adzuna]]></url>
+    <location><![CDATA[Macquarie Park, Australia, AU]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-06T19:32:13.973Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b15b8378846452a38516e47]]></id>
+    <title><![CDATA[Energy and Sustainability Manager ( Data Centre)]]></title>
+    <description><![CDATA[<p><b>Date: </b>2 Dec 2026</p>
+<p><b>Location:</b></p>
+<p>Nxera, Singapore</p>
+<p><b>Company:</b> Singtel Group</p>
+<p>Passionate about making a real impact? Join our team at Nxera to unfold the new era! Be at the forefront of the data centre (DC) industry with a unique focus on sustainability, connectivity and AI which sets us apart as the next generation DC operator. You will also get to gain invaluable experience in a fast-growing industry that is powering the digitalization wave. Be empowered to co-create the future with our dynamic teams!</p>
+<p>We are seeking a proactive, analytical and results-oriented Sustainability Manager to support and drive sustainability improvements across its data centre portfolio.The role focuses primarily on improving operational energy and water efficiency, coordinating and following through on sustainability initiatives, evaluating emerging technologies, and supporting the sustainable design and development of new data centres.</p>
+<p>The successful candidate will also contribute to Nxera's sustainability reporting, carbon emissions management, community engagement and environmental certification activities.The position requires a strong technical foundation, good analytical capabilities, an understanding of data centre infrastructure, effective stakeholder management and the ability to independently coordinate multiple initiatives and drive them towards successful implementation.</p>
+<h3>Make an Impact</h3>
+<h3>Data Centre Operational Sustainability &amp; Efficiency</h3>
+<ul>
+<li>Monitor and analyse energy and water performance across operating data centres, including Power Usage Effectiveness (PUE), Water Usage Effectiveness (WUE) and resource consumption trends.</li>
+<li>Work with Operations and Engineering to identify performance gaps and optimise cooling plants, electrical distribution and supporting facilities without compromising reliability or resilience.</li>
+<li>Evaluate improvement opportunities based on technical feasibility, operational risk, financial benefits and sustainability impact; track and validate results after implementation.</li>
+<li>Assess emerging energy, water and carbon reduction technologies, working with vendors and research partners on feasibility studies and proof-of-concept trials.</li>
+</ul>
+<h3>Sustainability Project Coordination &amp; Execution</h3>
+<ul>
+<li>Coordinate portfolio-wide sustainability initiatives with Operations, Engineering, Customer Success and other stakeholders, ensuring clear ownership and timely execution.</li>
+<li>Maintain project plans, milestones, action trackers and progress reports; resolve dependencies, flag delays and escalate significant risks when needed.</li>
+<li>Support business cases, technical assessments, procurement and implementation reviews; verify delivered energy, water and carbon reduction outcomes.</li>
+</ul>
+<h3>Sustainable Design &amp; Development of New Data Centres</h3>
+<ul>
+<li>Partner with Design, Engineering and Development teams to incorporate energy efficiency, water efficiency, renewable energy and carbon reduction requirements into new data centre projects.</li>
+<li>Participate in feasibility studies, design reviews, technology assessments and value engineering, including evaluation of cooling, power and water management solutions.</li>
+<li>Track agreed sustainability requirements from design development through construction and commissioning.</li>
+</ul>
+<h3>Sustainability Reporting &amp; Carbon Management</h3>
+<ul>
+<li>Coordinate Nxera’s annual sustainability reporting and consolidate, analyse and verify portfolio data on energy, water, emissions and renewable energy utilisation.</li>
+<li>Support greenhouse gas accounting for Scope 1, Scope 2 and relevant Scope 3 emissions under the GHG Protocol, and disclosures aligned with applicable GRI and IFRS sustainability standards.</li>
+<li>Monitor progress against sustainability and carbon reduction targets, maintain audit-ready records and support customer environmental performance enquiries.</li>
+</ul>
+<p><b>Community Sustainability &amp; Stakeholder Engagement</b></p>
+<ul>
+<li>Lead the planning and execution of environmental and social sustainability programmes aligned with Nxera's sustainability objectives.</li>
+<li>Drive employee engagement, community outreach and sustainability awareness initiatives.</li>
+<li>Establish and maintain partnerships with relevant government agencies, educational institutions, industry organisations and community stakeholders.</li>
+<li>Collaborate with internal departments to promote sustainability initiatives and strengthen stakeholder engagement.</li>
+<li>Monitor programme outcomes and identify opportunities to enhance Nxera's environmental and social contributions.</li>
+</ul>
+<h3>Certifications, Compliance &amp; Engagement</h3>
+<ul>
+<li>Support environmental management systems, certifications, audits and regulatory submissions, including relevant ISO standards, BCA Green Mark and Alliance for Water Stewardship assessments.</li>
+<li>Coordinate employee awareness, community sustainability programmes and engagement with government, industry, education and other external partners.</li>
+</ul>
+<h3>Skills to Success</h3>
+<ul>
+<li>Bachelor’s degree in Mechanical, Electrical, Energy, Building Services or Environmental Engineering, or a related engineering discipline.</li>
+<li>Minimum 5 years of relevant experience in data centre operations, M&amp;E or facilities engineering, energy management or technical sustainability; mission-critical or energy-intensive facilities experience is preferred.</li>
+<li>Practical experience analysing energy and water use, identifying efficiency measures and assessing improvement outcomes.</li>
+<li>Experience coordinating technical or infrastructure improvement projects with cross-functional teams, contractors and technology providers.</li>
+<li>Good understanding of data centre mechanical and electrical infrastructure, including chillers, cooling towers, UPS, backup power and electrical distribution.</li>
+<li>Knowledge of PUE, WUE, energy-efficient cooling, water conservation, sustainable design and carbon reduction approaches.</li>
+<li>Ability to evaluate technical solutions, manage multiple workstreams, analyse data and communicate recommendations clearly to stakeholders.</li>
+<li>Strong project coordination, problem-solving and follow-through skills; proficient in Excel and PowerPoint.</li>
+<li>Exposure to data centre design reviews, new-build development, technology trials, sustainability reporting or greenhouse gas accounting.</li>
+<li>Familiarity with ISO/IEC 30134, GHG Protocol, GRI, IFRS sustainability standards and relevant data centre resilience standards.</li>
+<li>Professional certifications such as SCEM, CDCP, PMP/PRINCE2, ISO Auditor or BCA Green Mark Accredited Professional; Power BI experience.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b15b8378846452a38516e47?src=adzuna]]></url>
+    <location><![CDATA[Nxera, Singapore, SG]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>23</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-06T19:32:07.171Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b15b836616a69c636345c55]]></id>
+    <title><![CDATA[Retail Consultant, Goulburn]]></title>
+    <description><![CDATA[<p><b>Date: </b>2 Dec 2026</p>
+<h3>Location</h3>
+<p>Goulburn, Australia</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<p>Optus is one of Australia's leading telecommunications providers, connecting more than 11 million customers every day across mobile, broadband and digital experiences that help people feel more connected.</p>
+<p>We're searching for positive, customer focused <b>Retail Service Consultant</b> to join our <b>Goulburn</b> team in a Part-Time capacity. If you love helping people, thrive in a supportive team environment, and bring energy to every conversation, we'd love to have you on board.</p>
+<p>At Optus, you'll feel connected to what truly matters. We collaborate with purpose, lift each other up, take accountability, act with integrity and celebrate as one team. Together, we learn, grow, tackle challenges and build genuine relationships, with our customers and with each other.</p>
+<h3>Your day to day</h3>
+<ul>
+<li>Be the face of Optus, delivering standout customer experiences powered by optimism, curiosity and genuine care.</li>
+<li>Build strong product knowledge and become an expert across the full range of tech solutions, explaining everything in a friendly, simple and accessible way.</li>
+<li>Use your personality, listening skills and service centric approach to understand customer needs and deliver personalised solutions that make their day.</li>
+<li>Support customers through all enquiries, anything from general questions to complex issues, using empathy, clear communication and calm de-escalation.</li>
+<li>Contribute to a welcoming, customer first environment by working closely with your team and helping create memorable moments for every visitor.</li>
+<li>Stay adaptable and proactive, stepping up in periods of high activity and jumping in where needed to keep the store running smoothly.</li>
+</ul>
+<h3>It starts with you!</h3>
+<ul>
+<li>Service Superpower: You naturally focus on customer needs, offer genuine support, and let great service lead to phenomenal outcomes.</li>
+<li>Tech Explorer: You enjoy helping customers understand technology, breaking it down simply and guiding them to the right solution.</li>
+<li>Problem Solving Pro: You listen with empathy, act with genuine curiosity and integrity, and turn challenges into opportunities to help with calm, practical solutions.</li>
+<li>Composure Under Pressure: You stay steady during tricky situations, easing tension with care and working toward the best result for the customer.</li>
+<li>Team Spirit: You build strong connections with your teammates, support and educate one another, stay accountable and create a space where everyone succeeds together.</li>
+</ul>
+<h3>What's in it for you?</h3>
+<ul>
+<li>Competitive remuneration and access to exclusive discounts. Make life easier (and more affordable) with $80 monthly credit and 25% off Optus products and unique shopping discounts with our retail partners.</li>
+<li>Embrace what matters most with a paid Connected Day each year to focus on culture, family, health, community, or whatever's important to you.</li>
+<li>Build meaningful connections through people-led networks and diversity initiatives including Culture Connect, Elevate Women, Yarn First Nations, Disability Network and Express Yourself (LGBTQIA+).</li>
+<li>Put your wellbeing first with free access to counselling and support services, 24/7 — in-person, by phone, SMS, or video.</li>
+<li>We support growing families, with inclusive paid parental leave (up to 14 weeks for primary caregiver).</li>
+</ul>
+<p>We encourage you to apply, even if this is something new to you! None of us fits every requirement, and we all learn, grow and develop together. This could be the excellent next step in your retail or customer service journey.</p>
+<p>At Optus, we are strengthened by others and that means valuing diversity and saying 'yes' to embracing individual differences. We are committed to ensuring that our application process provides an equal employment opportunity to all job seekers, including individuals from diverse gender, cultural and linguistic backgrounds, individuals with a disability, individuals identifying as being part of the LGBTQIA+ community, individuals who may have served in the armed forces or who identify as Aboriginal and/or Torres Strait Islander. We also want to do our best to make our recruitment process inclusive. If you require any adjustments or accessibility support to participate fairly and equitably in the recruitment process, please email AccessibleRecruitment@optus.com.au or call 1800 309 170.</p>
+<p>For more information on Diversity, Inclusion &amp; Belonging at Optus, please visit https://www.optus.com.au/about/inclusion-diversity'</p>
+<h3>#LI-AN1</h3>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b15b836616a69c636345c55?src=adzuna]]></url>
+    <location><![CDATA[Goulburn, Australia, AU]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>part_time</contract_time>
+    <date><![CDATA[2026-12-06T19:32:06.830Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b15b8362d2b41e1a51b114f]]></id>
+    <title><![CDATA[Retail Consultant, Strathpine]]></title>
+    <description><![CDATA[<p><b>Date: </b>2 Dec 2026</p>
+<h3>Location</h3>
+<p>Strathpine, Australia</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<p>Optus is one of Australia’s leading telecommunications providers, connecting more than 11 million customers every day across mobile, broadband and digital experiences that help people feel more connected.</p>
+<p>We’re searching for positive, customer‑focused <b>Retail Service Consultant</b> to join our <b>Strathpine</b> team in a <b>Part-Time </b>capacity. If you love helping people, thrive in a supportive team environment, and bring energy to every conversation, we’d love to have you on board.</p>
+<p>At Optus, you’ll feel connected to what truly matters. We collaborate with purpose, lift each other up, take accountability, act with integrity and celebrate as one team. Together, we learn, grow, tackle challenges and build genuine relationships, with our customers and with each other.</p>
+<h3>Your day to day</h3>
+<ul>
+<li>Be the face of Optus, delivering standout customer experiences powered by optimism, curiosity and genuine care.</li>
+<li>Build strong product knowledge and become an expert across the full range of tech solutions, explaining everything in a friendly, simple and accessible way.</li>
+<li>Use your personality, listening skills and service centric approach to understand customer needs and deliver personalised solutions that make their day.</li>
+<li>Support customers through all enquiries, anything from general questions to complex issues, using empathy, clear communication and calm de‑escalation.</li>
+<li>Contribute to a welcoming, customer‑first environment by working closely with your team and helping create memorable moments for every visitor.</li>
+<li>Stay adaptable and proactive, helping out in periods of high activity and jumping in where needed to keep the store running smoothly.</li>
+</ul>
+<h3>It starts with you!</h3>
+<ul>
+<li><b>Service Superpower:</b> You naturally focus on customer needs, offer genuine support, and let great service lead to phenomenal outcomes.</li>
+<li><b>Tech Explorer:</b> You enjoy helping customers understand technology, breaking it down simply and guiding them to the right solution.</li>
+<li><b>Problem‑Solving Pro:</b> You listen with empathy, act with genuine curiosity and integrity, and turn challenges into opportunities to help with calm, practical solutions.</li>
+<li><b>Composure Under Pressure:</b> You stay steady during tricky situations, easing tension with care and working toward the best result for the customer.</li>
+<li><b>Team Spirit:</b> You build strong connections with your teammates, support and educate one another, stay accountable and create a space where everyone succeeds together.</li>
+</ul>
+<h3>What’s in it for you?</h3>
+<ul>
+<li>Competitive remuneration and access to exclusive discounts. Make life easier (and more affordable) with $80 monthly credit and 25% off Optus products and unique shopping discounts with our retail partners.</li>
+<li>Embrace what matters most with a paid Connected Day each year to focus on culture, family, health, community, or whatever’s important to you.</li>
+<li>Direct your own development and build future-ready skills with Optus U’s industry-focused micro-credentials, developed with La Trobe and Macquarie Universities.</li>
+<li>Build meaningful connections through people-led networks and diversity initiatives including Culture Connect, Elevate Women, Disability Network and Express Yourself (LGBTQIA+).</li>
+<li>Put your wellbeing first with free access to counselling and support services, 24/7 — in-person, by phone, SMS, or video.</li>
+<li>We support growing families, with inclusive paid parental leave (up to 14 weeks for primary caregiver).</li>
+</ul>
+<p><b>We encourage you to apply, even if this is something new to you! </b>None of us fits every requirement, and we all learn, grow and develop together. This could be the excellent next step in your retail or customer‑service journey.</p>
+<p>At Optus, we are strengthened by others and that means valuing diversity and saying ‘yes’ to embracing individual differences. We are committed to ensuring that our application process provides an equal employment opportunity to all job seekers, including individuals from diverse gender, cultural and linguistic backgrounds, individuals with a disability, individuals identifying as being part of the LGBTQIA+ community, individuals who may have served in the armed forces or who identify as Aboriginal and/or Torres Strait Islander. We also want to do our best to make our recruitment process inclusive. If you require any adjustments or accessibility support to participate fairly and equitably in the recruitment process, please email [AccessibleRecruitment@optus.com.au](mailto:accessiblerecruitment@optus.com.au) or call 1800 309 170.</p>
+<p>For more information on Diversity, Inclusion &amp; Belonging at Optus, please visit [https://www.optus.com.au/about/inclusion-diversity](https://www.optus.com.au/about/inclusion-diversity)</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b15b8362d2b41e1a51b114f?src=adzuna]]></url>
+    <location><![CDATA[Strathpine, Australia, AU]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>part_time</contract_time>
+    <date><![CDATA[2026-12-06T19:32:06.510Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b146e2b8aca998222130c27]]></id>
     <title><![CDATA[Software Development Engineer Staff - Bengaluru, Karnātaka, India]]></title>
     <description><![CDATA[<h3>Job Summary</h3>
@@ -382,7 +631,7 @@
 <p><b>Relocation Package</b>  Yes</p>
 <p><b>100% On-Site</b>  No</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b1461ce693305870022577f?src=adzuna]]></url>
-    <location><![CDATA[Emerald, AU]]></location>
+    <location><![CDATA[Emerald, Queensland]]></location>
     <country><![CDATA[AU]]></country>
     <remote>0</remote>
     <company><![CDATA[Cummins]]></company>
@@ -539,7 +788,7 @@
 </ul>
 <p>We value diverse perspectives and believe that skills can be developed. If you’re passionate about this role, we want to hear from you — whether you meet every criteria or not. Your unique experiences might be exactly what we need!</p>
 <p>IREN is an equal opportunity employer that is committed to creating an inclusive workplace. We are committed to evaluating qualified applicants and do not discriminate against protected characteristics under applicable legislation. This job will remain posted until filled. While we appreciate all applications we receive, we are only able to contact candidates under consideration.</p>
-<p>By applying for this position and submitting your resume and application materials, you consent to the processing of your personal information in accordance with our Job Applicant</p>]]></description>
+<p>By applying for this position and submitting your resume and application materials, you consent to the processing of your personal information in accordance with our Job Applicant Privacy Statement available on our website at www.iren.com.</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b145884fa56ca49a57184f2?src=adzuna]]></url>
     <location><![CDATA[Sydney, New South Wales]]></location>
     <country><![CDATA[AU]]></country>
@@ -601,7 +850,7 @@
 </ul>
 <p>We value diverse perspectives and believe that skills can be developed. If you’re passionate about this role, we want to hear from you — whether you meet every criteria or not. Your unique experiences might be exactly what we need!</p>
 <p>IREN is an equal opportunity employer that is committed to creating an inclusive workplace. We are committed to evaluating qualified applicants and do not discriminate against protected characteristics under applicable legislation. This job will remain posted until filled. While we appreciate all applications we receive, we are only able to contact candidates under consideration.</p>
-<p>By applying for this position and submitting your resume and application materials, you consent to the processing of your personal information in accordance with our Job Applicant</p>]]></description>
+<p>By applying for this position and submitting your resume and application materials, you consent to the processing of your personal information in accordance with our Job Applicant Privacy Statement available on our website at www.iren.com.</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b145884d90a7334f1b9709e?src=adzuna]]></url>
     <location><![CDATA[Sydney, New South Wales]]></location>
     <country><![CDATA[AU]]></country>
@@ -611,6 +860,205 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-12-05T18:31:32.464Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b14563c6be3670eeea2510e]]></id>
+    <title><![CDATA[Calculation Engine Engineer]]></title>
+    <description><![CDATA[<h3>About the Role</h3>
+<p>Carrier is seeking a passionate and experienced Calculation Engine Engineer to join our Modeling and Simulation team. This role is critical to the development and deployment of best‑in‑class calculation platforms that support Carrier’s commercial HVAC equipment portfolio.</p>
+<p>In this position, you will apply advanced thermodynamics, heat transfer, and numerical methods to develop robust, scalable calculation engines that enable optimized product selection and superior customer solutions. You will collaborate closely with marketing, product engineering, and global stakeholders to translate customer and business needs into high‑performance engineering models.</p>
+<h3>Key Responsibilities</h3>
+<p>In this role, you will:</p>
+<ul>
+<li>Design, develop, and maintain state‑of‑the‑art calculation engines that support Carrier’s commercial HVAC product offerings and sales tools.</li>
+<li>Apply expertise in heat transfer, thermodynamics, and numerical methods to develop accurate and reliable engineering algorithms.</li>
+<li>Collaborate with optimization engineers to develop advanced algorithms that enable optimal system selection and performance predictions.</li>
+<li>Work cross‑functionally with marketing, product engineering, and global teams to understand customer requirements and translate them into technical solutions.</li>
+<li>Support the integration and deployment of calculation engines into Carrier’s modeling and configuration platforms.</li>
+<li>Ensure model accuracy, robustness, scalability, and maintainability through validation, testing, and continuous improvement.</li>
+<li>Contribute to technical documentation and knowledge sharing across teams.</li>
+</ul>
+<h3>Requirements</h3>
+<ul>
+<li>Minimum of 2+ years of relevant engineering experience with a Master’s degree</li>
+</ul>
+<ul>
+<li>Strong foundational knowledge of:</li>
+</ul>
+<p>Heat transfer</p>
+<ul>
+<li>Thermodynamics</li>
+</ul>
+<ul>
+<li>Numerical analysis</li>
+</ul>
+<ul>
+<li>Nonlinear algebraic and differential equation systems</li>
+</ul>
+<p>Hands‑on programming experience in one or more of the following: Python, Modelica, C++ or related programming languages.</p>
+<p>Engineering experience in design, analysis, or application of HVAC/R or power plant equipment.</p>
+<p>Strong verbal and written communication skills.</p>
+<p>Proven ability to collaborate effectively across functions and global teams.</p>
+<p>Ability to work independently while thriving in a collaborative team environment.</p>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>Experience developing and maintaining software across multiple programming languages.</li>
+<li>Experience leading or mentoring technical teams or delivering engineering tools/models to meet stakeholder requirements.</li>
+<li>Familiarity with optimization techniques, simulation platforms, or product configuration systems.</li>
+<li>Master’s degree in Thermal Engineering, Refrigeration and Air‑Conditioning, Fluid Machinery, or a related engineering discipline.</li>
+</ul>
+<h3>Benefits</h3>
+<p>We are committed to offering competitive benefits programs for all of our employees, and enhancing our programs when necessary.</p>
+<ul>
+<li>Have peace of mind and body with our health insurance</li>
+</ul>
+<ul>
+<li>Drive forward your career through professional development opportunities</li>
+</ul>
+<p><b>Our commitment to you</b></p>
+<p>Our greatest assets are the expertise, creativity and passion of our employees.We strive to provide a great place to work that attracts, develops and retains the best talent, promotes employee engagement, fosters teamwork and ultimately drives innovation for the benefit of our customers. We strive to create an environment where you feel that you belong, with diversity and inclusion as the engine to growth and innovation. We develop and deploy best-in-class programs and practices, providing enriching career opportunities, listening to employee feedback and always challenging ourselves to do better. This is<i>The Carrier Way</i>.</p>
+<p>Join us and make a difference.</p>
+<p><b>Apply Now!</b></p>
+<p><b>Carrier is An Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or veteran status, age or any other federally protected class.</b></p>
+<p><b>Job Applicant's Privacy Notice:</b></p>
+<p>Click on this [link](https://www.corporate.carrier.com/legal/privacy-notice-job-applicant/) to read the Job Applicant's Privacy Notice</p>
+<h3>Share This Job</h3>
+<ul>
+<li>[X](https://x.com/intent/post?text=Calculation&amp;#x2B;Engine&amp;#x2B;Engineer&amp;url=https://jobs.carrier.com/en/job/santa-catarina/calculation-engine-engineer/29289/94043159824?utm_source=twitter.com%26utm_medium=social_post%26utm_campaign=Carrier_social)</li>
+</ul>
+<ul>
+<li>[Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fjobs.carrier.com%2fen%2fjob%2fsanta-catarina%2fcalculation-engine-engineer%2f29289%2f94043159824%3futm_source%3dfacebook.com%26utm_medium%3dsocial_post%26utm_campaign%3dCarrier_social)</li>
+</ul>
+<ul>
+<li>[LinkedIn](http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fjobs.carrier.com%2fen%2fjob%2fsanta-catarina%2fcalculation-engine-engineer%2f29289%2f94043159824%3futm_source%3dlinkedin.com%26utm_medium%3dsocial_post%26utm_campaign%3dCarrier_social&amp;title=Calculation&amp;#x2B;Engine&amp;#x2B;Engineer)</li>
+</ul>
+<ul>
+<li>[Email](/cdn-cgi/l/email-protection#d9e6aaacbbb3bcbaade49ab8b5baacb5b8adb0b6b7fcebe99cb7beb0b7bcfcebe99cb7beb0b7bcbcabffb8b4a9e2bbb6bda0e4b1adada9aafceab8fcebbffcebbfb3b6bbaaf7bab8ababb0bcabf7bab6b4fcebbfbcb7fcebbfb3b6bbfcebbfaab8b7adb8f4bab8adb8abb0b7b8fcebbfbab8b5baacb5b8adb0b6b7f4bcb7beb0b7bcf4bcb7beb0b7bcbcabfcebbfebe0ebe1e0fcebbfe0ede9edeae8ece0e1ebedfceabfacadb486aab6acabbabcfceabdbcb4b8b0b5fcebefacadb486b4bcbdb0acb4fceabdaab6bab0b8b586a9b6aaadfcebefacadb486bab8b4a9b8b0beb7fceabd9ab8ababb0bcab86aab6bab0b8b5)</li>
+</ul>
+<p>Explore Location</p>
+<h3>Explore Jobs at Carrier</h3>
+<ul>
+<li>[Featured Jobs](#featured-jobs-tab)</li>
+</ul>
+<ul>
+<li>[Recently Viewed Jobs](#recently-viewed-jobs-tab)</li>
+</ul>
+<ul>
+<li>[Saved Jobs](#saved-jobs-tab)</li>
+</ul>
+<p>You currently have no recently viewed jobs.</p>
+<p>You currently have no recently viewed jobs.</p>
+<h3>Explore More at Carrier</h3>
+<h3>Inclusion</h3>
+<p>Carrier remains steadfast in our goal to create a workplace that is truly and genuinely inclusive, and where all employees feel like they <b>_belong</b>.</p>
+<h3>Carrier Business Services</h3>
+<p>Explore Careers in Carrier Business Services.</p>
+<h3>Who We Are: About Carrier</h3>
+<p>For over a century we have led the way. Today, we're redefining what's possible. We are the new Carrier.</p>
+<h3>Carrier Unscripted: Why Employees Love Carrier</h3>
+<p>There's no script for changing the world. Hear what current employees have to say about working with Carrier.</p>
+<h3>Work With Us - Why Carrier?</h3>
+<p>Learn more about working at Carrier.</p>
+<p>[](https://www.corporate.carrier.com/careers/work-with-us/)</p>
+<h3>Get Job Alerts</h3>
+<p>Sign up below to receive job alerts, our monthly newsletter and advice from our recruiters straight to your inbox.</p>
+<p>Sign Up</p>
+<h3>Check Application Status</h3>
+<p>Already applied for a job at Carrier? Log in to check your application's status.</p>
+<h3>Join Our Talent Community</h3>
+<p>Not seeing the right role right now? Join our Talent Community and be the first to hear about new opportunities.</p>
+<h3>WORKPLACE NOTICES</h3>
+<ul>
+<li>[EEO is the Law](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.EEO%20is%20the%20Law.English%20(002).pdf)</li>
+</ul>
+<ul>
+<li>[EEO is the Law - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.EEO%20is%20the%20Law.Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[OFCCP EEO Supplement](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.OFCCP_EEO_Supplement_English.pdf)</li>
+</ul>
+<ul>
+<li>[OFCCP EEO Supplement - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.OFCCP_EEO_Supplement_Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[E-Verify Participation](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.E-Verify%20Participation.English%20(003).pdf)</li>
+</ul>
+<ul>
+<li>[E-Verify Participation - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.E-Verify%20Participation.Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[FMLA Pay Transparency](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.FMLA.pdf)</li>
+</ul>
+<ul>
+<li>[Right to Work](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.Right%20to%20Work_English.pdf)</li>
+</ul>
+<ul>
+<li>[Right to Work - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.Right%20to%20Work_English.pdf)</li>
+</ul>
+<ul>
+<li>[Request an Accommodation](/cdn-cgi/l/email-protection#97d4f6e5e5fef2e5b9c5f2f4e5e2fee3fef9f0d7f4f6e5e5fef2e5b9f4f8fa)</li>
+</ul>
+<ul>
+<li>[Candidate Account Assistance](/cdn-cgi/l/email-protection#c7a4a6b5b5aea2b5e9b5a2a4b5b2aeb3aea9a087a4a6b5b5aea2b5e9a4a8aa)</li>
+</ul>
+<ul>
+<li>[Twitter](https://twitter.com/carrier)</li>
+</ul>
+<ul>
+<li>[Facebook](https://www.facebook.com/CarrierGlobal/)</li>
+</ul>
+<ul>
+<li>[Instagram](https://www.instagram.com/carrier/)</li>
+</ul>
+<ul>
+<li>[Our Company ](https://corporate.carrier.com/our-company)</li>
+</ul>
+<ul>
+<li>[Corporate Responsibility](https://corporate.carrier.com/corporate-responsibility/)</li>
+</ul>
+<ul>
+<li>[News](https://www.corporate.carrier.com/news/)</li>
+</ul>
+<ul>
+<li>[Our Segments](https://corporate.carrier.com/our-segments/)</li>
+</ul>
+<p>&amp;copy; 2026 Carrier. All Rights Reserved.</p>
+<ul>
+<li>[Privacy Notice](https://corporate.carrier.com/legal/privacy-notice/)</li>
+</ul>
+<ul>
+<li>[Sitemap](/sitemap)</li>
+</ul>
+<ul>
+<li>[Terms of Use](https://corporate.carrier.com/legal/terms-of-use/)</li>
+</ul>
+<ul>
+<li>[Cookie Preference](/cookie-management)</li>
+</ul>
+<p>By submitting the form, I understand that my data will be processed according to the [Job Applicant Privacy Notice](https://www.carrier.com/us/en/privacy-notice-job-applicant/) to reply to my request and receive a notification for the posted job updates in my selected categories.</p>
+<h3>Job Alerts</h3>
+<p>Email Address</p>
+<p>First Name</p>
+<p>Last Name</p>
+<p>Areas of InterestSelect a category, location, or category/location pair, and click "Add" to create your job alert. Sign up for multiple categories/locations to stay on top of all the latest opportunities at Carrier.Job CategorySelect a Job CategoryAdministrationAftermarket &amp; ServiceDigital TechnologyEarly CareersEH&amp;SEngineeringFinanceGeneral ManagementHuman ResourcesLegalMarketing &amp; CommunicationsOperationsQualityRemoteSalesStrategic PlanningSupply Chain</p>
+<p>Location</p>
+<p>Add</p>
+<ul>
+<li>Engineering, Santa Catarina, Nuevo Le&amp;#xF3;n, Mexico[Remove](#)</li>
+<li>[Remove](#)</li>
+</ul>
+<p>Want to be the first to know about a job opportunity that matches your profile? Make sure you click this box so our Carrier Recruitment Team can contact you proactively in case of an interesting job opportunity for youSelectYes</p>
+<p>Confirm Email</p>
+<p>Subscribe</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b14563c6be3670eeea2510e?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Carrier]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-05T18:21:48.575Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b131d3105935ba167751945]]></id>
@@ -6582,7 +7030,7 @@
 <p>This position requires working onsite five days a week.Visa Sponsorship is not available for this position. <b>Posting Dates:</b></p>
 <p>December 3, 2026 - December 20, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b11b0d7576146bdcabda40b?src=adzuna]]></url>
-    <location><![CDATA[Melbourne, Perth, Brisbane, AU]]></location>
+    <location><![CDATA[Melbourne, Perth, Brisbane, Victoria]]></location>
     <country><![CDATA[AU]]></country>
     <remote>0</remote>
     <company><![CDATA[Caterpillar]]></company>
@@ -11723,105 +12171,6 @@
     <contract_type>contract</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-12-02T18:02:20.687Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b0f2cb63d7c62f8a21b7bdb]]></id>
-    <title><![CDATA[Senior Software Engineer - ServiceNow Platform (ITSM/CSM) - Bengaluru, Karnātaka, India]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>We are seeking a highly skilled senior software engineer with strong expertise in ServiceNow, hands-on knowledge &amp; prior experience with ServiceNow on various modules like ITSM, CSM, Service Portal along with strong ServiceNow technical platform foundation skills. The candidate should bring solid technical depth in ServiceNow development and integrations experience along with strong functional knowledge of areas like Customer Service, Asset Management and Service Management.</p>
-<p>Candidate will be responsible for the managing and maintaining ServiceNow Platform (ITSM, ITOM, CSM, Service Portal) which will include hands-on development in ServiceNow for various platform initiatives (security, monitoring, availability, compliance, integrations etc), managing day to day business support (Incidents, root cause analysis) and developing permanent fixes and enhancements. Candidate should support and contribute to AI, AIOps initiatives to build platform automation and solving business problems using AI automations</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Engage: In daily, weekly scrum meetings &amp; related activities</li>
-</ul>
-<ul>
-<li>Engage: In Incident &amp; Problem Management</li>
-</ul>
-<ul>
-<li>Root Cause Analysis (RCA): Investigate recurring issues, identify root causes, and implement preventive solutions to improve platform resilience</li>
-</ul>
-<ul>
-<li>Designs and develop enhancements</li>
-</ul>
-<ul>
-<li>Platform Maintenance: Perform routine health checks, monitor system performance, integration failures</li>
-</ul>
-<ul>
-<li>Platform Maintenance: Upgrade plan and activities for ServiceNow releases</li>
-</ul>
-<ul>
-<li>Release &amp; Deployment: Support release validations, post-release monitoring, and deployment checklists</li>
-</ul>
-<ul>
-<li>Documentation &amp; Training: maintain technical runbooks, troubleshooting guides, and knowledge base articles</li>
-</ul>
-<ul>
-<li>Owns detail design and build of integrations with ServiceNow</li>
-</ul>
-<ul>
-<li>Conducts design reviews, provide technical leadership</li>
-</ul>
-<ul>
-<li>Improve AI Literacy &amp; contribute to AI / AIOps initiatives</li>
-</ul>
-<ul>
-<li>Ensure adherence to code quality, unit testing, and security standards</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's or master's degree in computer science or technology or equivalent field</li>
-</ul>
-<ul>
-<li>10+ years of industry proven overall experience, with minimum of 7 years in ServiceNow</li>
-</ul>
-<ul>
-<li>Proven / Hands-on experience in delivering ServiceNow technical solutions</li>
-</ul>
-<p>Must-Have Skills</p>
-<ul>
-<li>Advance level of experience and knowledge of ServiceNow Platform</li>
-</ul>
-<ul>
-<li>Strong hands-on experience in ServiceNow</li>
-</ul>
-<ul>
-<li>Strong technical knowledge (UI Actions, Imports, transforms, Menus, workflows, catalog requests, Scripting, Business Rules, Jobs etc. )</li>
-</ul>
-<ul>
-<li>Experience with Web services, Integration protocols, integration hub/spokes, SOAP/REST based APIs</li>
-</ul>
-<ul>
-<li>Well versed with ITSM concepts (change, problem, incidents)</li>
-</ul>
-<ul>
-<li>Strong knowledge of AngularJS, JavaScript, client server scripting in ServiceNow</li>
-</ul>
-<ul>
-<li>Good to have understanding of CSM (Customer Service Management) in ServiceNow</li>
-</ul>
-<ul>
-<li>Good to have experience with mid-server, CMDB data models, classes, relationship</li>
-</ul>
-<p>Differentiator skills</p>
-<ul>
-<li>ServiceNow certified engineer</li>
-</ul>
-<ul>
-<li>AI, AIOps and machine learning skills within or outside of ServiceNow</li>
-</ul>
-<p>Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing [this form](https://forms.office.com/pages/responsepage.aspx?id=cbKtcscv_kql7p3mpZ9r-50RYwLmhPpKtmEYPKOcl8hURTBBN0xMTllDRVc0VkJUSEYxMEk1V0NJQS4u&amp;origin=lprLink).</p>
-<p>Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law.</p>
-<p><b>We use artificial intelligence in our hiring process. Learn more </b>[<b>here</b>](https://careers.equinix.com/equinix-ai-guidance-for-candidates)<b>.</b></p>
-<p>This posting is a new position within our organization.<i>*</i>*</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b0f2cb63d7c62f8a21b7bdb?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Equinix]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-01T20:23:18.315Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b0f2cb563912820ad3a1258]]></id>
@@ -27795,6 +28144,75 @@
     <date><![CDATA[2026-11-25T19:43:22.760Z]]></date>
   </job>
   <job>
+    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
+    <title><![CDATA[Senior AI Engineer]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
     <title><![CDATA[Transformation & Continuous Improvement Specialist]]></title>
     <description><![CDATA[<p>IND | Bangalore | 12/3, Bommasandra</p>
@@ -34445,103 +34863,6 @@
     <date><![CDATA[2026-11-23T20:33:33.967Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b04a2bae49ae3e8a14a2c70]]></id>
-    <title><![CDATA[Senior Software Engineer - ServiceNow Platform - Bengaluru, Karnātaka, India]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>We are seeking a highly skilled senior software engineer with strong expertise in ServiceNow, hands-on knowledge &amp; prior experience with ServiceNow on various modules like ITSM, CSM, Service Portal along with strong ServiceNow technical platform foundation skills. The candidate should bring solid technical depth in ServiceNow development and integrations experience along with strong functional knowledge of areas like Customer Service, Asset Management and Service Management.</p>
-<p>Candidate will be responsible for the managing and maintaining ServiceNow Platform (ITSM, ITOM, CSM, Service Portal) which will include hands-on development in ServiceNow for various platform initiatives (security, monitoring, availability, compliance, integrations etc), managing day to day business support (Incidents, root cause analysis) and developing permanent fixes and enhancements. Candidate should support and contribute to AI, AIOps initiatives to build platform automation and solving business problems using AI automations</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Engage: In daily, weekly scrum meetings &amp; related activities</li>
-</ul>
-<ul>
-<li>Engage: In Incident &amp; Problem Management</li>
-</ul>
-<ul>
-<li>Root Cause Analysis (RCA): Investigate recurring issues, identify root causes, and implement preventive solutions to improve platform resilience.</li>
-<li>Designs and develop enhancements</li>
-</ul>
-<ul>
-<li>Platform Maintenance: Perform routine health checks, monitor system performance, integration failures</li>
-</ul>
-<ul>
-<li>Platform Maintenance: Upgrade plan and activities for ServiceNow releases</li>
-</ul>
-<ul>
-<li>Release &amp; Deployment: Support release validations, post-release monitoring, and deployment checklists</li>
-</ul>
-<ul>
-<li>Documentation &amp; Training: maintain technical runbooks, troubleshooting guides, and knowledge base articles</li>
-</ul>
-<ul>
-<li>Owns detail design and build of integrations with ServiceNow</li>
-</ul>
-<ul>
-<li>Conducts design reviews, provide technical leadership</li>
-</ul>
-<ul>
-<li>Improve AI Literacy &amp; contribute to AI / AIOps initiatives</li>
-</ul>
-<ul>
-<li>Ensure adherence to code quality, unit testing, and security standards</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's or master's degree in computer science or technology or equivalent field</li>
-</ul>
-<ul>
-<li>10+ years of industry proven overall experience, with minimum of 7 years in ServiceNow</li>
-</ul>
-<ul>
-<li>Proven / Hands-on experience in delivering ServiceNow technical solutions</li>
-</ul>
-<p>Must-Have Skills</p>
-<ul>
-<li>Advance level of experience and knowledge of ServiceNow Platform</li>
-</ul>
-<ul>
-<li>Strong hands-on experience in ServiceNow</li>
-</ul>
-<ul>
-<li>Strong technical knowledge (UI Actions, Imports, transforms, Menus, workflows, catalog requests, Scripting, Business Rules, Jobs etc. )</li>
-</ul>
-<ul>
-<li>Experience with Web services, Integration protocols, integration hub/spokes, SOAP/REST based APIs</li>
-</ul>
-<ul>
-<li>Well versed with ITSM concepts (change, problem, incidents)</li>
-</ul>
-<ul>
-<li>Strong knowledge of AngularJS, JavaScript, client server scripting in ServiceNow</li>
-</ul>
-<ul>
-<li>Good to have understanding of CSM (Customer Service Management) in ServiceNow</li>
-</ul>
-<ul>
-<li>Good to have experience with mid-server, CMDB data models, classes, relationship</li>
-</ul>
-<p>Differentiator skills</p>
-<ul>
-<li>ServiceNow certified engineer</li>
-</ul>
-<ul>
-<li>AI, AIOps and machine learning skills within or outside of ServiceNow</li>
-</ul>
-<p>Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing [this form](https://forms.office.com/pages/responsepage.aspx?id=cbKtcscv_kql7p3mpZ9r-50RYwLmhPpKtmEYPKOcl8hURTBBN0xMTllDRVc0VkJUSEYxMEk1V0NJQS4u&amp;origin=lprLink).</p>
-<p>Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law.</p>
-<p><b>We use artificial intelligence in our hiring process. Learn more </b>[<b>here</b>](https://careers.equinix.com/equinix-ai-guidance-for-candidates)<b>.</b></p>
-<p>This posting is a new position within our organization.<i>*</i>*</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b04a2bae49ae3e8a14a2c70?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Equinix]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-23T20:31:54.938Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b04a2ba31bc7efe1438fa5b]]></id>
     <title><![CDATA[Staff GenAI Engineer - Evaluation & Trust - Bengaluru, Karnātaka, India]]></title>
     <description><![CDATA[<h3>Job Summary</h3>
@@ -38208,20 +38529,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-21T18:33:45.670Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b01e40995c64780dcce0f94]]></id>
-    <title><![CDATA[Logistics Technician]]></title>
-    <description><![CDATA[<p>Perform assigned tasks and escalate issues during high-volume work activity or escalation-based situations under the guidance of more experienced Data Center colleagues. Coordinate with suppliers to initiate warranty claim and process failed vendor hardware devices. This includes information processing, packaging, shipment, and receipt of return for Return Merchandise Authorization (RMA) devices following all Service Level Agreements (SLAs) related to RMA warranty process. Develop working knowledge of stock control and inventory management practices and procedures. Ensure accurate documentation of incoming and outgoing deliveries as well as records. Perform cycle audits and data corrections to ensure all inventory controls are met. Help to reconcile and report inventory discrepancies. Ensure detailed physical inventory tracking and staging. Comply with all security and data management policies. Embody our culture and values. Graduation / Diploma with 6 months experience or an internship in inventory management, retail, warehouse management, or a related field These requirements include, but are not limited to the following specialized security screenings: 1+ years' experience in warehouse/supply chain in an information technology (IT) environment, IT, and/or logistics, operating heavy-load movement equipment (e.g., forklift, pallet jacks, chassis lifts) for a large corporation OR equivalent experience.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b01e40995c64780dcce0f94?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>5</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-21T18:33:45.239Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b01df42d1afb84752a064de]]></id>
@@ -50224,6 +50531,75 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
+    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb68a8c442b427d9e81c37]]></id>
@@ -88286,112 +88662,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-10-26T18:06:31.051Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6ade73a2b9e3cddbba3d6a9f]]></id>
-    <title><![CDATA[Senior Staff Data Scientist - Bengaluru, Karnātaka, India]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>The Senior Data Scientist designs and deploys statistical, forecasting, and machine learning solutions to solve complex business problems. This role works with cross-functional teams to build production-ready models, generate actionable insights, and improve planning and decision-making at scale.</p>
-<p>The role requires strong expertise in statistics, time series analysis, probabilistic forecasting, machine learning, and Google Cloud Platform (GCP).</p>
-<h3>Responsibilities</h3>
-<p>Statistical Modeling &amp; Forecasting</p>
-<ul>
-<li>Build and deploy statistical and probabilistic forecasting models for demand, capacity, and trend analysis</li>
-</ul>
-<ul>
-<li>Apply time series methods including regression-based models, ARIMA/SARIMA, and state-space models</li>
-</ul>
-<ul>
-<li>Define modeling assumptions, forecast uncertainty, and evaluation methods</li>
-</ul>
-<p>Machine Learning &amp; Predictive Modeling</p>
-<ul>
-<li>Build and deploy machine learning models for forecasting and prediction, including regression, tree-based models, gradient boosting and neural networks</li>
-</ul>
-<ul>
-<li>Select statistical or ML approaches based on accuracy, interpretability, robustness, and operational needs</li>
-</ul>
-<ul>
-<li>Develop features and run experiments to improve model performance</li>
-</ul>
-<p>MLOps &amp; Production Deployment</p>
-<ul>
-<li>Own the model lifecycle, including development, backtesting, deployment, monitoring, and retraining</li>
-</ul>
-<ul>
-<li>Implement model monitoring, performance tracking, and data drift detection</li>
-</ul>
-<ul>
-<li>Ensure models are versioned, reproducible, and production-ready</li>
-</ul>
-<p>Data Engineering &amp; Modeling</p>
-<ul>
-<li>Perform exploratory data analysis, feature engineering, and hypothesis testing on large, complex datasets</li>
-</ul>
-<ul>
-<li>Identify data requirements for forecasting and predictive modeling, including key inputs, data gaps, and quality needs</li>
-</ul>
-<ul>
-<li>Work with big data technologies and distributed data processing to support scalable modeling</li>
-</ul>
-<ul>
-<li>Partner with data engineering teams to ensure data quality, availability, and efficient data pipelines</li>
-</ul>
-<p>Visualization &amp; Insights</p>
-<ul>
-<li>Create visualizations to communicate forecasts, trends, and model outputs</li>
-</ul>
-<ul>
-<li>Translate model results into actionable insights for business and operational stakeholders</li>
-</ul>
-<p>Collaboration &amp; Stakeholder Engagement</p>
-<ul>
-<li>Work closely with product managers, engineers, and business teams to define forecasting and analytics requirements</li>
-</ul>
-<ul>
-<li>Communicate modeling approaches, assumptions, and results clearly to technical and non-technical stakeholders</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>5+ years of experience in data science, applied statistics, or machine learning</li>
-</ul>
-<ul>
-<li>Strong foundation in statistics and experience applying statistical methods in production</li>
-</ul>
-<ul>
-<li>Proven experience with time series analysis and probabilistic forecasting</li>
-</ul>
-<ul>
-<li>Hands-on experience with machine learning models such as regression, boosting, and neural networks</li>
-</ul>
-<ul>
-<li>Experience owning production data science models, including deployment and monitoring</li>
-</ul>
-<ul>
-<li>Experience working with large datasets and using SQL and Python for analytical and modeling workflows</li>
-</ul>
-<ul>
-<li>Proficiency in Python and common DS/ML libraries (e.g., pandas, NumPy, scikit-learn, statsmodels, PyTorch/TensorFlow)</li>
-</ul>
-<ul>
-<li>Experience working on Google Cloud Platform (GCP)</li>
-</ul>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Statistics, Mathematics, Data Science, or a related quantitative field</li>
-</ul>
-<p>Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing [this form](https://forms.office.com/pages/responsepage.aspx?id=cbKtcscv_kql7p3mpZ9r-50RYwLmhPpKtmEYPKOcl8hURTBBN0xMTllDRVc0VkJUSEYxMEk1V0NJQS4u&amp;origin=lprLink).</p>
-<p>Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law.</p>
-<p><b>We use artificial intelligence in our hiring process. Learn more </b>[<b>here</b>](https://careers.equinix.com/equinix-ai-guidance-for-candidates)<b>.</b></p>
-<p>This posting is a new position within our organization.<i>*</i>*</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ade73a2b9e3cddbba3d6a9f?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Equinix]]></company>
-    <category>29</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-25T21:24:50.976Z]]></date>
   </job>
   <job>
     <id><![CDATA[6ade66a24a25426b67accd74]]></id>
@@ -129488,92 +129758,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-30T04:22:58.601Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6abc8ea153b7a94938a65ac0]]></id>
-    <title><![CDATA[DGM Direct Procurement Sourcing Management]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<h3>INTRODUCTION</h3>
-<ul>
-<li>The Busway business is one of the fast-growing product lines within Low Voltage Power Products, manufacturing sheet-metal fabricated busway enclosures, housings, joints and copper/aluminium bus-bar assemblies for power distribution.</li>
-<li>This position is a Strategic Sourcing Buyer for the Busway category who will also act as the Procurement Manager, owning end-to-end procurement for the plant – sheet metal, fabrication, bus-bar/conductor materials, hardware, insulation and packaging.</li>
-<li>The role requires deep, hands-on understanding of sheet metal costing (clean-sheet / should-cost), press-shop and fabrication processes (laser cutting, CNC punching/bending, welding, powder coating), and sourcing from vendors in switchgear, busway, panel-building or similar sheet-metal-intensive industries.</li>
-</ul>
-<p>The incumbent will design and implement the annual procurement operating plan for the plant, driving cost, quality, delivery and localization targets while managing the local supplier base end-to-end.</p>
-<h3>RESPONSIBILITIES</h3>
-<p><b>1\. CATEGORY BUYER / PROCUREMENT MANAGER:</b></p>
-<p><b>Spend Management:</b></p>
-<ul>
-<li>Own the full procurement spend of the plant for sheet metal, fabricated parts, bus-bar/conductor material, hardware and consumables – supplier selection, development and Supplier Qualification (SAM).</li>
-<li>Manage supplier performance management, spend analytics, needs preparation and Annual Procurement &amp; Purchasing Planning (APOP) for the Busway category.</li>
-<li>Coordinate effectively with Regional and Global Busway/sheet-metal category teams to formulate and execute category strategies at plant level.</li>
-<li>Own contract management and procurement risk management, including single/mono-source mitigation.</li>
-</ul>
-<p><b>Sheet Metal &amp; Part / Component Development:</b></p>
-<ul>
-<li>Lead RFQ/RFP issuance, negotiations, PPAP/APQP coordination, pricing agreements and MSA/LTC/QTC coordination with fabrication and sheet-metal suppliers.</li>
-<li>Drive tooling and capex negotiations for press tools, dies and fixtures with fabrication vendors.</li>
-<li>Validate supplier quotes using clean-sheet costing / should-cost models for sheet metal (material yield, cycle time, press tonnage, tooling amortization, surface treatment/powder coating cost build-up).</li>
-</ul>
-<p><b>Cost Reduction / Productivity:</b></p>
-<ul>
-<li>Deliver annual cost reduction targets through negotiation preparation, should-cost analysis, external benchmarking, multi-year agreements, change of supplier, Value Engineering/Value Analysis (VAVE) and localization.</li>
-<li>Identify and implement design-for-sourcing and design-for-manufacturing opportunities in sheet metal parts jointly with Engineering.</li>
-</ul>
-<p><b>Plant Procurement Management &amp; Supply Continuity:</b></p>
-<ul>
-<li>Act as the single point of contact for all plant-level procurement activities, ensuring uninterrupted material flow to the shop floor (line-side feeding, inventory norms, VMI where applicable).</li>
-<li>Collaborate with the plant Supply Chain team to ensure smooth material flow from suppliers and resolve day-to-day supply escalations.</li>
-<li>Drive alternate sourcing / change of supplier initiatives to secure supply continuity and avoid single-source or mono-source risk.</li>
-</ul>
-<p><b>Collaboration with Cross Functions:</b></p>
-<ul>
-<li>Partner closely with Plant Operations, Quality and Engineering to improve productivity, quality and on-time delivery for the Busway line.</li>
-</ul>
-<h3>REQUIRED COMPETENCIES</h3>
-<ul>
-<li>Proven, hands-on experience in the Busway business or a closely related sheet-metal-intensive electrical/switchgear industry.</li>
-<li>Deep, practical understanding of sheet metal costing and sourcing – clean-sheet costing, press-shop processes, laser cutting, CNC bending, welding, fabrication and powder coating/surface finishing.</li>
-<li>Working knowledge of busway/switchgear components – enclosures, bus-bar assemblies (copper/aluminium), joints, insulation and their supplier base.</li>
-<li>Demonstrated experience acting as a Plant Procurement Manager – owning plant-level supply continuity, vendor management and cross-functional coordination.</li>
-<li>Strong negotiation, project management and cross-functional leadership skills in a matrix, multi-BU environment.</li>
-<li>Entrepreneurial, customer-focused, comfortable challenging status quo and driving change.</li>
-<li>Digitally savvy – keen to apply digital tools to improve procurement efficiency.</li>
-<li>Strong communication skills; fluent in English.</li>
-</ul>
-<h3>REQUIREMENTS</h3>
-<p>B.Tech / B.E. – Mechanical Engineering (Electrical background also considered)</p>
-<ul>
-<li>Minimum 10-15 years of experience in Strategic Sourcing / Procurement, with substantial exposure to the Busway business or a similar sheet-metal-fabrication-intensive industry (switchgear, panel building, enclosures, electrical equipment manufacturing).</li>
-<li>Deep, hands-on understanding of sheet metal costing and sourcing – clean-sheet cost methodology, press shop economics, tooling investment, laser cutting, CNC bending/punching, welding and powder coating.</li>
-<li>Strong knowledge of buy analysis, should-cost/clean-sheet costing and BOM-level cost breakdowns for fabricated and bus-bar/conductor parts.</li>
-<li>Prior experience acting as a Plant Procurement Manager – owning end-to-end plant procurement, supplier management and supply continuity.</li>
-<li>Hands-on experience with rebalancing / localization of critical sheet metal and fabricated parts.</li>
-<li>Experience working in a matrix environment across organizations and functions.</li>
-<li>Strong leadership, negotiation and performance management skills.</li>
-</ul>
-<p>Domain expertise in Busway / Sheet Metal Fabrication and technically sound in cost engineering</p>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>Your Career, Your Way​ \| Schneider Electric Careers</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6abc8ea153b7a94938a65ac0?src=adzuna]]></url>
-    <location><![CDATA[Hyderabad, Telangana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>1</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-30T04:22:57.997Z]]></date>
   </job>
   <job>
     <id><![CDATA[6abc8ea010cc03dad5b6eebe]]></id>
@@ -204876,6 +205060,54 @@
     <date><![CDATA[2026-09-10T08:11:06.459Z]]></date>
   </job>
   <job>
+    <id><![CDATA[6aa2661a555c6390ff757dc8]]></id>
+    <title><![CDATA[Apprentice - Mechanical]]></title>
+    <description><![CDATA[<p>Our culture believes in POWERING YOUR POTENTIAL. We provide global opportunities to develop your career, make your community a better place and work with today’s most innovative thinkers to solve the world’s toughest problems.</p>
+<p>We believe in flexibility for you to explore your passions while making an impact through meaningful work within our inclusive workforce. That’s what #LifeAtCummins is all about.</p>
+<p>Working under the supervision of a qualified Cummins Technician, you will learn everything that comes with the diagnosis and repair of Cummins engines and products.</p>
+<p><b>What’s in it for you?</b></p>
+<ul>
+<li>Earn while you learn, we pay above award rates.</li>
+<li>Mechanical starter toolkit provided upon commencement.</li>
+<li>Obtain a nationally recognized Certificate III trade qualification.</li>
+<li>Complete off-the-job TAFE/Registered Training Organization study.</li>
+<li>Receive structured on-the-job training, under the supervision of our Regional Capability Trainers, as well as the qualified technicians and supervisors in your workshop.</li>
+<li>Gain your experience working on a range of our world class Cummins engine products.</li>
+<li>Improve your technical expertise by completing a range of engine product training with Cummins Technical Trainers as you progress through your apprenticeship.</li>
+</ul>
+<h3>About you</h3>
+<p><b>Cummins are looking for applicants with the following attributes:</b></p>
+<ul>
+<li>A positive attitude and eagerness to learn.</li>
+<li>A passion for working on our products and in the industry.</li>
+<li>Excellent communication skills and the ability to work well in a team.</li>
+<li>Excellent level of language, literacy, and numeracy skills</li>
+<li>A willingness to work across regional areas and rotate through different departments to gain experience on automotive, industrial, marine, and mining engine products as you progress through your apprenticeship.</li>
+<li>Right to work in Australia</li>
+<li>Preference to have completed year 12 or equivalent.</li>
+<li>A strong focus on safety and wellbeing that will lead to a successful career at Cummins.</li>
+<li>Willingness to embrace diversity and make Cummins a great place to work.</li>
+</ul>
+<p><b>At Cummins, we are an equal opportunity employer dedicated to diversity in the workplace. Our policy is to provide equal employment opportunities to all qualified persons without regard to race, gender, colour, disability, national origin, age, religion, union affiliation, sexual orientation, veteran status, citizenship, gender identity and/or expression, or other status protected by law.</b></p>
+<p>.</p>
+<p><b>Job</b>  Service</p>
+<p><b>Organization</b>  Cummins Inc.</p>
+<p><b>Role Category</b>  On-site with Flexibility</p>
+<p><b>Job Type</b>  Apprenticeship</p>
+<p><b>ReqID</b>  2432174</p>
+<p><b>Relocation Package</b>  No</p>
+<p><b>100% On-Site</b>  No</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa2661a555c6390ff757dc8?src=adzuna]]></url>
+    <location><![CDATA[Pooraka, South Australia]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Cummins]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-10T08:11:06.147Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6aa2661128fef44c607b5640]]></id>
     <title><![CDATA[Technician - Mechanical]]></title>
     <description><![CDATA[<p>We are looking for a talented Diesel Technician to join our high performing team in Wetherill Park, NSW.</p>
@@ -216988,97 +217220,6 @@
     <date><![CDATA[2026-09-09T01:13:14.359Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6aa0b2a519e31c68f25e134f]]></id>
-    <title><![CDATA[Consultant - Full Stack (Django, DRF, React), Engineering Governance]]></title>
-    <description><![CDATA[<h3>What you will do</h3>
-<ul>
-<li>Design, develop, deploy and maintain enterprise-grade full-stack web applications.</li>
-<li>Design scalable backend services using Python, Django and DRF.</li>
-<li>Build modern React applications and reusable UI components.</li>
-<li>Design RESTful APIs and integration frameworks.</li>
-<li>Implement authentication, authorization and secure application design.</li>
-<li>Architect local, global and server-state management strategies.</li>
-<li>Develop data-intensive solutions, dashboards and reporting capabilities.</li>
-<li>Conduct code reviews, technical design reviews and mentoring.</li>
-<li>Drive CI/CD, testing automation and engineering best practices.</li>
-</ul>
-<p>Key Performance Indicators</p>
-<ul>
-<li>Timely delivery of committed milestones.</li>
-<li>Software quality, maintainability and platform reliability.</li>
-<li>Application performance and scalability metrics.</li>
-<li>Stakeholder satisfaction and business value delivery.</li>
-<li>Engineering standards compliance.</li>
-<li>Data accuracy and operational efficiency improvements.</li>
-</ul>
-<h3>What we're looking for</h3>
-<p>Expereinced in software engineering experience.</p>
-<p>Backend: Python, Django, Django REST Framework, REST APIs, JWT, OAuth2, RBAC, Celery, Redis, Django Channels, FastAPI exposure, Pydantic, API design and optimization.</p>
-<p>Frontend: React.js, JavaScript ES6+, TypeScript, HTML5, CSS3, Hooks, Redux Toolkit, React Query/TanStack Query, Context API, Zustand, API-driven UI design, scalable frontend architecture.</p>
-<p>State Management Expertise: Strong understanding of Local State, Global State and Server State management strategies.</p>
-<p>AI-Driven Development: Hands-on experience leveraging AI-powered development tools (GitHub Copilot, Microsoft Copilot, Cursor, ChatGPT/LLM-based assistants or equivalent) to accelerate software development, code optimization, test automation, debugging, documentation, rapid prototyping, and delivery of high-quality backend and frontend solutions. Exposure to integrating AI/LLM capabilities into enterprise applications.</p>
-<p>Databases: PostgreSQL, Oracle, MySQL, query optimization, indexing, large-scale data handling.</p>
-<p>DevOps: Git, GitLab, Jenkins, SonarQube, Docker, CI/CD. Exposure to Kubernetes and cloud platforms preferred.</p>
-<p>Architecture: Distributed systems, microservices, caching, fault tolerance, observability and performance engineering.</p>
-<p>Preferred Domain Experience: GIS/Geospatial systems, spatial analytics, telecom OSS/BSS, optical networks, packet networks, inventory and capacity management platforms.</p>
-<p>Added Advantage: Kafka, RabbitMQ, GraphQL, cloud-native architectures.</p>
-<p>Person Specification</p>
-<ul>
-<li>Strong software engineering and architecture mindset.</li>
-<li>Exceptional analytical and problem-solving skills.</li>
-<li>Strong communication and stakeholder management skills.</li>
-<li>Ownership, accountability and leadership capabilities.</li>
-<li>Ability to mentor and guide engineering teams.</li>
-<li>Adaptability and continuous learning mindset.</li>
-</ul>
-<h3>Qualifications</h3>
-<p>Bachelor's Degree in Computer Science, Engineering or related field. MCA/M.Tech/MS preferred. Relevant certifications in Cloud, Python, React or Architecture are advantageous.</p>
-<h3>What we offer you:</h3>
-<h3><b>Looking to make a mark?</b></h3>
-<p>At Colt, you’ll make a difference. Because around here, we empower people. We don’t tell you what to do.</p>
-<p>Instead, we employ people we trust, who come together across the globe to create intelligent solutions.</p>
-<p>Our global teams are full of ambitious, driven people, all working together towards one shared purpose: to put the power of the digital universe in the hands of our customers wherever, whenever and however they want.</p>
-<p>We give our people the opportunity to inspire and lead teams, and work on projects that connect people, cities, businesses, and ideas. We want you to help us change the world, for the better.</p>
-<h3><b>Diversity and inclusion</b></h3>
-<ul>
-<li>Inclusion and valuing diversity of thought and experience are at the heart of our culture here at Colt. From day one, you’ll be encouraged to be yourself because we believe that’s what helps our people to thrive. We welcome people with diverse backgrounds and experiences, regardless of their gender identity or expression, sexual orientation, race, religion, disability, neurodiversity, age, marital status, pregnancy status, or place of birth.</li>
-</ul>
-<p>Most recently we have:</p>
-<ul>
-<li>Signed the UN Women Empowerment Principles which guide our Gender Action Plan</li>
-</ul>
-<ul>
-<li>Trained 60 (and growing) Colties to be Mental Health First Aiders</li>
-</ul>
-<ul>
-<li>Please speak with a member of our recruitment team if you require adjustments to our recruitment process to support you. For more information about our Inclusion and Diversity agenda, visit our [DEI pages](https://www.colt.net/about/inclusion-diversity/).</li>
-</ul>
-<h3>Benefits</h3>
-<p>Our benefits support you through all parts of life, for both physical and mental health.</p>
-<ul>
-<li>Flexible working hours and the option to work from home.</li>
-<li>Extensive induction program with experienced mentors and buddies.</li>
-<li>Opportunities for further development and educational opportunities.</li>
-<li>Global Family Leave Policy.</li>
-<li>Employee Assistance Program.</li>
-<li>Internal inclusion &amp; diversity employee networks.</li>
-</ul>
-<h3><b>A global network</b></h3>
-<ul>
-<li>When you join Colt you become part of our global network. We are proud of our colleagues and the stories and experience they bring – take a look at ‘Our People’ site including our Empowered Women in Tech.</li>
-</ul>
-<p><b>Job Segment:</b> Testing, Cloud, Developer, Computer Science, ERP, Technology</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa0b2a519e31c68f25e134f?src=adzuna]]></url>
-    <location><![CDATA[Gurugram, Haryana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Colt DCS]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-09T01:13:09.136Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6aa0b29bb5a2704a7bc32c8d]]></id>
     <title><![CDATA[Senior AI Engineer (Kubernetes & Customised Scheduler)]]></title>
     <description><![CDATA[<h3><b>Firmus Technologies</b></h3>
@@ -219343,113 +219484,6 @@
     <date><![CDATA[2026-09-07T18:33:33.827Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6a9dd1294b34d28614cf1345]]></id>
-    <title><![CDATA[Senior Data Scientist - Bengaluru, Karnātaka, India]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>The Senior Data Scientist designs and deploys statistical, forecasting, and machine learning solutions to solve complex business problems. This role works with cross-functional teams to build production-ready models, generate actionable insights, and improve planning and decision-making at scale.</p>
-<p>The role requires strong expertise in statistics, time series analysis, probabilistic forecasting, machine learning, and Google Cloud Platform (GCP).</p>
-<p><i>*</i>*</p>
-<h3>Responsibilities</h3>
-<p>Statistical Modeling &amp; Forecasting</p>
-<ul>
-<li>Build and deploy statistical and probabilistic forecasting models for demand, capacity, and trend analysis</li>
-</ul>
-<ul>
-<li>Apply time series methods including regression-based models, ARIMA/SARIMA, and state-space models</li>
-</ul>
-<ul>
-<li>Define modeling assumptions, forecast uncertainty, and evaluation methods</li>
-</ul>
-<p>Machine Learning &amp; Predictive Modeling</p>
-<ul>
-<li>Build and deploy machine learning models for forecasting and prediction, including regression, tree-based models, gradient boosting and neural networks</li>
-</ul>
-<ul>
-<li>Select statistical or ML approaches based on accuracy, interpretability, robustness, and operational needs</li>
-</ul>
-<ul>
-<li>Develop features and run experiments to improve model performance</li>
-</ul>
-<p>MLOps &amp; Production Deployment</p>
-<ul>
-<li>Own the model lifecycle, including development, backtesting, deployment, monitoring, and retraining</li>
-</ul>
-<ul>
-<li>Implement model monitoring, performance tracking, and data drift detection</li>
-</ul>
-<ul>
-<li>Ensure models are versioned, reproducible, and production-ready</li>
-</ul>
-<p>Data Engineering &amp; Modeling</p>
-<ul>
-<li>Perform exploratory data analysis, feature engineering, and hypothesis testing on large, complex datasets</li>
-</ul>
-<ul>
-<li>Identify data requirements for forecasting and predictive modeling, including key inputs, data gaps, and quality needs</li>
-</ul>
-<ul>
-<li>Work with big data technologies and distributed data processing to support scalable modeling</li>
-</ul>
-<ul>
-<li>Partner with data engineering teams to ensure data quality, availability, and efficient data pipelines</li>
-</ul>
-<p>Visualization &amp; Insights</p>
-<ul>
-<li>Create visualizations to communicate forecasts, trends, and model outputs</li>
-</ul>
-<ul>
-<li>Translate model results into actionable insights for business and operational stakeholders</li>
-</ul>
-<p>Collaboration &amp; Stakeholder Engagement</p>
-<ul>
-<li>Work closely with product managers, engineers, and business teams to define forecasting and analytics requirements</li>
-</ul>
-<ul>
-<li>Communicate modeling approaches, assumptions, and results clearly to technical and non-technical stakeholders</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>5+ years of experience in data science, applied statistics, or machine learning</li>
-</ul>
-<ul>
-<li>Strong foundation in statistics and experience applying statistical methods in production</li>
-</ul>
-<ul>
-<li>Proven experience with time series analysis and probabilistic forecasting</li>
-</ul>
-<ul>
-<li>Hands-on experience with machine learning models such as regression, boosting, and neural networks</li>
-</ul>
-<ul>
-<li>Experience owning production data science models, including deployment and monitoring</li>
-</ul>
-<ul>
-<li>Experience working with large datasets and using SQL and Python for analytical and modeling workflows</li>
-</ul>
-<ul>
-<li>Proficiency in Python and common DS/ML libraries (e.g., pandas, NumPy, scikit-learn, statsmodels, PyTorch/TensorFlow)</li>
-</ul>
-<ul>
-<li>Experience working on Google Cloud Platform (GCP)</li>
-</ul>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Statistics, Mathematics, Data Science, or a related quantitative field</li>
-</ul>
-<p>Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing [this form](https://forms.office.com/pages/responsepage.aspx?id=cbKtcscv_kql7p3mpZ9r-50RYwLmhPpKtmEYPKOcl8hURTBBN0xMTllDRVc0VkJUSEYxMEk1V0NJQS4u&amp;origin=lprLink).</p>
-<p>Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law.</p>
-<p><b>We use artificial intelligence in our hiring process. Learn more </b>[<b>here</b>](https://careers.equinix.com/equinix-ai-guidance-for-candidates)<b>.</b></p>
-<p>This posting is a new position within our organization.<i>*</i>*</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6a9dd1294b34d28614cf1345?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Equinix]]></company>
-    <category>29</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-06T20:46:33.354Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6a9dc70bfde4a723e159198e]]></id>
     <title><![CDATA[Commercial Executive]]></title>
     <description><![CDATA[<p>Singapore, Singapore</p>
@@ -221136,7 +221170,7 @@
 <p><b>Be vigilant of fraudulent recruitment activities and read more about them in the footer under “Fraud Advisory”.</b></p>
 <p>Fraud advisory</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6a9b1da73690c06a64f39cee?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, Karnataka]]></location>
+    <location><![CDATA[Bengaluru, Karnataka]]></location>
     <country><![CDATA[IN]]></country>
     <remote>0</remote>
     <company><![CDATA[Schneider Electric]]></company>
@@ -221610,30 +221644,5 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-04T18:38:31.416Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6a9b1026e0d35829405c4f97]]></id>
-    <title><![CDATA[Technical Lead I]]></title>
-    <description><![CDATA[<p><b>Technical Lead - Water Cooled Product</b></p>
-<p><b>A.</b> <b>MAJOR</b><b> RESPONSIBILITIES:</b></p>
-<p>Based on the long-term plan of product development, establish, and develop water Cooled Chiller product development technical team, and constantly improve the technical ability Work with the Engineering Manager to set the annual work goals and supervise the implementation Assist Water Cooled product management department to make water Cooled product development plan and roadmap, and implement them Organize the Department to carry out Water Cooled product development and innovation according to the requirements of JCI process, coordinate the progress and resources of Water-Cooled product development projects, and timely introduce and develop new products to meet the market needs Lead or participate in global Water-Cooled product development and improvement projects and activities, coordinate project schedule and resources, Responsible for technical review of non-standard contract design, detailed design of non-standard order, timely delivery of technical documents related to Water Cooled Chiller Do a good job in communication, coordination and cooperation with relevant departments, analyze the opportunities of products in production and use, organize CI, CR, VAVE for products Provide technical support for manufacturing and maintenance service, provide technical documents related to products in time, coordinate and solve technical problems of products Abide by the company's ethics policy, company system, policy and process, and comply with the quality requirements related to the position Advocate the construction of corporate culture in the Department Implement the company's safety, environmental protection and health management regulations; Identify and rectify the environmental factors and hazards of the post, and remember the major risks and important environmental factors of the company; Effective implementation of the company's safety, environmental protection and health management objectives and management programs Complete the task temporarily assigned by the superior.</p>
-<p><b>B</b><b>. REQUIREMENT PROFILE: </b> <b>Qualifications: education background, work experience, ability and skills</b></p>
-<p>1.Education background: Bachelor’s degree or above</p>
-<ul>
-<li>Working experience: more than 8 years’ experience in Water Cooled Chiller Design and Development</li>
-</ul>
-<p>3.Abilities and skills:</p>
-<p> - Familiar with related product technical knowledge, at least five years of Water conditioning and refrigeration system development experience;</p>
-<p> - Familiar with all kinds of domestic and international technical standards of related products;</p>
-<p> - Good written and oral communication skills, as well as the ability to make full use of various resources;</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6a9b1026e0d35829405c4f97?src=adzuna]]></url>
-    <location><![CDATA[Pune, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Johnson Controls]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-04T18:38:30.959Z]]></date>
   </job>
 </jobs>
