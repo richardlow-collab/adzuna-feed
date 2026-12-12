@@ -23968,385 +23968,6 @@
     <date><![CDATA[2026-12-02T18:08:25.468Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b105e98fdd05d3dcecf6567]]></id>
-    <title><![CDATA[Warehouse Manager-Stores]]></title>
-    <description><![CDATA[<p>82912</p>
-<p>Location:</p>
-<p>Verna, Goa, India</p>
-<p><b>Job Description: Warehouse Manager – Raw Material</b></p>
-<p><b>Department:</b> Distribution Business Unit <b>Function:</b> Raw Material Stores &amp; Inventory Control <b>Reports To:</b> Director - Logistics &amp; Distribution <b>Location:</b> Manufacturing Plant <b>Level:</b> Manager – Grade 10</p>
-<p><b>1. Job Purpose</b></p>
-<p>To manage the complete Raw Material Stores operation, ensuring <b>accurate receipt, identification, storage, preservation and timely issue of raw materials to production</b>, while maintaining high inventory accuracy, traceability, safety and ERP discipline.</p>
-<p>The role is accountable for ensuring the <b>right material is available at the right location and time</b>, with minimum handling, damage, shortages, excess inventory and production disruption.</p>
-<p><b>2. Key Responsibilities</b></p>
-<p><b>A. Material Receipt &amp; Inward Management</b></p>
-<ul>
-<li>Manage receipt of domestic and imported raw materials against <b>Purchase Orders, delivery challans, invoices and other relevant documents</b>.</li>
-<li>Ensure physical verification of <b>quantity, packaging condition, batch/lot/serial number and material identification</b>.</li>
-<li>Coordinate with <b>Quality / Incoming Inspection</b> for inspection and acceptance of materials.</li>
-<li>Ensure rejected, damaged, short and excess materials are properly identified, segregated and reported.</li>
-<li>Monitor pending <b>GRN/MIGO</b> and ensure timely posting in ERP.</li>
-<li>Coordinate with Procurement and suppliers for resolution of receipt discrepancies.</li>
-</ul>
-<p><b>B. Storage &amp; Warehouse Management</b></p>
-<ul>
-<li>Ensure systematic storage of materials based on:</li>
-</ul>
-<ul>
-<li>Material category</li>
-</ul>
-<ul>
-<li>Storage condition</li>
-</ul>
-<ul>
-<li>Weight and dimensions</li>
-</ul>
-<ul>
-<li>Safety requirements</li>
-</ul>
-<ul>
-<li>Material movement frequency</li>
-</ul>
-<ul>
-<li>Shelf life</li>
-</ul>
-<ul>
-<li>Maintain clearly identified locations, bins and racks.</li>
-<li>Implement appropriate <b>FIFO / FEFO</b> principles.</li>
-<li>Ensure proper segregation of:</li>
-</ul>
-<ul>
-<li>Accepted material</li>
-</ul>
-<ul>
-<li>Material under inspection</li>
-</ul>
-<ul>
-<li>Rejected material</li>
-</ul>
-<ul>
-<li>Non-conforming material</li>
-</ul>
-<ul>
-<li>Returnable material</li>
-</ul>
-<ul>
-<li>Scrap / obsolete material</li>
-</ul>
-<p>Maintain proper preservation standards to prevent <b>moisture, corrosion, contamination, deterioration or physical damage</b>.</p>
-<p><b>C. Inventory Control</b></p>
-<p>The Stores Manager should have direct ownership of <b>inventory accuracy</b>.</p>
-<ul>
-<li>Maintain accurate physical and ERP stock.</li>
-<li>Conduct <b>cycle counting</b> based on ABC classification.</li>
-<li>Plan and execute monthly / quarterly / annual physical stock verification.</li>
-<li>Investigate physical versus system stock discrepancies and implement corrective actions.</li>
-<li>Monitor:</li>
-</ul>
-<ul>
-<li>Excess inventory</li>
-</ul>
-<ul>
-<li>Slow-moving inventory</li>
-</ul>
-<ul>
-<li>Non-moving inventory</li>
-</ul>
-<ul>
-<li>Obsolete materials</li>
-</ul>
-<ul>
-<li>Negative inventory</li>
-</ul>
-<ul>
-<li>Unidentified stock</li>
-</ul>
-<p>Ensure system stock and physical stock remain aligned. Implement appropriate controls for high-value and critical materials.</p>
-<p><b>Recommended KPI:</b> Inventory accuracy of <b>≥99%</b>, with tighter controls for high-value/critical A-class materials.</p>
-<p><b>3. Material Issue to Production</b></p>
-<ul>
-<li>Ensure timely issue of raw materials against approved <b>production orders / reservations / material requisitions</b>.</li>
-<li>Ensure correct <b>part number, revision, batch/lot and quantity</b> are issued.</li>
-<li>Coordinate with Production Planning and Production teams to ensure uninterrupted material supply to manufacturing lines.</li>
-<li>Implement <b>line-side replenishment, supermarket, Kanban or kitting processes</b>, wherever applicable.</li>
-<li>Monitor shortages and escalate material availability risks before they affect the production plan.</li>
-<li>Control excess material returned by Production and ensure timely ERP posting.</li>
-</ul>
-<p><b>4. ERP / SAP Responsibilities</b></p>
-<ul>
-<li>Ensure all material movements are correctly and promptly recorded in the ERP system.</li>
-<li>Maintain strict discipline for:</li>
-</ul>
-<ul>
-<li>Goods Receipt</li>
-</ul>
-<ul>
-<li>Material Issue</li>
-</ul>
-<ul>
-<li>Material Transfer</li>
-</ul>
-<ul>
-<li>Production Return</li>
-</ul>
-<ul>
-<li>Supplier Return</li>
-</ul>
-<ul>
-<li>Stock Transfer</li>
-</ul>
-<ul>
-<li>Material Blocking / Unblocking</li>
-</ul>
-<ul>
-<li>Scrap movement</li>
-</ul>
-<ul>
-<li>Inventory adjustment</li>
-</ul>
-<p>Review open transactions and resolve pending entries. Ensure transactions are performed with appropriate authorization and audit trail.</p>
-<p>For a SAP-based manufacturing facility, the candidate should preferably have hands-on understanding of <b>SAP MM / Inventory Management / Warehouse Management</b> processes.</p>
-<p><b>5. Traceability &amp; Quality Compliance</b></p>
-<ul>
-<li>Maintain <b>batch, lot and serial-number traceability</b> wherever required.</li>
-<li>Ensure material status is clearly identifiable at all stages.</li>
-<li>Maintain records required for internal, customer and external audits.</li>
-<li>Support Quality in containment activities, material recalls and traceability exercises.</li>
-<li>Prevent unauthorized issue of <b>rejected, expired, blocked or non-conforming material</b>.</li>
-</ul>
-<p>Knowledge of <b>ISO 9001</b> requirements and applicable company quality procedures is desirable.</p>
-<p><b>6. Warehouse Safety &amp; 5S</b></p>
-<ul>
-<li>Maintain high standards of <b>5S and housekeeping</b> throughout the stores.</li>
-<li>Ensure safe material stacking and adherence to rack/load limits.</li>
-<li>Ensure safe operation of forklifts, pallet trucks and other material-handling equipment.</li>
-<li>Ensure aisles, emergency exits and fire-fighting equipment remain accessible.</li>
-<li>Conduct regular safety observations and close unsafe-condition/action items.</li>
-<li>Ensure PPE requirements are followed by employees, contractors and material-handling personnel.</li>
-</ul>
-<p><b>7. Space &amp; Material Flow Optimization</b></p>
-<p>The Manager should continually improve warehouse utilization rather than simply maintain existing storage.</p>
-<ul>
-<li>Optimize <b>rack, bin and floor-space utilization</b>.</li>
-<li>Improve warehouse layout based on material movement.</li>
-<li>Reduce unnecessary handling and travel distance.</li>
-<li>Develop dedicated zones for high-frequency and production-critical materials.</li>
-<li>Review storage capacity against production plans and projected inventory.</li>
-<li>Support warehouse automation and digitization projects such as <b>barcode / QR scanning, RF devices, WMS and automated inventory tracking</b>.</li>
-</ul>
-<p><b>8. People Management</b></p>
-<ul>
-<li>Manage Supervisors, Team Leaders, Material Co- Ordinators, Inventory Analyst and contract manpower.</li>
-<li>Allocate work according to daily receipt and production requirements.</li>
-<li>Establish accountability for specific storage zones/material categories.</li>
-<li>Train employees in:</li>
-</ul>
-<ul>
-<li>ERP transactions</li>
-</ul>
-<ul>
-<li>Material identification</li>
-</ul>
-<ul>
-<li>FIFO/FEFO</li>
-</ul>
-<ul>
-<li>Material handling</li>
-</ul>
-<ul>
-<li>5S</li>
-</ul>
-<ul>
-<li>Inventory control</li>
-</ul>
-<ul>
-<li>Safety</li>
-</ul>
-<p>Monitor manpower productivity and overtime. Develop multi-skilled team members to minimize dependence on specific individuals.</p>
-<p><b>9. Cross-Functional Coordination</b></p>
-<p>The Warehouse Manager will work closely with:</p>
-<p><b>Function</b></p>
-<p><b>Key Coordination</b></p>
-<p>Procurement</p>
-<p>PO/material receipt issues, shortages, supplier returns</p>
-<p>Production Planning</p>
-<p>Production requirements and material availability</p>
-<p>Production</p>
-<p>Material issue, line feeding and excess returns</p>
-<p>Quality</p>
-<p>Incoming inspection, rejection and traceability</p>
-<p>Finance</p>
-<p>Inventory reconciliation, audits and stock adjustments</p>
-<p>Logistics</p>
-<p>Inbound vehicles, import shipments and material movement</p>
-<p>Engineering</p>
-<p>Part/revision changes and obsolete material</p>
-<p>EHS</p>
-<p>Warehouse safety and material handling</p>
-<p>IT/ERP Team</p>
-<p>SAP/WMS transactions and system improvements</p>
-<p><b>Key Performance Indicators – KPIs</b></p>
-<p>I recommend making the following measurable KPIs part of the role:</p>
-<p><b>KPI</b></p>
-<p><b>Suggested Target</b></p>
-<p>Inventory Accuracy</p>
-<p><b>≥99%</b></p>
-<p>Production shortages attributable to Stores</p>
-<p><b>Zero / near zero</b></p>
-<p>FIFO/FEFO Compliance</p>
-<p><b>≥99%</b></p>
-<p>Material Traceability</p>
-<p><b>100%</b></p>
-<p>GRN / inward processing</p>
-<p>Same day / agreed SLA</p>
-<p>Material issue against production plan</p>
-<p><b>≥99% on time</b></p>
-<p>Cycle-count completion</p>
-<p><b>100% as scheduled</b></p>
-<p>Unidentified material</p>
-<p><b>Zero</b></p>
-<p>ERP vs physical stock discrepancies</p>
-<p>Continuous reduction</p>
-<p>Material damage due to storage/handling</p>
-<p><b>Near zero</b></p>
-<p>5S / Stores Audit Score</p>
-<p><b>≥90–95%</b></p>
-<p>Safety incidents</p>
-<p><b>Zero lost-time incidents</b></p>
-<p>Slow/non-moving inventory</p>
-<p>Monthly review and action</p>
-<p>Obsolete inventory</p>
-<p>Monthly review and disposition</p>
-<p>Shelf-life expiry due to Stores lapse</p>
-<p><b>Zero</b></p>
-<p>Targets should ultimately be aligned with your plant's existing baseline and corporate KPIs.</p>
-<p><b>Qualification &amp; Experience</b></p>
-<h3>Education</h3>
-<ul>
-<li>Bachelor's degree / Diploma in <b>Engineering, Supply Chain, Materials Management, Logistics or related discipline</b>.</li>
-<li>Postgraduate qualification in Supply Chain / Operations / Materials Management is desirable.</li>
-</ul>
-<h3>Experience</h3>
-<p>Typically <b>8–15 years of manufacturing materials/stores experience</b>, including <b>3–5 years in a supervisory or managerial role</b>.</p>
-<p><b>Preferred Experience</b></p>
-<ul>
-<li>Manufacturing industry</li>
-</ul>
-<ul>
-<li>Raw-material warehouse management</li>
-</ul>
-<ul>
-<li>SAP / ERP-based inventory control</li>
-</ul>
-<ul>
-<li>High-volume SKU management</li>
-</ul>
-<ul>
-<li>Imported and domestic raw materials</li>
-</ul>
-<ul>
-<li>Inventory reconciliation and audits</li>
-</ul>
-<ul>
-<li>Production line feeding</li>
-</ul>
-<ul>
-<li>Lean warehouse / 5S implementation</li>
-</ul>
-<p><b>Technical Competencies</b></p>
-<p>The candidate should have strong working knowledge of:</p>
-<ul>
-<li>Raw material stores management</li>
-</ul>
-<ul>
-<li>Inventory and stock control</li>
-</ul>
-<ul>
-<li><b>SAP MM / inventory transactions</b></li>
-</ul>
-<ul>
-<li>FIFO / FEFO</li>
-</ul>
-<ul>
-<li>ABC inventory classification</li>
-</ul>
-<ul>
-<li>Cycle counting</li>
-</ul>
-<ul>
-<li>Material traceability</li>
-</ul>
-<ul>
-<li>Batch / lot control</li>
-</ul>
-<ul>
-<li>Warehouse layout</li>
-</ul>
-<ul>
-<li>Production material planning</li>
-</ul>
-<ul>
-<li>Barcode / scanning systems</li>
-</ul>
-<ul>
-<li>MS Excel</li>
-</ul>
-<ul>
-<li>5S and Lean warehousing</li>
-</ul>
-<ul>
-<li>Root Cause Analysis</li>
-</ul>
-<ul>
-<li>CAPA</li>
-</ul>
-<ul>
-<li>Material handling and warehouse safety</li>
-</ul>
-<p><b>Behavioral / Leadership Competencies</b></p>
-<ul>
-<li>Strong ownership and accountability</li>
-</ul>
-<ul>
-<li>High level of inventory discipline</li>
-</ul>
-<ul>
-<li>Good analytical ability</li>
-</ul>
-<ul>
-<li>Attention to detail</li>
-</ul>
-<ul>
-<li>Ability to work under production pressure</li>
-</ul>
-<ul>
-<li>Strong coordination with Production, Procurement, Quality and Logistics</li>
-</ul>
-<ul>
-<li>People-management capability</li>
-</ul>
-<ul>
-<li>Problem-solving and root-cause approach</li>
-</ul>
-<ul>
-<li>Continuous-improvement mindset</li>
-</ul>
-<ul>
-<li>Ability to manage both permanent and contract manpower</li>
-</ul>
-<p>Internal reporting structure would be:</p>
-<p><b>Director / Head – Logistics &amp; Distribution → Warehouse Manager → Supervisors → Team Leaders / Material Co- Ordinators</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b105e98fdd05d3dcecf6567?src=adzuna]]></url>
-    <location><![CDATA[Manufacturing Plant, IN]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[CommScope]]></company>
-    <category>10</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-02T18:08:24.797Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b105e9887edc2daabf821f8]]></id>
     <title><![CDATA[Supervisor, Training]]></title>
     <description><![CDATA[<p>82685</p>
@@ -38555,75 +38176,6 @@
     <date><![CDATA[2026-11-25T19:43:23.594Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
-    <title><![CDATA[Senior AI Engineer]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
     <title><![CDATA[Transformation & Continuous Improvement Specialist]]></title>
     <description><![CDATA[<p>IND | Bangalore | 12/3, Bommasandra</p>
@@ -45437,20 +44989,6 @@
     <date><![CDATA[2026-11-23T18:40:51.954Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b0487243a79ac87f0e97b91]]></id>
-    <title><![CDATA[Data Center Technician]]></title>
-    <description><![CDATA[<p>Contributes to issue tracking through escalations, asking questions, and seeking guidance on timely resolution of issues from more experienced technicians. Participates in daily safety briefings, completes required training aligned to the role and workload including safety training, complies with safety procedures (e.g., equipment use, lifting, electrical hazards, ladder/rolling stair use). Completes assigned tickets efficiently and in alignment with Key Performance Indicators (KPIs) while meeting established Service Level Agreements (SLAs) with guidance from other technicians. Complies with security and data management procedures and policies with guidance from other technicians and completes the required security training. Maintains a strong client focus to understand the impact of their work when completing tickets and assigned tasks. Contributes to a positive and effective team environment by sharing information with others, contributing to regular team meetings, asking questions, and staying apprised of the status of others' work. Has pride and a sense of accountability for the service quality, completeness, and ownership of the data center facilities. Embodies our culture and values. Completed High/Secondary School, GED, an apprenticeship/vocational qualification, or equivalent experience and basic knowledge of computer hardware and components. Ability to work shifts, including shift assignments during non-standard business hours that may include evening, nighttime, weekends, and/or holidays These requirements include, but are not limited to the following specialized security screenings: 1+ years' experience supporting IT equipment or related technology. Applicable certifications: CompTIA (A+, Server+, Network+), Basic Structure Cabling (BSC).</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b0487243a79ac87f0e97b91?src=adzuna]]></url>
-    <location><![CDATA[Pune, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-23T18:34:12.906Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b04852ca97bf0afbc1af00e]]></id>
     <title><![CDATA[Program Manager]]></title>
     <description><![CDATA[<h3>New Product Development Program Manager Job Description</h3>
@@ -47010,111 +46548,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-21T18:13:01.441Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b01deafd9c1343bc4bb93bd]]></id>
-    <title><![CDATA[Director, Operations]]></title>
-    <description><![CDATA[<p>82837</p>
-<p>Location:</p>
-<p>Salcette, Goa, India</p>
-<p><b>General Summary:</b></p>
-<p>Manage, directs, implements, and coordinates the site operations’ activities, strategies, and objectives to ensure the achievement of group’s goals. Focuses for short-term goals are on-time delivery, cost of sales, quality and gross margin, and human resources. Focuses for long-term goals are the formulation, planning and implementation of strategies. Acts as advisor to local and business unit management on issues that impact the site</p>
-<p><b>Duties &amp; Responsibilities:</b></p>
-<ul>
-<li>Manage the operations function concurrent with:</li>
-</ul>
-<ul>
-<li>business growth</li>
-</ul>
-<ul>
-<li>introduction of new operational systems</li>
-</ul>
-<ul>
-<li>meeting division financial objectives</li>
-</ul>
-<ul>
-<li>product mix change</li>
-</ul>
-<ul>
-<li>meeting divisional goals in relation to safety, quality, and on-time delivery of products</li>
-</ul>
-<ul>
-<li>Manage and assist in coordinating effort between support departments within the organization.</li>
-<li>Assess and assist in upgrading the organizations talent base within operations to achieve growth and meet market needs (i.e. reduced cost, shorter manufacturing/product introduction cycle times and on-time delivery</li>
-</ul>
-<ul>
-<li>Conceive, research, plan, target, and control reductions in cost and product lead times on existing and new products</li>
-</ul>
-<ul>
-<li>Is a member of the VP of Operations staff and is a key contributor to:</li>
-</ul>
-<ul>
-<li>overall long range planning process</li>
-</ul>
-<ul>
-<li>establishment and assessment of the division’s annual operating budget as agreed to by the VP of Operations</li>
-</ul>
-<ul>
-<li>achievement of monthly, quarterly, and yearly goals as set forth in the budget</li>
-</ul>
-<ul>
-<li>OPS reviews, covering current and future forecasts and delinquencies</li>
-</ul>
-<ul>
-<li>Coordinate needed support to operations areas through intradepartmental interface for smooth work flow and cost-efficient product</li>
-</ul>
-<ul>
-<li>Continuously improve customer satisfaction</li>
-</ul>
-<ul>
-<li>Achieve the division’s yearly financial objectives, for all departments reporting to the incumbent, through planning, directing, controlling, implementing, evaluating, monitoring, and forecasting as needed to achieve budgets and cost of sales.</li>
-<li>Develop, test, and implement new manufacturing processes, product and systems technology to meet the division’s objectives.</li>
-<li>Participate in the implementation of advanced manufacturing technology to improve cost of sales and promote on-time delivery</li>
-</ul>
-<ul>
-<li>Establish, prepare, implement, revise, and maintain policies and procedures related to operations</li>
-</ul>
-<ul>
-<li>Administer and manage the division’s safety and quality to provide an adequate and safe working environment.</li>
-<li>Where applicable, please refer to the Company’s “Schedule of Authority” in order to identify approved spending levels.</li>
-</ul>
-<h3>SKILLS REQUIRED</h3>
-<p>Include demonstrated competencies and physical, mental, &amp; interpersonal skills.</p>
-<ul>
-<li>Experience must include progressively more responsible positions in the areas of production leadership, operational excellence and total customer satisfaction.</li>
-<li>Excellent verbal and written skills.</li>
-<li>Excellent organizational skills.</li>
-<li>Ability to motivate team efforts to accomplish goals. Travel may be required in this position.</li>
-<li>Travel may be required in this position.</li>
-<li>Strong cultural sensitivity to manage relationships with people from all cultures.</li>
-</ul>
-<p><b>Strong leadership capabilities to deliver results and to build cross-cultural teams.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b01deafd9c1343bc4bb93bd?src=adzuna]]></url>
-    <location><![CDATA[Salcette, Goa, India, Goa]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[CommScope]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-21T18:10:55.884Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b01deafe7dd0ecc272a73cf]]></id>
-    <title><![CDATA[Manager, Operations- Datacenter]]></title>
-    <description><![CDATA[<p>82919</p>
-<p>Location:</p>
-<p>Salcette, Goa, India</p>
-<p><b>General Summary: </b>Responsible for developing, implementing, and successfully executing the business strategy for the product business unit. This includes driving gross revenue growth and ensuring profitability aligns with the company’s product fulfillment goals. Objectives are achieved by delegating responsibilities to key supervisors across functions such as production, production control, methods, cost accounting, maintenance, and other related operations.<b>How you'll help us connect the world.</b><b>Team Leadership &amp; Mentorship: </b>Manages and mentors operations supervisors, team leaders, quality engineers, process engineers, and planners to enhance overall efficiency, accelerate new product launches, and balance competing priorities. Leads the team to meet customer expectations for delivery, quality, parts per million (PPM), and localization targets.<b>Quality Management: </b>Partners with the Corporate Quality team to develop and implement a proactive quality strategy aligned with corporate philosophy and business unit goals. Drives continuous improvement initiatives to eliminate waste and maintain low-cost production.<b>Procurement Oversight: </b>Oversees local and tactical procurement activities, including vendor development, bidding, sourcing decisions, and cost reduction efforts for ongoing products.<b>Lean Manufacturing &amp; Maintenance: </b>Promotes team-based practices to establish a lean manufacturing environment. Supervises maintenance activities within the production area to ensure operational reliability.<b>Workforce Planning &amp; Development: </b>Develops staffing and work plans for projects. Manages personnel functions including recruitment, supervision, performance evaluations, disciplinary actions, and terminations. Prioritizes workloads to meet product objectives and fosters skill development, teamwork, and high employee morale to support customer satisfaction.<b>Site-Level Engagement: </b>Participates in site-wide initiatives such as project management, manager meetings, and ISO 14000 certification efforts.<b>Cross-Functional Supervision: </b>Directs activities of process engineers, quality engineers, buyers, and other operations supervisors. Provides guidance to team leaders and planners to ensure alignment with business goals.<b>Project Management &amp; Innovation: </b>Provides technical leadership for developing and implementing innovative processes and technologies. Identifies opportunities, scopes projects, estimates resources, and manages execution with minimal oversight. Tracks performance metrics and reports progress to management.<b>Other Duties: </b>Performs additional responsibilities as assigned by management.<b>Required Qualification and skill for Consideration:</b><b>Educational qualifciation and experience:</b>Engineering Degree with preferrably 16+ years of relevant experience.<b>Skills Required:</b><b>Project Management:</b> Proven ability to lead and manage complex projects, ensuring timely delivery and alignment with business goals.<b>Cross-Functional Collaboration:</b> Skilled in building effective, synergistic relationships across manufacturing and support functions.<b>Leadership &amp; Organizational Skills:</b> Strong capabilities in organizational leadership, team management, and strategic control. Demonstrated negotiation skills to drive results.<b>Communication &amp; Analytical Skills:</b> Excellent verbal and written communication, analytical thinking, and interpersonal skills to engage effectively across all levels.<b>Technical Proficiency:</b> Proficient in using productivity and enterprise tools such as SAP, Microsoft Office Suite, and other relevant software.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b01deafe7dd0ecc272a73cf?src=adzuna]]></url>
-    <location><![CDATA[Salcette, Goa, India, Goa]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[CommScope]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-21T18:10:55.575Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b01dc9b5df5f8b093166af6]]></id>
@@ -57520,75 +56953,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
-    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb68a8c442b427d9e81c37]]></id>
@@ -71294,50 +70658,6 @@
     <date><![CDATA[2026-11-06T19:41:03.212Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6aee2d4ee00d4d11490ba74b]]></id>
-    <title><![CDATA[Deputy Manager - Agri Automation Services]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Lauritz Knudsen Electrical and Automation</b> is a pioneering electrical and automation brand with a rich legacy of over <b>70 years</b> in India. We offer comprehensive portfolio of low-voltage switchgear, medium-voltage switchgear, automation solutions, software, and services catering to diverse segments, including homes, agriculture, buildings, infrastructure, and industry.</p>
-<p>This position will be based at Hyderabad for Agri Automation Services.</p>
-<p>Designation : Deputy Manager – Agri Automation Services - Hyderabad</p>
-<p>Experience: 5 years to 7 years.</p>
-<p>Qualification required is Diploma/B.Tech Electrical/ electronics / Agri Engineering and they can be sourced from any Drip irrigation Installers from any drip irrigation company (Rainbird, Netafim, Jain, Kothari, Godavari, etc.).</p>
-<p>The critical knowledge required is Zoning and Sectioning of Irrigation blocks, Pump flow calculation, Knowledge of valves n drippers, sprinklers, Evapotranspiration data, Crop knowledge, Soil type and land terrain.</p>
-<p>Candidates should do survey, installations &amp; Service to customers for Agri Automation products.</p>
-<p><b>What's in it for me?</b></p>
-<ul>
-<li>Diverse project portfolio that accelerates your skills and career development</li>
-<li>Collaborative culture with access to mentorship and learning opportunities</li>
-<li>Meaningful work that directly impacts customer success and satisfaction</li>
-<li>Clear pathways for advancement within project management and operations</li>
-</ul>
-<p>Ready to launch your career in project execution? We'd love to hear from you!</p>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
-<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
-<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
-<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aee2d4ee00d4d11490ba74b?src=adzuna]]></url>
-    <location><![CDATA[Hyderabad, Telangana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-06T19:41:02.564Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6aee2d4d9e29f1470b80c31a]]></id>
     <title><![CDATA[Sr Manager - AVEVA UOC]]></title>
     <description><![CDATA[<h3>Job Description</h3>
@@ -71806,57 +71126,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-06T19:21:26.147Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aee24b31118fe0ef7595f16]]></id>
-    <title><![CDATA[Assistant Vice President - Equity]]></title>
-    <description><![CDATA[<p><b>Hello Visionary!</b></p>
-<p><b>If you really want to make a difference – make it with us:</b></p>
-<p>Siemens Financial Services Equity Finance (SFS EQ) offers a broad variety of financing solutions, spanning from traditional equity project finance to platforms, fund structures and to investments in growth companies, empowering business models in renewable energy, decarbonizing transportation and industry.</p>
-<p>We are looking for a creative, collaborative, and entrepreneurial individual to join our team in India. You will be responsible for complete life cycle management for investments and managing stakeholders, both internal and external.</p>
-<p>We are life-long learners who believe in our purpose to benefit society by transforming the everyday. We enjoy challenges and continually bring diversity of thought and experience to the table that are key to our success. Join our team and let’s develop together what will be important tomorrow!</p>
-<h3>Position Overview</h3>
-<p>You will be part of the team and assist/drive origination, pipeline development, transaction execution, account management, value creation, transformation, strategy and divestment activities across a diverse assigned equity portfolio in the region.</p>
-<p><b>You’ll make a difference by:</b></p>
-<ul>
-<li>Supporting a transaction lead as an experienced deal team member, for assigned transactions along whole transaction lifecycle; assessing investment viability, establishing an investment case and structure</li>
-<li>Supporting the investment/ divestment strategy for assigned investments/ divestments and maximizing value creation / preservation during entire transaction lifecycle</li>
-<li>Forming and/or managing market networks as part of origination activities, including founders, developers, banks, asset managers</li>
-<li>Supporting the AA 2 team head and senior members of the team in finding, developing and structuring new investment opportunities in line with our hunting scheme and key priorities (profitability, resilience, strategic relevance for Siemens’ Industrial Businesses and sustainability)</li>
-<li>Conducting financial valuation of investment companies incl. conversion to/ from Siemens/ SFS metrics)</li>
-<li>Supporting external negotiations with co-sponsors, investee/target companies, suppliers covering all relevant aspects of the transaction (related to the full investment lifecycle; investment, portfolio management, and divestment)</li>
-<li>Identifying and assessing key risks and opportunities in target and investee companies, including coordination and taking responsibility for all due diligence activities, and developing and implementing effective mitigants and structures to address identified risks</li>
-<li>Supporting asset management of assigned investments, by active asset management, supporting in the driving of portfolio strategy and value creation, continually identifying and assessing key risks and opportunities, driving regular asset monitoring activities covering operational performance of the investee company and its investment performance on shareholder level, including regular fair value assessment or impairment testing, as the case may be, in line with SFS governance.</li>
-</ul>
-<p><b>Your success is grounded in:</b></p>
-<ul>
-<li>Master’s in Business Administration degree (or similar) together with a profound understanding of equity investments, M&amp;A, and other project finance structures. Engineering degree is a plus.</li>
-<li>A minimum of 10 years of experience with proven operational track record in executing financing or M&amp;A transactions with preference for candidates with exposure to investing in infrastructure (renewables/energy transition, transportation, data centers) and industrial sectors such as contract manufacturing, life sciences, automation</li>
-<li>Effectively and diplomatically manage expectations and alignment of key internal and external project stakeholders in a multi-cultural environment</li>
-<li>Excellent oral and written communication skills</li>
-<li>Ability to work independently, as well as in cross-functional teams (transactions or asset management), and demonstrate initiative, proactiveness, creativity and tenacity completing tasks along with ownership of the allocated workstreams.</li>
-<li>Demonstrable experience of working within an international, matrix environment as well as working with international, virtual teams.</li>
-<li>Capacity to make and communicate well-informed and analytical decisions</li>
-<li>Understanding of evaluating financial statements (management accounts, audited and unaudited accounts) and form a view of the opportunity or the asset performance</li>
-<li>Understanding and experience of working on valuation methodologies such as DCF, multiples, cap rates as part of the investment process</li>
-<li>Well versed with AI tools in developing presentations, research and financial analysis</li>
-<li>Ability to work accurately and efficiently under pressure</li>
-<li>In addition to your native language, you are fluent in English.</li>
-<li>Please be aware that 20-30% of travel is required for this role.</li>
-</ul>
-<p><b>Join us and be yourself!</b></p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>This role is based in <b>Mumbai,</b> where you’ll get the chance to work with teams impacting entire cities, countries – and the shape of things to come.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we welcome applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aee24b31118fe0ef7595f16?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>1</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-06T19:04:19.109Z]]></date>
   </job>
   <job>
     <id><![CDATA[6aee21c65758840126e5a777]]></id>
@@ -96856,20 +96125,6 @@
     <date><![CDATA[2026-10-22T19:12:38.339Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6ada6014cebdb2b872096101]]></id>
-    <title><![CDATA[Data Center Technician]]></title>
-    <description><![CDATA[<p>This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled. * Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ada6014cebdb2b872096101?src=adzuna]]></url>
-    <location><![CDATA[Hyderabad, Telangana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-22T19:12:20.930Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6ada60140c6730b8c46eb6d3]]></id>
     <title><![CDATA[Senior Critical Environment Technician]]></title>
     <description><![CDATA[<p>Graduation / Diploma or equivalent AND 5+ year(s) mission critical services work/applied learning experience (e.g., high availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields) 5+ year(s) experience in a specialized area (e.g., mechanical field, electrical field, controls field) or related field. These requirements include, but are not limited to the following specialized security screenings: Graduation / Diploma or equivalent AND 5+ year(s) mission critical services work/applied learning experience (e.g., high availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields) OR Associate's Degree or technical trade certification (e.g., military, trade school), or higher-equivalent education AND 4+ years mission-critical services experience (e.g., high-availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields) OR equivalent experience. Serve as an operations specialist in one major area of CE operations (e.g., electrical, mechanical, controls, generators) and works on advanced tasks independently. Inspect and supervise critical environment-related facility equipment (e.g., controls, heating, ventilation, and air conditioning [HVAC], mechanical systems), building, and grounds regularly for unsafe or abnormal conditions and escalate per applicable policies and standards. Utilize internal computerized maintenance management system (CMMS) to track all equipment assets and to complete work order requests for maintenance work. Safely and quickly respond to and leads onsite incident response teams for all abnormal conditions that impact operations, and coordinates with other critical facilities professionals to perform corrective repairs without supervision. Enhance, develop new or follow preexisting emergency operating procedures (EOPs), methods of procedure (MOPs), and standard operating procedures (SOPs) in relation to CE operations and incidents. Perform various types of maintenance (e.g., planned, predictive, corrective) and repairs following methods of procedure (MOPs), and standard operating procedures (SOPs) for CE equipment (e.g., electrical, mechanical, cooling systems) and escalate when appropriate. Have a hands-on understanding of how equipment works and how to troubleshoot equipment, systems, subsystems, and components independently within their trained discipline(s). Provides consultation to lower-level colleagues in troubleshooting systems and problems. Embody our culture and values</p>]]></description>
@@ -106656,93 +105911,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-10-15T22:25:32.617Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6ad15293e0a1f38fc7c26fdd]]></id>
-    <title><![CDATA[Deputy Manager - Central Tendering]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>Lauritz Knudsen Electrical and Automation (A unit of Schneider Electric India Pvt. Ltd.) is a pioneering electrical and automation brand with a rich legacy of over 70 years in India. We offer a comprehensive portfolio of low-voltage switchgear, medium-voltage switchgear, automation solutions, software, and services catering to diverse segments, including homes, agriculture, buildings, infrastructure, and industry.</p>
-<ul>
-<li><b>Role &amp; Responsibilities</b></li>
-</ul>
-<ul>
-<li>Lead the end-to-end tendering and proposal management process</li>
-<li>Analyze technical specifications, tender documents, BOQs, customer requirements to prepare competitive and technically compliant bids.</li>
-<li>Coordinate with engineering, sales, product management, sourcing, manufacturing, and finance teams to develop optimized techno-commercial proposals.</li>
-<li>Drive cost optimization initiatives during bid preparation while ensuring compliance with customer specifications and applicable standards.</li>
-<li>Prepare technical deviations, compliance statements, commercial clarifications, and risk assessments for tenders.</li>
-<li>Develop accurate product selection and solution configurations based on customer applications, motor control requirements, and protection philosophies.</li>
-<li>Support bid strategy development with focus on win probability, profitability, margin enhancement, and risk mitigation.</li>
-<li>Engage with customers, consultants, EPCs, and internal stakeholders for technical discussions, clarifications, and pre-bid meetings.</li>
-<li>Monitor tender pipelines, bid schedules, submission timelines, and ensure timely submission of proposals.</li>
-<li>Conduct detailed competitor analysis, pricing benchmarking, and post-order bid reviews to improve future bid success rates.</li>
-<li>Utilize data analytics and reporting tools to track bid conversion ratios, pricing trends, tender success rates, and proposal performance metrics.</li>
-<li>Provide technical and commercial support to sales and business development teams during project pursuit and order finalization.</li>
-<li>Ensure compliance with relevant IS, IEC, and customer-specific standards related to motor control and protection equipment.</li>
-</ul>
-<p><b>Technical Competencies</b></p>
-<p><b>Strong knowledge of:</b></p>
-<ul>
-<li>Contactors, Relays, MPCBs, Starters and Motor Control Solutions</li>
-<li>Numerical relays, OTMS and Arc Flash Solutions</li>
-<li>Motor Management Systems</li>
-<li>Type-2 Coordination</li>
-<li>Utilization Categories (AC-1, AC-3, AC-4, etc.)</li>
-<li>Short Circuit Protection and Selectivity Concepts</li>
-<li>Industrial Applications and Control Circuits</li>
-<li>Relevant IS/IEC Standards</li>
-</ul>
-<p><b>Ability to interpret:</b></p>
-<ul>
-<li>SLDs (Single Line Diagrams)</li>
-<li>Control Schematics</li>
-<li>Technical Specifications</li>
-<li>Datasheets and BOQs</li>
-<li>Customer Tender Documents</li>
-</ul>
-<p><b>Desired Skills</b></p>
-<ul>
-<li>Proven experience in handling large-value tenders and techno-commercial proposals for electrical/control gear products.</li>
-<li>Strong commercial acumen with understanding of pricing strategies, costing, margins, and contractual terms.</li>
-<li>Excellent analytical and problem-solving skills with a data-driven approach to decision making.</li>
-<li>Effective stakeholder management and cross-functional coordination capabilities.</li>
-<li>Strong presentation, negotiation, and customer-facing communication skills.</li>
-<li>Proficiency in ERP systems, MS Excel, and tender management tools.</li>
-<li>Ability to work under strict deadlines and manage multiple bidding opportunities simultaneously.</li>
-</ul>
-<p><b>Key Performance Indicators (KPIs)</b></p>
-<ul>
-<li>Tender submission hit rate.</li>
-<li>Bid-to-order conversion ratio.</li>
-<li>Order intake value achieved from submitted tenders.</li>
-<li>Margin realization against approved targets.</li>
-<li>On-time bid submission performance.</li>
-<li>Cost optimization achieved during tendering stage.</li>
-<li>Technical compliance and reduction in post-submission clarifications/deviations.</li>
-</ul>
-<p><b>Educational Qualification</b> - B.Tech / B.E. in Electrical, Electrical &amp; Electronics</p>
-<p><b>Experience</b> - 2-5 Years</p>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>Your Career, Your Way​ \| Schneider Electric Careers</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ad15293e0a1f38fc7c26fdd?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>3</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-15T22:24:19.359Z]]></date>
   </job>
   <job>
     <id><![CDATA[6ad150f40c79b60c142f6f42]]></id>
@@ -200341,64 +199509,6 @@
     <date><![CDATA[2026-09-10T20:30:18.622Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6aa306a44464b8f07b49719a]]></id>
-    <title><![CDATA[Teamcenter Infrastructure Architect_Technical Lead]]></title>
-    <description><![CDATA[<p>Hello Visionary!</p>
-<p>We empower our people to stay resilient and relevant in a constantly evolving world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future.</p>
-<p>Does that sound like you? Then it seems like you’d make a great addition to our vibrant team.</p>
-<p>We are looking for Teamcenter Infrastructure Architect Technical Lead.</p>
-<p>Before our software developers write even a single line of code, they have to understand what drives our customers. What is the environment? What is the user story based on? Implementation means – trying, testing, and improving outcomes until a final solution emerges. Knowledge means exchange – discussions with colleagues from all over the world.</p>
-<p>You’ll make a difference by:</p>
-<ul>
-<li>Leading enterprise Teamcenter infrastructure programs.</li>
-<li>Designing scalable and highly available Teamcenter architectures.</li>
-<li>Managing global production environments and critical infrastructure.</li>
-<li>Leading large-scale Teamcenter upgrades and platform migrations.</li>
-<li>Managing technical teams and driving cross-functional collaboration.</li>
-<li>Implementing automation and infrastructure modernization initiatives.</li>
-<li>Working directly with global customers, external vendors, and senior stakeholders.</li>
-</ul>
-<p>Job requirements/ skills:</p>
-<ul>
-<li>9-12 years of experience with deep expertise in Teamcenter architecture, installation, administration, configuration, deployment, upgrades, migrations, patching, cloning, and troubleshooting.</li>
-<li>Strong experience supporting Teamcenter 13.2 and above in enterprise environments.</li>
-<li>Strong understanding of Teamcenter architecture</li>
-<li>Experience with Teamcenter Deployment Center (DC), TEM, administrative utilities, environment provisioning, and lifecycle management.</li>
-<li>Strong experience with IBM WebSphere, Apache Tomcat, and Oracle Database administration.</li>
-<li>Own the overall Teamcenter infrastructure platform across Sandbox, Development, QA, Test, and Production environments.</li>
-<li>Lead Teamcenter infrastructure deployments, upgrades, migrations, cloning, environment refreshes, and platform maintenance activities.</li>
-<li>Ensure platform availability, scalability, security, performance, and operational stability.</li>
-<li>Monitor infrastructure health and proactively identify opportunities for optimization, modernization, and cost reduction.</li>
-<li>Support enterprise integrations, middleware platforms, databases, authentication services, and CAD integrations.</li>
-<li>Develop and maintain infrastructure automation, operational procedures, architecture documentation, and standard operating procedures.</li>
-<li>Participate in release planning, maintenance windows, disaster recovery planning, and production support activities.</li>
-<li>Ensure compliance with organizational security, governance, and operational standards.</li>
-</ul>
-<p>Good to have:</p>
-<ul>
-<li>AWS Cloud Administration</li>
-<li>CI/CD implementation</li>
-<li>Infrastructure as Code (Ansible, Terraform)</li>
-<li>Docker / Kubernetes</li>
-<li>Enterprise Monitoring Tools (Nagios, Grafana, Prometheus)</li>
-<li>ITIL or Agile methodology</li>
-</ul>
-<p>Create a better #TomorrowWithUs!</p>
-<p>This role is in Pune / Bangalore, where you’ll get the chance to work with teams impacting entire cities, countries – and the craft of things to come.</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and creativity and help us craft tomorrow.</p>
-<p>At Siemens, we are always challenging ourselves to build a better future. We need the most innovative and diverse Digital Minds to develop tomorrow ‘s reality. Find out more about the Digital world of Siemens here: www.siemens.com/careers/digitalminds (http://www.siemens.com/careers/digitalminds)</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa306a44464b8f07b49719a?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T19:36:04.910Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6aa303c78b0f007e92a82c73]]></id>
     <title><![CDATA[Talent Pool_Project Engineer_Hardware]]></title>
     <description><![CDATA[<p>At ABB, we help industries outrun - leaner and cleaner. Here, progress is an expectation - for you, your team, and the world. As a global market leader, we’ll give you what you need to make it happen. It won’t always be easy, growing takes grit. But at ABB, you’ll never run alone. Run what runs the world.</p>
@@ -219364,5 +218474,437 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-04T19:44:55.223Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1fb735235d9713324aef]]></id>
+    <title><![CDATA[Associate Engineer CAD]]></title>
+    <description><![CDATA[<p>[](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/my-profile/sign-in "candidate-self-service.header-button-title")</p>
+<ul>
+<li><i> </i></li>
+</ul>
+<ul>
+<li>candidate-self-service.user-menu.my-profile</li>
+<li>candidate-self-service.sign-out</li>
+</ul>
+<p>American English</p>
+<p>Connect with us</p>
+<p>© 2020 Vertiv Group Corp. All rights reserved.</p>
+<p>American English</p>
+<h3>general.session-expire.modal.title</h3>
+<p>general.session-expire.modal.content 03:00</p>
+<p>general.session-expire.modal.end-session-button general.session-expire.modal.continue-button</p>
+<h3>chatbot.popup.work-summary.header</h3>
+<p>chatbot.popup.work-summary.edit-hint</p>
+<p>1000</p>
+<p>Required</p>
+<p>chatbot.popup.work-summary.discard-button-label chatbot.popup.work-summary-add-button-label</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1fb735235d9713324aef?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:44:55.094Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1f9b155d6550b9ec203f]]></id>
+    <title><![CDATA[Manufacturing Engineering Analyst]]></title>
+    <description><![CDATA[<h3>Responsibilities</h3>
+<p>The Manufacturing Engineer will be responsible for supporting and improving manufacturing processes, will ensure safe, efficient, and high-quality production in accordance with engineering standards, Lean principles, and Vertiv requirements. The role will act as a key interface between engineering, production, quality, and supply chain, will drive continuous improvement, process optimization, and product industrialization.</p>
+<h3>Job Description</h3>
+<ul>
+<li>Respects the principles of environmental protection</li>
+<li>Support and optimize manufacturing processes in accordance with drawings, BOMs, work instructions, and technical standards</li>
+<li>Analyze production flows and will propose improvements related to safety, quality, cost, and delivery</li>
+<li>Participate in the industrialization of new products and engineering changes (NPDI / ECO / ECN)</li>
+<li>Define and update manufacturing documentation (work instructions, process flows, layouts, routings)</li>
+<li>Support production during daily operations, troubleshooting technical and process-related issues</li>
+<li>Analyze root causes of production problems and will implement corrective and preventive actions</li>
+<li>Cooperate closely with other departments (Quality, Engineering, Supply Chain, Maintenance, EHS)</li>
+<li>Support line balancing, capacity analysis, and layout optimization</li>
+<li>Support validation of tools, equipment, and production processes</li>
+<li>Ensure compliance with internal standards, quality procedures, and safety regulations</li>
+<li>Work in accordance with LEAN manufacturing principles and 5S methodology (VOS)</li>
+<li>Contribute to continuous improvement initiatives by submitting and implementing improvement proposals</li>
+<li>Perform all other activities related to the agreed type of work</li>
+<li>Follow the procedures, rules, and principles of the integrated management system</li>
+<li>Contribute to the development and adherence to standards with a focus on customer satisfaction, company culture, and continuous improvement</li>
+</ul>
+<p><b>What will make you successful?</b></p>
+<ul>
+<li>Mechanical Engineering, Electrical Engineering, Industrial Engineering, or related fields</li>
+<li>At least 7 years of experience in a manufacturing or industrial engineering role</li>
+<li>Be able to read and interpret technical drawings and manufacturing documentation</li>
+</ul>
+<p>Have knowledge of manufacturing processes and assembly methods</p>
+<p>Have experience with process improvement and problem-solving techniques</p>
+<p>Have basic knowledge of Lean tools (5S, Kaizen, Standard Work, VSM)</p>
+<p>Be able to work with measuring equipment</p>
+<p>Have basic PC skills (Word, Excel, PowerPoint)</p>
+<p>Have good English knowledge</p>
+<ul>
+<li>Comply with all health and safety and environmental protection requirements defined in the company's internal regulations or communicated during training.</li>
+<li>Comply with required emergency prevention and operational control measures.</li>
+<li>Report all accidents, occupational illnesses and emergencies.</li>
+<li>Implement, implement and manage all health and safety and environmental protection matters related to the position.</li>
+<li>In addition to the tasks listed above, other activities and responsibilities may be individually defined</li>
+</ul>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20277867</li>
+<li>Job CategoryManufacturing - Engineering</li>
+<li>Posting Date09/03/2026, 05:22 PM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1f9b155d6550b9ec203f?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:44:27.779Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1f7ee8046b5a0a619fbd]]></id>
+    <title><![CDATA[Internal Technical Sales]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>|     | | --- | | <b>Purpose of this role:</b>&lt;br&gt;We are seeking for an ambitious and energetic Internal Technical Sales Engineer who is customer-centric and a highly motivated professional looking to grow their career in Sales. The ideal candidate should possess excellent communication skills, a sharp level of business acumen, and an ability to interpret customer requirements and propose technical solutions with a hunger to win important sales for the business from Small to Medium contractors and channel partners and support our external Business Development Managers in both Power &amp; Thermal products. | | <b>Key Responsibilities:</b>&lt;br&gt;- Develop and support relationships with customers in the end user, contractor and channel markets to generate sales in our small to medium sized product set of power, thermal and other Vertiv solutions.  &lt;br&gt;- Prepare and review proposals to prospective clients&lt;br&gt;- Follow up on quotes, tender submissions and client orders&lt;br&gt;- Negotiate and win sales to achieve your sales targets &lt;br&gt;- Collaborate with our pre-sales engineering, supply chain, legal, finance, and service teams to ensure seamless customer experience. &lt;br&gt;- Provide basic technical product selections and advice to clients&lt;br&gt;<b>Revenue &amp; Sales Performance</b>&lt;br&gt;- Own and deliver against annual revenue targets, contributing directly to market share growth&lt;br&gt;- Build and manage a high-quality sales pipeline with consistent, accurate forecasting&lt;br&gt;- Maintain up-to-date opportunity records and pipeline data within the CRM platform&lt;br&gt;<b>Solution Selling</b>&lt;br&gt;- Partner with solution architects and pre-sales engineers to develop tailored, customer-centric offerings&lt;br&gt;- Lead the sales cycle from opportunity qualification through to deal closure&lt;br&gt;- Position Vertiv's full portfolio to clearly differentiate against competitors&lt;br&gt;<b>Customer &amp; Stakeholder Engagement</b>&lt;br&gt;- Build trusted, long-term relationships with end-users, consultants, contractors, channel partners&lt;br&gt;- Support and attend presentations, lunch-and-learns, and workshops with consultant and contractor communities&lt;br&gt;- Act as a trusted advisor by understanding customer challenges and aligning solutions to their needs&lt;br&gt;<b>Market Intelligence</b>&lt;br&gt;- Monitor market trends, industry shifts, and competitor activity across the VIC &amp; TAS regions&lt;br&gt;- Use customer insights and market intelligence to refine sales strategies and improve competitive positioning&lt;br&gt;- Share relevant market feedback with internal teams &amp; management to inform product and go-to-market decisions&lt;br&gt;<b>Strategy Execution &amp; Reporting</b>&lt;br&gt;- Execute sales initiatives in alignment with broader business objectives&lt;br&gt;- Provide monthly updates on progress, pipeline health, risks, and recommended adjustments&lt;br&gt;- Continuously improve sales processes and engagement approaches to maximise conversion rates and customer satisfaction&lt;br&gt;<b>Process Improvement &amp; Customer Experience</b>&lt;br&gt;Proactive use of Vertiv Operating System to enhance continuous improvement efforts. Continuously seek ways to enhance sales processes, engagement approaches, and customer interactions to maximize satisfaction and conversion rates.&lt;br&gt;<b>WHS, Environment &amp; Quality:</b>&lt;br&gt;- Comply with all WHS, environmental, and quality obligations, including when visiting customer sites&lt;br&gt;- Actively promote a safe working environment and report hazards, incidents, or near-misses promptly&lt;br&gt;- Participate in required safety training and initiatives |</p>
+<p>|     |     | | --- | --- | | <b>Employees reporting to Incumbent</b> | N/A | | <b>Main contacts within Company</b> | - Pre-sales Engineering/Application Engineers&lt;br&gt;- Product Management Team&lt;br&gt;- Project Managers&lt;br&gt;- Supply Chain&lt;br&gt;- Legal&lt;br&gt;- ANZ Leadership&lt;br&gt;- Southern Region Sales Teams&lt;br&gt;- Channel Partner Managers&lt;br&gt;- Finance&lt;br&gt;- Service BDMs &amp; Supervisors&lt;br&gt;- Sales Operations | | <b>Main contacts outside the Company</b> | - End customers, consultants, contractors, channel partners | | <b>Specialist Knowledge:</b> | - Critical infrastructure market knowledge&lt;br&gt;- Electrical/Mechanical products knowledge&lt;br&gt;- Understanding of sales and negotiating concepts &amp; techniques | | <b>Practical Experience:</b> | - High level of computer literacy skills. &lt;br&gt;- Ability to track opportunities and familiar with CRM tools&lt;br&gt;- At least 3-5 years of experience within a sales environment&lt;br&gt;- Previously had a sales budget and project pipeline to manage/keep track of | | <b>Education/Qualification:</b> | - Tertiary qualification in Electrical or Mechanical Engineering&lt;br&gt;- Must have the right to live and work permanently in Australia | | <b>Personal Attributes:</b> | - High level of interpersonal, communication and negotiation skills&lt;br&gt;- High level of business acumen &lt;br&gt;- Ability to work under pressure and desire to succeed. &lt;br&gt;- Build relationships with clients quickly and care about customers interests&lt;br&gt;- Clear and fluent verbal communication skills, great phone etiquette with ability to cold call to drive sales where required.&lt;br&gt;- Entrepreneurial drive. &lt;br&gt;- Self-motivated, passionate, organised and driven by targets. |</p>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20281081</li>
+<li>Job CategoryInside Sales</li>
+<li>Posting Date09/03/2026, 09:54 PM</li>
+<li>LocationsSydney, Australia</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1f7ee8046b5a0a619fbd?src=adzuna]]></url>
+    <location><![CDATA[Sydney, New South Wales]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>3</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:43:58.789Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1f4b10e1f88d800894ca]]></id>
+    <title><![CDATA[Associate Engineer Mechanical]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Associate Engineer- Mechanical</b></p>
+<p><b>Job Title                           : Associate Engineer Mechanical</b></p>
+<p><b>Department                    : MCAD CoE</b></p>
+<p><b>Reports to                       : Sr. Manager – Engineering</b></p>
+<p><b>Description of Essential Duties:</b></p>
+<ul>
+<li>To work in Global Environment for Design Engineering support activities for New Product development, VAVE and Improvement projects.</li>
+<li>To Work on projects/assignments (short or long term) such as on CAD Modelling, its detailing, making General assembly drawings (using Creo Tool &amp; SolidEdge).</li>
+<li>Work on 3D models, assemblies, GA drawings, and BOM structures.</li>
+<li>Must also be able to work independently with little guidance.</li>
+<li>Must have Creo working experience.</li>
+<li>Adherence to project management process set by organization.</li>
+<li>Being part of Global Engineering Function, he/she is expected to maintain desired quality &amp; schedule adherence defined by organization and report as per defined communication plan.</li>
+</ul>
+<p><b>Required Competency:</b></p>
+<ul>
+<li>Minimum Bachelor Degree in Mechanical Engineering</li>
+<li>1-3 years of experience on Creo platform &amp; SolidEdge in Sheet metal domain is a must.</li>
+<li>Must have good working experience in 3D modelling and detailing work on Creo with experience on generating Bills of Materials.</li>
+<li>Should also possess relevant experience and understanding of CO process.</li>
+<li>Working experience on any PLM tools. Agile or PD cloud will be added advantage.</li>
+<li>Knowledge of sheet metal fabrication process will be an added advantage.</li>
+<li>Good Interpersonal skills &amp; ability to communicate effectively in both written and spoken English.</li>
+<li>Self-motivated, disciplined, passionate, Willingness to learn and organized.</li>
+<li>Experience in handling large CAD assemblies in CREO and managing modifications as required.</li>
+</ul>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20280925</li>
+<li>Job CategoryMechanical Engineering</li>
+<li>Posting Date09/04/2026, 02:07 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1f4b10e1f88d800894ca?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:43:07.295Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1f49cad775c8b9ec083c]]></id>
+    <title><![CDATA[Production Senior Analyst]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<ul>
+<li>Supervise daily production operations to meet production plans and schedules.</li>
+<li>Ensure production targets are achieved while maintaining quality standards.</li>
+<li>Monitor manpower allocation and utilization.</li>
+<li>Coordinate with Planning, Stores, Quality, Maintenance, and Engineering departments to resolve production issues.</li>
+<li>Monitor man hrs utilization and minimize downtime.</li>
+<li>Conduct daily production meetings .</li>
+<li>Track and report production KPIs such as output, efficiency, rejection, and downtime.</li>
+<li>Identify and implement continuous improvement, 5S, and Kaizen initiatives.</li>
+<li>Maintain proper documentation related to  production records/reports.</li>
+</ul>
+<h3>About the Team</h3>
+<p>Work Authorization</p>
+<p>No calls or agencies please. Vertiv will only employ those who are legally authorized to work in the United States. This is not a position for which sponsorship will be provided. Individuals with temporary visas such as E, F-1, H-1, H-2, L, B, J, or TN or who need sponsorship for work authorization now or in the future, are not eligible for hire.</p>
+<p>Equal Opportunity Employer</p>
+<p>We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability.</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20276671</li>
+<li>Job CategoryManufacturing - Production</li>
+<li>Posting Date09/04/2026, 12:56 AM</li>
+<li>Apply Before09/30/2026, 12:56 AM</li>
+<li>LocationsAmbernath, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1f49cad775c8b9ec083c?src=adzuna]]></url>
+    <location><![CDATA[Ambernath, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>5</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:43:05.526Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1dcc40f3ccfc2ad3bde2]]></id>
+    <title><![CDATA[Industrial Engineering Intern - Digitalization]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>In Schneider Electric, everything we do is geared towards advancing progress and sustainability for all—our colleagues, customers, partners, and the communities and societies we serve.</p>
+<p>Whether it's through our products, software, and services that propel the digital transformation of energy management and automation, or through our corporate citizenship and volunteer activities, we make a meaningful impact by empowering people and organizations to become more resilient, electric, and digital.</p>
+<p>Which is where you come in. Working at Schneider Electric means working toward a cleaner, better world. You are part of a global team built on inclusion, mastery, purpose, action, curiosity, and teamwork, turning sustainability ambitions into actions.</p>
+<p>We are now hiring interns for our <b>H1 2027 cohort</b>! Internships will start in <b>January 2027.</b> Students who can commit full-time will be preferred.</p>
+<p>Join us as an <b>Industrial Engineering Intern</b> to make an impact!</p>
+<p>Location: <b>Tuas, Singapore</b></p>
+<p>Kickstart your manufacturing career with a role that offers real responsibility and meaningful learning opportunities. You will join the Method Engineering Team, where you will proactively solve problems and drive continuous improvement initiatives.</p>
+<p>In this role, you will play an important part in improving manufacturing quality, efficiency, and capacity to ensure customer demand is fulfilled on time. This position offers a unique opportunity to learn, grow, and make a significant impact on our manufacturing processes and new product introductions. By contributing to Schneider Electric's commitment to excellence, you will gain valuable skills and hands-on experience that will support your professional development.</p>
+<p><b>What will you do:</b></p>
+<p><b>Manufacturing process and Engineering process understanding</b></p>
+<ul>
+<li>Gain a thorough understanding of production line processes, including physical material flow and manufacturing order management within the SAP system.</li>
+<li>Assist in the collection, analysis, and reporting of production process time data to support operational improvements.</li>
+<li>Support the preparation, maintenance, and updating of manufacturing and process-related documentation.</li>
+</ul>
+<p><b>Collect improvement opportunities</b></p>
+<ul>
+<li>Identify and propose process improvement opportunities through process reviews and observations, with a focus on optimizing material flow and simplifying documentation and administrative processes.</li>
+<li>Explore and recommend AI-driven digitalization solutions to automate workflows, improve operational efficiency, and support continuous process improvement.</li>
+</ul>
+<p><b>Deploy solutions</b></p>
+<ul>
+<li>Develop digitalization and AI-powered solutions using available automation and AI tools to enhance operational efficiency.</li>
+<li>Assist in implementing automation solutions to streamline processes, reduce manual work, and improve productivity.</li>
+</ul>
+<p><b>What qualifications will make you successful:</b></p>
+<ul>
+<li>Pursuing a Diploma or Bachelor's Degree in Engineering, Computer Engineering, or a related field.</li>
+<li>Comfortable working on the manufacturing shop floor and actively engaging in hands-on operational activities.</li>
+<li>Possess a customer-oriented mindset with strong problem-solving skills and a passion for delivering effective solutions.</li>
+<li>Proficient in Microsoft Office applications. Basic knowledge or experience in coding/programming is preferred. Familiarity with AI tools will be an added advantage.</li>
+<li>Understanding of Lean Manufacturing principles and mistake-proofing techniques is beneficial but not mandatory.</li>
+</ul>
+<p><b>What's in it for me:</b></p>
+<ul>
+<li>Practical, hands-on experience in a real production environment with direct mentorship</li>
+<li>Exposure to quality control, equipment maintenance, and process optimization from day one</li>
+<li>Foundation-building opportunity that prepares you for a rewarding career in manufacturing</li>
+<li>Welcoming team culture that values your development and celebrates your progress</li>
+</ul>
+<p>Ready to learn, contribute, and grow with us? We can't wait to meet you — apply now!</p>
+<p>Rewards designed for you</p>
+<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
+<p>\\* Country-specific programs and initiatives may be available.</p>
+<p><b>Looking to make an IMPACT with your career?</b></p>
+<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
+<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
+<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
+<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
+<p>€40 billion global revenue</p>
+<p>+9% organic growth</p>
+<p>150 000+ employees in 100+ countries</p>
+<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
+<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
+<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
+<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>
+<h3>Fraud Advisory</h3>
+<p><b>Be vigilant of fraudulent recruitment activities and read more about them in the footer under “Fraud Advisory”.</b></p>
+<p>Fraud advisory</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1dcc40f3ccfc2ad3bde2?src=adzuna]]></url>
+    <location><![CDATA[Tuas, Singapore, South West]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Schneider Electric]]></company>
+    <category>5</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:36:44.337Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1dba980cfd093c87c679]]></id>
+    <title><![CDATA[Manager - Services Sales BD - Goa]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Lauritz Knudsen Electrical and Automation</b> is a pioneering electrical and automation brand with a rich legacy of over 70 years in India. We offer comprehensive portfolio of low-voltage switchgear, medium-voltage switchgear, automation solutions, software, and services catering to diverse segments, including homes, agriculture, buildings, infrastructure, and industry.</p>
+<p>This position will be for Nagpurfor <b>Lauritz Knudsen Electrical &amp; Automation (A unit of Schneider Electric India Pvt. Ltd.)</b></p>
+<p><b>Designation: Manager - Services Sales &amp; BD - Goa</b></p>
+<p><b>Experience:</b> 5 to 8 years</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Business Development for Retrofit/Upgrade &amp; Modernisation of Electrical &amp; Automation systems.</li>
+<li>Visit customers along with Service team/Service centres/Modernization Solution partners &amp; independently to showcase/explain Retrofit/Upgrade/Modernisation solutions.</li>
+<li>Support to Solution Partners for deriving Bill of material for a system to be retrofitted/ Upgraded.</li>
+<li>Providing technical support to Service centres/Solution partners for Selection/installation of Switchgear &amp; other products.</li>
+<li>Visit sites for technical support during commissioning.</li>
+</ul>
+<p><b>Educational Qualification:</b> BE / B.Tech / Diploma (Electrical)</p>
+<p><b>What's in it for me:</b></p>
+<ul>
+<li>High-impact role where your efforts directly drive revenue and customer satisfaction</li>
+<li>Opportunity to represent a comprehensive portfolio of technical services and modernization solutions</li>
+<li>Collaborative team culture with access to ongoing training and career development</li>
+<li>Flexibility to manage your territory and build lasting customer relationships</li>
+</ul>
+<p>Bring your sales expertise to a team that values results and relationships — apply today!</p>
+<p>Rewards designed for you</p>
+<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
+<p>\\* Country-specific programs and initiatives may be available.</p>
+<p><b>Looking to make an IMPACT with your career?</b></p>
+<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
+<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
+<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
+<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
+<p>€40 billion global revenue</p>
+<p>+9% organic growth</p>
+<p>150 000+ employees in 100+ countries</p>
+<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
+<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
+<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
+<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>
+<h3>Fraud Advisory</h3>
+<p><b>Be vigilant of fraudulent recruitment activities and read more about them in the footer under “Fraud Advisory”.</b></p>
+<p>Fraud advisory</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1dba980cfd093c87c679?src=adzuna]]></url>
+    <location><![CDATA[Goa, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Schneider Electric]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:36:26.893Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9b1dba62ac524121e6596b]]></id>
+    <title><![CDATA[Senior Manager - Technical Trainer (STC)]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<h3>Job Description</h3>
+<p>Senior Manager – Technical Trainer (STC)</p>
+<p>Location: Delhi</p>
+<p><b>Lauritz Knudsen Electrical and Automation</b> is a pioneering electrical and automation brand with a rich legacy of over <b>70 years</b> in India. We offer comprehensive portfolio of low-voltage switchgear, medium-voltage switchgear, automation solutions, software, and services catering to diverse segments, including homes, agriculture, buildings, infrastructure, and industry.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Conducting various technical programs as faculty for our customers as well as internal employees</li>
+<li>Expanding customer base, maintaining relationship with existing customer, understanding training requirement from customer and offering training solution accordingly</li>
+<li>Explain product USPs, explaining &amp; demonstrating various solution to visiting customers and offer technical support to customer facing team</li>
+<li>Understand customer requirement &amp; offer technical guide to customers and helping our organization in creating/enhancing technical image of our brand</li>
+<li>Design and development of new training module as per customer's need, product management team's need, current technology trend in industry etc.</li>
+<li>Improvising existing training programs as per new products and technology upgradation</li>
+<li>Design and development of innovative test setup, demonstration setup for demonstrating product USPs &amp; hands-on training sessions</li>
+<li>Increase brand reach and maintain/improve relation with existing customer through training events.</li>
+<li>To carry out necessary administration work, vendor co-ordination, SAP related activities (PR, PO, SE, GRN, Vendor payments etc.) for improving &amp; maintaining complete training centre infrastructure.</li>
+</ul>
+<p><b>What's in it for me?</b></p>
+<ul>
+<li>Lead high-visibility projects with direct impact on critical electrical infrastructure worldwide</li>
+<li>Work with cutting-edge power systems technology across diverse industries and applications</li>
+<li>Develop your leadership capabilities while guiding talented engineering teams</li>
+<li>Join a global organization that values technical innovation and professional growth</li>
+</ul>
+<p>Bring your electrical systems expertise to a team that's building the future — apply today!</p>
+<p>Rewards designed for you</p>
+<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
+<p>\\* Country-specific programs and initiatives may be available.</p>
+<p><b>Looking to make an IMPACT with your career?</b></p>
+<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
+<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
+<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
+<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
+<p>€40 billion global revenue</p>
+<p>+9% organic growth</p>
+<p>150 000+ employees in 100+ countries</p>
+<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
+<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
+<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
+<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9b1dba62ac524121e6596b?src=adzuna]]></url>
+    <location><![CDATA[Delhi]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Schneider Electric]]></company>
+    <category>13</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-04T19:36:26.729Z]]></date>
   </job>
 </jobs>
