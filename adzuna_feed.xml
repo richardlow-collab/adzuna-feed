@@ -19351,79 +19351,6 @@
     <date><![CDATA[2026-12-07T19:31:48.634Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b1709a38487cb24db5937bc]]></id>
-    <title><![CDATA[Data Engineer]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<p><b><i>Singtel is where Technology meets Purpose.</b></i></p>
-<p><i>We're building an AI-first telco for the future—connecting people, businesses and communities through trusted networks, intelligent digital services and next-generation technology.</i></p>
-<p><i>From transforming everyday experiences in mobile, broadband, entertainment and lifestyle services to enabling enterprises with AI, 5G+, cloud, cybersecurity, data centres and digital platforms, we create the technology that powers how millions live, work and connect.</i></p>
-<p><i>At Singtel, your work creates real impact. You'll solve meaningful challenges, shape critical digital infrastructure and help build secure, resilient and AI-enabled solutions that serve businesses, digital ecosystems and communities across the globe.</i></p>
-<p><i>This is where BIG Possibilities become reality. Whether you're engineering intelligent networks, advancing sovereign AI cloud platforms, strengthening cybersecurity, designing seamless customer experiences or driving sustainable innovation, you'll be part of teams shaping the future of technology.</i></p>
-<p><i>Backed by decades of expertise and driven by a culture of continuous learning and innovation, Singtel offers the scale, opportunities and support to help you grow your career while making a difference where it matters most.</i></p>
-<h3>Be a Part of Something BIG!</h3>
-<p>As a Data Engineer, you will be responsible for developing and enhancing big data solutions for real-time and batch processing of large telecommunications datasets, building on-premises and cloud data pipelines, high-throughput data APIs and data-driven web applications, and collaborating with Service Delivery and Operations teams to support data engineering, machine learning engineering, DevOps and DataOps.</p>
-<h3>How You will Make An Impact</h3>
-<p>Data Pipelines and Applications</p>
-<ul>
-<li>Develop new and enhance existing data pipelines on big data platforms, including Hadoop, MapR or equivalent technologies, for streaming and batch datasets.</li>
-<li>Build and improve data applications using Apache Airflow, Python, Spark, PySpark, Scala, Java, SQL and relevant open-source technologies.</li>
-<li>Design and build data APIs for high-throughput processing and develop web applications that consume data from OLAP databases or APIs.</li>
-<li>Develop front-end dashboards and integrate them with back-end services using frameworks such as React, Angular, Django, FastAPI and Spring Boot.</li>
-</ul>
-<p>Platform Engineering and Operational Support</p>
-<ul>
-<li>Collaborate with Service Delivery and Operations teams to select and deploy suitable technologies, including Kafka/Confluent for streaming, Grafana/Kibana for dashboards and Prometheus for alert monitoring.</li>
-<li>Enhance data lake capabilities to support Data Engineering, DevOps and DataOps processes.</li>
-<li>Troubleshoot application issues encountered by project and operations teams and support timely resolution of competing technical and data priorities.</li>
-<li>Optimise, test and improve tooling, data quality and efficiency across the data lake and streaming platforms.</li>
-</ul>
-<p>Data Governance, Security and Innovation</p>
-<ul>
-<li>Manage metadata and data assets, implement data security controls and apply relevant information security standards and user access controls.</li>
-<li>Conduct research and development and proofs of concept for new data solutions, including emerging data and AI technologies.</li>
-<li>Apply development best practices, frameworks and reusable components; recommend improvements in data engineering, machine learning engineering and streaming applications, seeking Team Lead approval for new proposals and major baseline design changes.</li>
-<li>Use analytics to understand data and derive insights, while developing capabilities in predictive and prescriptive analysis.</li>
-</ul>
-<p>Stakeholder Collaboration and Delivery</p>
-<ul>
-<li>Work with business, technical, project management and operations stakeholders to design and implement solutions, manage differing priorities and obtain user and stakeholder acceptance.</li>
-<li>Identify and address operational and organisational constraints that may affect project delivery.</li>
-<li>Explain technical concepts and algorithms to technical and non-technical stakeholders.</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s Degree in Computer Science, Mathematics, Data Analytics or a related field.</li>
-<li>Experience with open-source data engineering tools such as Apache Airflow and Zeppelin Notebook for exploratory data analysis.</li>
-<li>Basic proficiency with Microsoft Excel, Word and PowerPoint.</li>
-<li>Good interpersonal skills, critical thinking, teamwork, self-direction and ability to learn new technologies.</li>
-<li>Good technical writing, communication and presentation skills in English.</li>
-</ul>
-<h3>Good To Have</h3>
-<ul>
-<li>Certification in Data Engineering or Business Analytics.</li>
-<li>Experience in big data management, metadata management and data cataloguing.</li>
-<li>Experience with cloud platforms such as Microsoft Azure and Databricks.</li>
-<li>Hands-on experience with Apache open-source technologies.</li>
-<li>Hands-on programming experience in Python, PySpark, SQL, NoSQL and kSQL.</li>
-<li>Knowledge of ICT trends, data communications and infocommunications technology developments.</li>
-<li>Business acumen and analytical skills to engage internal business teams and external customers in delivering solutions.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>
-<h3>Take the leap with Singtel to shape what’s next and accelerate your growth.</h3>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b1709a38487cb24db5937bc?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-07T19:31:47.810Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b170794e82c5555007963ae]]></id>
     <title><![CDATA[Consulting Analyst (Asset Management - Monitoring & Diagnostic)]]></title>
     <description><![CDATA[<h3>Job Summary</h3>
@@ -47644,77 +47571,6 @@
     <date><![CDATA[2026-11-24T19:15:35.056Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b05e256f3325fc9f4397232]]></id>
-    <title><![CDATA[Energy Performance Analyst]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>|     | | --- | | This role is intended to provide technical analysis of energy, other utilities, control and sustainability data in the Energy Bureau (EB). &lt;br&gt;The Energy Performance Analyst will be responsible for delivering contractual monitoring reports, creating and executing measurement and verification plans, performing custom data analysis for a variety of time-series sets of data, including interval utility data, building automation system trend data, and other logged data series. The role requires a strong understanding of SCADA systems, equipment control strategies, and the identification and mapping of relevant operational tags associated with various building and industrial systems. In addition, the Energy Performance Analyst conducts metering gap assessments to identify missing metering infrastructure required for detailed performance analysis and enhanced system visibility. The analyst is responsible for identifying trends in system behaviour, evaluating operational performance over time, and translating analytical insights into actionable energy and cost-saving opportunities across the client portfolio. &lt;br&gt;The role will also include assessing and managing energy guarantee risk, improving monitoring deliverables, consulting on analytics software development, and continuously refining the execution process.&lt;br&gt;The position requires a broad but general understanding of energy concepts such as tariffs, measurement metrics, energy efficiency solutions, load shifting and Active Energy Management. The role will require the applicant to be comfortable working with large data sets and leveraging a suit of different software platforms to visualise data to the benefit of clients. Problem solving skills will be key to the position and the role will require the applicant to work closely with multiple subject matter experts within Schneider Electric and client organisations to deliver our services effectively. |</p>
-<p><b>Required Job Related Experience</b></p>
-<p>|     |     | | --- | --- | | <b>_Essential:_</b> | Significant understanding of building/industrial energy consuming systems and controls &lt;br&gt;Deep understanding of data management and analysis techniques&lt;br&gt;Excellent verbal and written communication skills including, but not limited to, the ability to influence and persuade internal and external Customers, listen effectively, and solicit input from others.&lt;br&gt;Advanced ability to use Microsoft Office programs including but not limited to, Word, Excel and PowerPoint.&lt;br&gt;Excellent organizational skills including, but not limited to, the ability to handle multiple demands and assignments, the ability to prioritize tasks effectively and efficiently, and the ability to manage resource procurement and utilization&lt;br&gt;Ability to work as part of a global team, including regular early or late meetings&lt;br&gt;Demonstrated ability to learn various online software platforms | | <b>_Desirable:_</b> | Software and programming experience&lt;br&gt;Experience configuring JIRA Service Desk and/or Qlik systems&lt;br&gt;BMS and/or SCADA system configuration and control&lt;br&gt;Customer facing, client management experience&lt;br&gt;CMVP / CEM / NABERS / Other relevant qualifications | | <b>_Personal Attributes:_</b>&lt;br&gt;_(e.g. language and technical skills)_ | Adaptability, Customer Focused, Drives for Results, High Influencing Impact, Ability to discern and exercise good judgement, Collaborative, Initiates/Embraces/Drives Change, Analytical, Trusted Advisor, Pragmatic, Autonomous |</p>
-<p><b>Essential Duties and Responsibilities</b></p>
-<p>|     | | --- | | Energy Performance&lt;br&gt;</p>
-<ul>
-<li>Perform custom data analysis for a variety of time-series sets of data, including interval utility data, building automation system trend data, and other logged data series.&lt;br&gt;</li>
-<li>Create reports summarising performance targeted to both internal teams and customers.&lt;br&gt;</li>
-<li>Perform remote analysis of building automation system operation.&lt;br&gt;</li>
-<li>Create custom alarming algorithms for identifying savings opportunities.&lt;br&gt;</li>
-<li>Evaluate value of alarms for clients:&lt;br&gt;o   Respond to high priority energy alarms by notifying end user.&lt;br&gt;o   Address lower priority alarms and eliminate nuisance alarms. &lt;br&gt;</li>
-<li>Periodically evaluate performance of systems for improvement opportunities.&lt;br&gt;</li>
-<li>Create and report on savings opportunities to clients&lt;br&gt;</li>
-<li>Drive implementation of opportunities through our clients organisations&lt;br&gt;</li>
-<li>Engage client organisations to better utilise data in decision making&lt;br&gt;</li>
-<li>Metering gap analysis to identify required meters missing on site to perform detailed system analysis.&lt;br&gt;Measurement &amp; Verification&lt;br&gt;</li>
-<li>Build &amp; execute defined measurement and verification (M&amp;V) strategies.&lt;br&gt;</li>
-<li>Evaluate project risk and communicate that risk to project team and leaders.&lt;br&gt;</li>
-<li>Prioritise opportunities for improvement within a site and across a portfolio.&lt;br&gt;</li>
-<li>Evaluate project performance relative to defined goals.&lt;br&gt;</li>
-<li>Provide feedback to internal energy and automation teams to facilitate first time quality  &lt;br&gt;Strategic Improvement&lt;br&gt;</li>
-<li>Identify and innovate improvements in internal systems&lt;br&gt;</li>
-<li>Support the specification of the technical requirements for new software and analysis tools.&lt;br&gt;</li>
-<li>Assist in driving improvements through to completion&lt;br&gt;General&lt;br&gt;</li>
-<li>Provide technical support in new sales&lt;br&gt;</li>
-<li>Undertake data mining to identify new potential clients&lt;br&gt;</li>
-<li>Other duties as assigned |</li>
-</ul>
-<p>Four-year degree with equivalent in engineering, data science, resource efficiency, sustainability or similar, or appropriate technical discipline. Master’s degree in engineering-related field with equivalent related work experience</p>
-<p>Proven experience in analytics and energy efficiency/sustainability</p>
-<p><b>_EXPERIENCE:_</b></p>
-<ul>
-<li><b>_At least ten years relevant work experience_</b></li>
-</ul>
-<p><b>_Mandatory for all roles:_</b></p>
-<ul>
-<li><b>_Health Safety &amp; Environment (HS&amp;E): Complies with company and customer HS&amp;E standards and policies._</b></li>
-<li><b>_Governance: Ensure that all site activities conform with relevant government regulations, company policies, standards and ethics._</b></li>
-</ul>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
-<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
-<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
-<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>
-<h3>Fraud Advisory</h3>
-<p><b>Be vigilant of fraudulent recruitment activities and read more about them in the footer under “Fraud Advisory”.</b></p>
-<p>Fraud advisory</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b05e256f3325fc9f4397232?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>23</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-24T19:15:34.521Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b05e1391efb4b3c0a1564ac]]></id>
     <title><![CDATA[Assistant Manager, Asset Management and Leasing (Logistics) (Based]]></title>
     <description><![CDATA[<h3>The Role</h3>
@@ -59062,119 +58918,6 @@
     <date><![CDATA[2026-11-17T20:22:21.189Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6afcb5f860d1c5a68ee118fa]]></id>
-    <title><![CDATA[SuccessFactors Consultant (RCM & ONB 2.0)]]></title>
-    <description><![CDATA[<p>37049</p>
-<p>Job location:</p>
-<p>Gurugram, IN</p>
-<h3><b>Why we need this role</b></h3>
-<p>Looking for SAP Successfactor consultant to standardize, digitalize and personalize the digital experience for our people. We aim to fix the basics, increase process efficiency through technology and create an engaging digital experience for our people. The HRIS team works with HR and IT team to research, design, and execute HCM solutions that meet the emerging needs of the business.</p>
-<p>The purpose of this role is to act as Success Factors consultant to the business by gathering, organizing and verifying concerns, outlining proposed solutions, estimating the impact on time, labour and financial resources and articulating the business ramifications in both the current and planned HCM environments</p>
-<p>The role will help support the configuration, upgrades and changes to the systems, and will help lead innovation.</p>
-<h3>What you will do</h3>
-<ul>
-<li>The IT lead for RCM and ONB 2.0 working closely with the HR Centers of Innovation, Country HR and Global HR Operations for requests, optimizations, issues resolution and innovation.</li>
-<li>Maintains business processes and procedures within all HR Applications and operating systems</li>
-</ul>
-<ul>
-<li>Helps provide support and resolving Tier 2/3 issues</li>
-</ul>
-<ul>
-<li>Maintains, configures, and performs troubleshooting of HR technology</li>
-</ul>
-<ul>
-<li>Adheres to stringent practices for documentation management, testing and release cycles management</li>
-</ul>
-<ul>
-<li>Collaborate with the extended HRIS team, other IT teams and global HR teams to increase knowledge sharing and end user support</li>
-</ul>
-<ul>
-<li>Partners with SAP to leverage and apply expert advice in design thinking phases</li>
-</ul>
-<ul>
-<li>Reviews requirements and process documentation and provides innovative solutions to meet business lines and stakeholder needs</li>
-</ul>
-<ul>
-<li>Develops test plans and test scripts for system enhancements, implementations, etc.</li>
-<li>Creates and maintains documentation that will be readily accessible to internal Team Members</li>
-</ul>
-<ul>
-<li>Partners closely with customers to ensure a smooth organizational strategy requirements are executed in a seamless fashion</li>
-</ul>
-<ul>
-<li>Ensure customers are always updated with progress and expectations are appropriately managed</li>
-</ul>
-<ul>
-<li>Works closely with internal audit as an expert in system functionality and traceability of data</li>
-</ul>
-<ul>
-<li>Works closely with leadership, project team, infrastructure, and developers to help design change solutions that foster a culture of collaboration and partnership</li>
-</ul>
-<ul>
-<li>Ensuring all activities undertaken affecting SF configuration and capabilities are properly authorized, planned and documented</li>
-</ul>
-<ul>
-<li>Working effectively as part of a Global team in India and UK on all aspects of workload – support, maintenance and enhancements are delivered to plan and budget</li>
-</ul>
-<ul>
-<li>Increase the utilization and adoption of MyHR by conducting a gap analysis between business needs and underutilized technologies</li>
-</ul>
-<ul>
-<li>Develop a multi-year innovation roadmap outlining key deliverables we could achieve through the gap analysis activity</li>
-</ul>
-<ul>
-<li>Perform business analysis, external research and report on the efficacy of ideas and potential initiatives demonstrating alignment with business strategy, problems and goals.</li>
-<li>Leverage design thinking for new innovation concepts ensuring a systematic and calculated approach to ensure all efforts provide strategic value</li>
-</ul>
-<h3>What we're looking for</h3>
-<p>Typical tasks and responsibilities will include:</p>
-<ul>
-<li>Strong functional knowledge of the SuccessFactors system, specifically in <b>Recruiting and Onboarding 2.0</b></li>
-</ul>
-<ul>
-<li>Strong Implementation/support experience with SuccessFactors RCM and ONB 2.0</li>
-</ul>
-<ul>
-<li>SuccessFactors Recruitment RMK Experience – Good to Have</li>
-</ul>
-<ul>
-<li>SAP SuccessFactors RCM and ONB 2.0 Certification- Must</li>
-</ul>
-<ul>
-<li>SmartRecruiter Certification or exposure – Good to Have</li>
-</ul>
-<ul>
-<li>Should be able to lead the project E2E with less supervision</li>
-</ul>
-<ul>
-<li>Good understanding of other SF Modules.</li>
-<li>Knowledge in Performance &amp; Goals (PMGM) and Learning Management System (LMS) will be an advantage.</li>
-<li>Simplify processes, automate workflows and promote adoption across global teams.</li>
-<li>Develop and maintain scalable solutions to enhance user experience and streamline processes</li>
-</ul>
-<ul>
-<li>Define business requirements and perform fit gap analysis between requirements and standard SuccessFactors process</li>
-</ul>
-<ul>
-<li>Experience in Solution Design &amp; managing the Configuration Workbook</li>
-</ul>
-<ul>
-<li>Preparation &amp; Execution of Test Cases / Test Plans / Test scripts</li>
-</ul>
-<ul>
-<li>Excellent Stakeholder management, communication skills and presentation skills. Able to lead and drive.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afcb5f860d1c5a68ee118fa?src=adzuna]]></url>
-    <location><![CDATA[Gurugram, IN, Haryana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Colt DCS]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-17T20:15:52.415Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6afcb5f78d1c24bce2adbd48]]></id>
     <title><![CDATA[SuccessFactors Consultant (EC & Time Management)]]></title>
     <description><![CDATA[<p>37048</p>
@@ -69457,60 +69200,6 @@
     <date><![CDATA[2026-11-11T20:23:16.114Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6af4ceb3b0d946665cc92166]]></id>
-    <title><![CDATA[Senior Accounts Executive (Fixed-term)]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<p><i>An empowering career at Singtel begins with a Hello. Our purpose, to Empower Every Generation, connects people to the possibilities they need to excel. Every "hello" at Singtel opens doors to new initiatives, growth, and BIG possibilities that takes your career to new heights. So, when you say hello to us, you are really empowered to say…“Hello BIG Possibilities”.</i></p>
-<h3>Singtel is where Technology meets Purpose.</h3>
-<p>We're building an AI-first telco for the future—connecting people, businesses and communities through trusted networks, intelligent digital services and next-generation technology.</p>
-<p>From transforming everyday experiences in mobile, broadband, entertainment and lifestyle services to enabling enterprises with AI, 5G+, cloud, cybersecurity, data centres and digital platforms, we create the technology that powers how millions live, work and connect.</p>
-<p>At Singtel, your work creates real impact. You'll solve meaningful challenges, shape critical digital infrastructure and help build secure, resilient and AI-enabled solutions that serve businesses, digital ecosystems and communities across the globe.</p>
-<p>This is where BIG Possibilities become reality. Whether you're engineering intelligent networks, advancing sovereign AI cloud platforms, strengthening cybersecurity, designing seamless customer experiences or driving sustainable innovation, you'll be part of teams shaping the future of technology.</p>
-<p>Backed by decades of expertise and driven by a culture of continuous learning and innovation, Singtel offers the scale, opportunities and support to help you grow your career while making a difference where it matters most.</p>
-<h3>Be a Part of Something BIG!</h3>
-<p>To assist Finance Manager in the fixed asset accounting across Singtel Group (Singapore &amp; Overseas) by managing and accounting for the fixed asset transactions within and across finance teams to deliver timely and accurate financial data (record to report). The individual is also required to advise business units on policy and procedures relating to fixed assets, projects/capital projects and ensuring their compliance.</p>
-<h3>Make An Impact By</h3>
-<ul>
-<li>Preparation of accounting journal on timely basis and ensure that the accounting entries are correct before posting onto SAP. Support monthly financial closing activities, ensuring all assigned accounting processes are completed within stipulated deadlines.</li>
-<li>Prepare and distribute monthly SNET Property, Plant and Equipment (PPE) reports and support quarterly blackline reconciliation submissions for SNET PPE.</li>
-<li>Generate and distribute 22W capex spend report to Network (OPE) users according to established reporting timelines.</li>
-<li>Process and monitor capex budget release and transfer (T12). Analyze quarterly overspending ZJRPT43A reporting for OPE users.</li>
-<li>Assist with half-yearly financial forecasting and budgeting exercises.</li>
-<li>Perform annual Asset Under Construction (AUC) reviews to ensure appropriate monitoring and accounting treatment of capital projects.</li>
-<li>Process and monitor T105 requests relating to commissioning Work-in-Progress (WIP) into fixed assets.</li>
-<li>Manage monthly Autoline settlement activities, which involves project cost reclassifications, including transfers from E-projects to S-projects. To Prepare and post cost recovery journal vouchers (JVs) and process fixed charge allocations for S-projects.</li>
-<li>Perform monthly Timesheet module reconciliations to ensure accurate synchronization of project-related timesheet data with SAP and assist users with Timesheet-related administrative and system access requirements.</li>
-<li>Support the creation and maintenance of project managers, verifiers, and coordinators roles in the Timesheet system</li>
-</ul>
-<ul>
-<li>Maintain and update annual man-day rates in the Timesheet module.</li>
-</ul>
-<h3>Skills To Succeed</h3>
-<ul>
-<li>Recognized qualification in Accounting, Finance, Business or a related discipline, or equivalent relevant experience.</li>
-<li>At least 3 years of relevant experience in accounting, finance or business operations.</li>
-<li>Good understanding of accounting principles, financial processes and business operations.</li>
-<li>Proficient in Microsoft Office applications, particularly Excel, Word and PowerPoint.</li>
-<li>Strong interpersonal and communication skills.</li>
-<li>Good analytical and problem-solving skills, with the ability to identify issues and recommend practical solutions.</li>
-<li>Ability to work independently, manage competing priorities and deliver tasks accurately within deadlines.</li>
-<li>Detail-oriented, organized and committed to maintaining high standards of work quality.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6af4ceb3b0d946665cc92166?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>1</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-11T20:23:15.843Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6af4c756ec7e77aa8ced8505]]></id>
     <title><![CDATA[Store Person]]></title>
     <description><![CDATA[<h3>Job Summary</h3>
@@ -71245,58 +70934,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-10T20:12:57.030Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6af36fbe55126d776037b622]]></id>
-    <title><![CDATA[Senior Manager - Industry Services sales]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>Schneider Electric, a global leader in energy management and automation, is seeking a talented and driven <b>Sr. Manager</b> to join our dedicated team for service business tendering, you will play a crucial role in having Activity wise Planning , account planning , coverage of Area /territory,  pushing specifications for MV Drive , PLC , Machine solutions , ESP rotating especially in End Users and achieving /closing Business from set of activities , set of customers , territory .</p>
-<p><b>Key responsibilities and accountabilities:</b></p>
-<ul>
-<li>Identifying the offer and pushing the same to specific customer /customer segments and Achieving Business  .</li>
-<li>Identifying customer / segment actual need and analyzing customer requirements and discussing Industry services offering /services  Schneider solution that aligns with customer needs .</li>
-<li>Collaborating with cross-functional teams, including IA /National sales ( other sales channels ) for Building Pipeline and ensuring sales Nos  .</li>
-<li>Understanding  technical requirement of client and then closing opportunity for Industry services..</li>
-<li>Plan for deployment of consultative selling in segments/customers .</li>
-<li>Build relationships with key external influencers to educate , inform and solicit support for services Business .</li>
-<li>Driving the growth of the topline in each Industry Target segment.</li>
-<li>Having knowledge in PLC Modernization, Drive Modernization, Machine solution Modernization, Predictive Maintenance for Rotating equipment and recurring services Business.</li>
-</ul>
-<p><b>Qualifications -</b></p>
-<ul>
-<li>Degree in Electrical Engineering. MBA would be preferred.</li>
-<li>7-10 years of working experience is preferable in Electrical distribution/Service business.</li>
-</ul>
-<p>Knowledge in Automation -LV Drive ,Soft starters /MV drive / PLC -Automation /Machine Solution /SCADA and asset management.</p>
-<ul>
-<li>Additional knowledge on <b>Digital solutions, cyber security</b> and Plant operation knowledge shall be preferred</li>
-<li>Good planning &amp; inter-personal &amp; communication skills and decision making is extremely important.</li>
-<li>Previous experience in Marketing , Execution &amp; prescription of services Business especially related with Automation and Drives .</li>
-</ul>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>You must submit an online application to be considered for any position with us. This position will be posted until filled.</p>
-<p>_Schneider Electric aspires to be the most inclusive and caring company in the world, by providing equitable opportunities to everyone, everywhere, and ensuring all employees feel uniquely valued and safe to contribute their best. We mirror the diversity of the communities in which we operate, and ‘inclusion’ is one of our core values. We believe our differences make us stronger as a company and as individuals and we are committed to championing inclusivity in everything we do._</p>
-<p>_At Schneider Electric, we uphold the highest standards of ethics and compliance, and we believe that trust is a foundational value. Our Trust Charter is our Code of Conduct and demonstrates our commitment to ethics, safety, sustainability, quality and cybersecurity, underpinning every aspect of our business and our willingness to behave and respond respectfully and in good faith to all our stakeholders. You can find out more about our Trust Charter [here](https://www.se.com/ww/en/download/document/SchneiderElectric_TrustCharter/?ssr=true)_</p>
-<p>_Schneider Electric is an Equal Opportunity Employer. It is our policy to provide equal employment and advancement opportunities in the areas of recruiting, hiring, training, transferring, and promoting all qualified individuals regardless of race, religion, color, gender, disability, national origin, ancestry, age, military status, sexual orientation, marital status, or any other legally protected characteristic or conduct._</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6af36fbe55126d776037b622?src=adzuna]]></url>
-    <location><![CDATA[Gurgaon, Haryana]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-10T19:25:50.605Z]]></date>
   </job>
   <job>
     <id><![CDATA[6af36ceaeb7b9dc4ff4e8402]]></id>
@@ -114661,66 +114298,6 @@
     <date><![CDATA[2026-10-12T20:37:19.658Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6acd3f9c956f4f8d254fb47a]]></id>
-    <title><![CDATA[GM  Services and Solutions Procurement]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>Join us as a Manager, Services and Solutions Procurement and lead strategic sourcing initiatives that power successful project outcomes. This role offers the chance to negotiate high-stakes contracts, build supplier partnerships, and drive procurement innovation in a dynamic, collaborative environment.</p>
-<p><b>What will you do?</b></p>
-<ul>
-<li>Oversee procurement of services and solutions, ensuring alignment with project requirements and organizational goals</li>
-<li>Negotiate contracts with vendors to deliver cost-effective, innovative solutions tailored to project needs</li>
-<li>Identify, assess, and onboard suppliers while ensuring compliance with customs regulations and internal standards</li>
-<li>Collaborate with project teams to develop procurement strategies that support timelines and drive successful delivery</li>
-</ul>
-<p><b>What are the key skills we are looking for?</b></p>
-<ul>
-<li><b>Business Acumen</b>— expert level; driving procurement decisions that align with broader organizational strategy</li>
-<li><b>Supplier Management</b>— expert level; building and maintaining strategic vendor relationships that deliver value</li>
-<li><b>Procurement Negotiations</b>— expert level; securing favorable terms and innovative solutions through skilled negotiation</li>
-<li><b>Risk Management</b>— expert level; identifying and mitigating procurement risks across complex projects</li>
-<li><b>Collaboration</b>— expert level; partnering with cross-functional teams to align procurement with project goals</li>
-<li><b>Influencing Skills</b>— expert level; shaping stakeholder decisions and driving consensus on sourcing strategies</li>
-<li><b>Project Management</b>— advanced level; coordinating procurement activities to meet project timelines and deliverables</li>
-<li><b>Artificial Intelligence</b>— advanced level; leveraging AI tools to optimize sourcing and supplier evaluation</li>
-</ul>
-<p><b>What qualifications will make you successful?</b></p>
-<ul>
-<li>Strategic thinker who balances cost, quality, and innovation in every procurement decision</li>
-<li>Proven ability to lead, coach, and delegate in fast-paced, ambiguous environments</li>
-<li>Confident communicator who builds trust and drives alignment across diverse stakeholders</li>
-<li>Independent problem-solver with a track record of delivering results on complex projects</li>
-</ul>
-<p><b>What's in it for me?</b></p>
-<ul>
-<li>Lead high-visibility projects with direct impact on organizational success</li>
-<li>Work in a collaborative culture that values expertise, innovation, and professional growth</li>
-<li>Enjoy autonomy and the opportunity to shape procurement strategy and drive change</li>
-<li>Access to mentorship, development opportunities, and a supportive team environment</li>
-</ul>
-<p>Bring your procurement expertise to a team that's ready to achieve great things together — apply now!</p>
-<p>Rewards designed for you</p>
-<p>Our Total Rewards is our way of saying: We see you and we value you. It’s more than just pay and benefits—it’s a meaningful investment in you. It is designed to help you perform, grow, feel safe, and elevate your potential. The package helps you care for yourself and your family, plan your future, grow your skills and career, collaborate in an inclusive workplace, and contribute to your community. At Schneider Electric, we’re here for what matters most to you. Discover more at our [Career Page](https://www.se.com/careers).</p>
-<p>\\* Country-specific programs and initiatives may be available.</p>
-<p><b>Looking to make an IMPACT with your career?</b></p>
-<p>When you are thinking about joining a new team, culture matters. At Schneider Electric, our values and behaviors are the foundation for creating a great culture to support business success. We believe that our  IMPACT values – Inclusion, Mastery, Purpose, Action, Curiosity, Teamwork – starts with us.</p>
-<p>IMPACT is also your invitation to join Schneider Electric where you can contribute to turning sustainability ambition into actions, no matter what role you play. It is a call to connect your career with the ambition of achieving a more resilient, efficient, and sustainable world.</p>
-<p>We are looking for IMPACT Makers; exceptional people who turn sustainability ambitions into actions at the intersection of automation, electrification, and digitization. We celebrate IMPACT Makers and believe everyone has the potential to be one.</p>
-<p>Become an IMPACT Maker with Schneider Electric – apply today!</p>
-<p>€40 billion global revenue</p>
-<p>+9% organic growth</p>
-<p>150 000+ employees in 100+ countries</p>
-<p>Your Career, Your Way​ \| Schneider Electric Careers</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6acd3f9c956f4f8d254fb47a?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Schneider Electric]]></company>
-    <category>1</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-12T20:14:20.424Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6acd3e52b6f9aa91c03e3167]]></id>
     <title><![CDATA[Accountant (Consolidation and Reporting) (Based in Singapore)]]></title>
     <description><![CDATA[<h3>The Role</h3>
@@ -150790,64 +150367,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-17T18:52:23.408Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aac31b30cfe2e7a8ff85ba1]]></id>
-    <title><![CDATA[Critical Environment Operations Manager]]></title>
-    <description><![CDATA[<h3>Overview</h3>
-<p>Microsoft’s Cloud Infrastructure and Operations (MCIO) is the engine that powers our cloud services. As a Critical Environment Operations Manager, you will perform a key role in delivering the core infrastructure and foundational technologies for Microsoft's over 200 online businesses including Bing, Office 365, Xbox, OneDrive and the Microsoft Azure platform. Our infrastructure is comprised of a large global portfolio of more than 200 datacenters in 32 countries and millions of servers. Our foundation is built upon and managed by a team of subject matter experts working to support services for more than 1 billion customers and 20 million businesses in over 90 countries worldwide.</p>
-<p>With environmental sustainability and optimization at the forefront of our datacenter design and operations, we continue to grow and evolve as we meet the ever-changing business demands that hold Microsoft as a world-class cloud provider.Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Empower a culture of safety, security,and compliance in all aspects of our Datacenter operations</li>
-<li>Lead a team of Mechanical, Electrical and Control System professionals supporting Microsoft's online services</li>
-<li>Oversee the day-to-day operations and maintenance of mechanical and electrical equipment in our Datacenters</li>
-<li>Maximize Critical Environment (CE) availability to ensure optimal operational efficiency</li>
-<li>Reduce high-impact and human-error Critical Environment (CE)incidents year over year</li>
-<li>Deliver on cost/energy efficiency initiatives</li>
-<li>Ensure routine reporting to effectively manage and analyze our Power/Temperature/Relative Humidity, and SLA monitoring</li>
-<li>Establish working relationships and engagement with our Engineering Groups (EGs), and business partners</li>
-<li>Work with regional and global peers to share and build practices across the entire datacenter portfolio</li>
-</ul>
-<h3>Qualifications</h3>
-<h3>Required Qualifications</h3>
-<ul>
-<li>High School Qualification or equivalent AND 3+ years experience of mission-critical service management (e.g., providing IT services, manufacturing, warehouse, retail, military, or managing physical operations in an IT and/or critical environment infrastructure)</li>
-<li>OR equivalent experience</li>
-</ul>
-<p>Background Check Requirements:</p>
-<p>Ability to meet Microsoft, customer and/or government security screening requirements are required for this role. These requirements include, but are not limited to the following specialized security screenings:</p>
-<ul>
-<li>Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Enterprise-level experience managing large scale and complex projects/programs AND 6+ years experience in Critical Environment infrastructures (e.g., UPS, Generator, AHU) AND</li>
-<li>Experience in physical IT infrastructures (e.g., Servers, SANs, Networking, Capacity, DC Rack/Enclosures, structured cabling) AND Experience managing budget $1M+.</li>
-<li>Bachelor's Degree in Computer Science, Math, Telecommunications, Electrical/Mechanical Engineering, Supply Chain Management or related field.</li>
-<li>Applicable certifications: ASICS/Inventory Control, CompTIA, Microsoft, Network Certifications, CCNA Certifications, ITIL v3 Foundation, Microsoft Operations Framework (MOF) Certifications, Leadership Development Certifications, PMP, CDCP.</li>
-<li>Bachelor’s Degree or Technical College certification in mechanical or electrical engineering and/or services</li>
-<li>Experience working on large scale CE projects</li>
-<li>Experience with the operation of IT infrastructure (Servers, SANs, Networking, etc.</li>
-</ul>
-<p>Data Center Operations Management M4 - The typical base pay range for this role across the U.S. is USD $102,600 - $202,800 per year. There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $137,500 - $225,800 per year.</p>
-<p>Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here:</p>
-<p>Data Center Operations Management M5 - The typical base pay range for this role across the U.S. is USD $127,600 - $229,200 per year. There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $168,900 - $253,300 per year.</p>
-<p>Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here:</p>
-<p>This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.</p>
-<ul>
-<li><i> </i></li>
-</ul>
-<p>Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about [<b>requesting accommodations.</b>](https://careers.microsoft.com/v2/global/en/accessibility.html)</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aac31b30cfe2e7a8ff85ba1?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-17T18:30:11.062Z]]></date>
   </job>
   <job>
     <id><![CDATA[6aac3047df49f5645348231c]]></id>
@@ -195261,73 +194780,6 @@
     <date><![CDATA[2026-09-14T08:15:10.707Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6aa7aca9e9dd03140f4ec1ed]]></id>
-    <title><![CDATA[Datacenter Operations Manager]]></title>
-    <description><![CDATA[<h3>Overview</h3>
-<p>As a<b>Datacenter Operations Manager</b>, you will lead the day-to-day operations of a critical datacenter environment, ensuring the highest standards of reliability, availability, safety, and operational excellence. You will oversee teams responsible for infrastructure operations, maintenance, and service delivery while driving continuous improvement across processes, capacity management, and operational readiness. This role offers the opportunity to have a direct impact on the performance and scalability of the technology infrastructure that powers global services, working in a fast-paced environment where innovation, collaboration, and customer focus are essential to success.</p>
-<p>Microsoft’s Cloud Operations &amp; Innovation (CO+I) is the engine that powers our cloud services. As a CO+I Datacenter Operations Manager (DCOM), you will perform a key role in delivering the core infrastructure and foundational technologies for Microsoft's online services including Bing, Office 365, Xbox, OneDrive, and the Microsoft Azure platform. As a group, CO+I is focused on the personal and professional development for all employees and offers trainings and growth opportunities including Career Rotation Programs, Diversity &amp; Inclusion trainings and events, and professional certifications.</p>
-<p>Our infrastructure is comprised of a large global portfolio of more than 100 datacenters and 1 million servers. Our foundation is built upon and managed by a team of subject matter experts working to support services for more than 1 billion customers and 20 million businesses in over 90 countries worldwide.</p>
-<p>With environmental sustainability and optimization at the forefront of our datacenter design and operations, we continue to grow and evolve as we meet the ever-changing business demands that hold Microsoft as a world-class cloud provider.</p>
-<p>Do you want to empower billions across the world? Come and join us in CO+I and be at the forefront of the action!</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Lead, coach, and develop a high-performing team, creating an environment of accountability, empowerment, continuous learning, and professional growth.</li>
-<li>Attract, retain, and develop talent by aligning team capabilities, career aspirations, and business needs to build a sustainable workforce.</li>
-<li>Establish clear objectives, priorities, and performance expectations, driving execution and adaptation to changing business requirements.</li>
-<li>Oversee the safe, reliable, and efficient operation of critical data center infrastructure, ensuring adherence to operational, safety, and regulatory standards.</li>
-<li>Provide technical leadership across Critical Environment (CE) infrastructure, including high-voltage and low-voltage electrical systems, UPS and battery systems, standby generators, fuel systems, electrical distribution, cooling infrastructure, BMS, EPMS, and fire detection and suppression systems.</li>
-<li>Ensure compliance with service level agreements, operational processes, maintenance standards, and all applicable regulatory and safety requirements.</li>
-<li>Lead and govern maintenance activities, including the execution and review of MOPs, SOPs, EOPs, permits to work, change management activities, and operational risk assessments.</li>
-<li>Manage vendor, landlord, contractor, and stakeholder relationships to ensure operational excellence, service reliability, and effective service delivery.</li>
-<li>Drive service quality, infrastructure availability, customer satisfaction, and continuous improvement initiatives across data center operations.</li>
-<li>Lead major incident management activities, coordinating response efforts, recovery actions, root cause investigations, and corrective and preventive measures.</li>
-<li>Identify, assess, and mitigate operational, electrical, mechanical, and facility-related risks that could impact safety, service availability, or business continuity.</li>
-<li>Support operational readiness, capacity planning, commissioning activities, lifecycle management, and long-term infrastructure strategy for critical facility assets.</li>
-<li>Plan and manage budgets, forecasting, resource allocation, and operational priorities while maintaining fiscal responsibility and efficiency.</li>
-<li>Partner cross-functionally to deliver strategic initiatives, support environmental health and safety programs, strengthen risk management practices, and achieve business objectives.</li>
-<li>Foster a culture of safety, quality, accountability, collaboration, and customer obsession throughout all operational activities.</li>
-<li>Remove operational barriers, proactively resolve issues, and implement improvements to enhance reliability, performance, and business continuity.</li>
-<li>Serve as a trusted advisor to stakeholders by communicating risks, dependencies, operational impacts, costs, and mitigation strategies to enable informed decision-making.</li>
-<li>Ensure teams are prepared to respond to and recover from incidents affecting mission-critical infrastructure, maintaining operational resilience and service continuity.</li>
-</ul>
-<h3>Qualifications</h3>
-<h3>Required Qualifications</h3>
-<ul>
-<li>Bachelor's Degree or equivalent AND experience of mission-critical service management (e.g., providing IT services, manufacturing, warehouse, retail, military, or managing physical operations in an IT).</li>
-<li>Experience in critical environment infrastructures (e.g., mechanical systems, electrical systems, controls systems)</li>
-<li>Proven experience leading, directly managing, and influencing a diverse organization across multiple disciplines and platforms.</li>
-<li>This role requires fluency in reading, writing, and conversational French and English, as all business operations and stakeholder communications are conducted in these languages</li>
-</ul>
-<p><b>Background Check Requirements:</b></p>
-<p>Ability to meet Microsoft,customer and/or government security screening requirements are required for this role. These requirements include, but are not limited to the following specialized security screenings:</p>
-<ul>
-<li>Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter.</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Enterprise-level experience managing large scale and complex projects/programs AND experience in physical IT infrastructures (e.g., Servers, SANs, Networking, Capacity, DC Rack/Enclosures, structured cabling) AND Experience managing budget $500k+.</li>
-<li>Bachelor's Degree in Computer Science, Math, Telecommunications, Electrical/Mechanical Engineering, Supply Chain Management, or related field.</li>
-<li>Experience of managing managers, leading diverse, technical workforce or managing global and virtual teams.</li>
-<li>Applicable certifications: ASICS/Inventory Control, CompTIA, Microsoft, Network Certifications, CCNA Certifications, ITIL v3 Foundation, Microsoft Operations Framework (MOF) Certifications, Leadership Development Certifications, PMP, CDCP.</li>
-</ul>
-<p>Data Center Operations Management M5 - The typical base pay range for this role across France is € 91,700.00 - € 137,500.00 per year. Certain roles may be eligible for benefits and other compensation.</p>
-<p>Find additional benefits and pay information here:</p>
-<p>This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.</p>
-<ul>
-<li><i> </i></li>
-</ul>
-<p>Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about [<b>requesting accommodations.</b>](https://careers.microsoft.com/v2/global/en/accessibility.html)</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa7aca9e9dd03140f4ec1ed?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-14T08:13:29.620Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6aa7ac35090f12ede126131a]]></id>
     <title><![CDATA[Data Center Critical Environment Technician Manager - Evening shift]]></title>
     <description><![CDATA[<h3>Overview</h3>
@@ -201655,53 +201107,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-11T08:42:29.475Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa3bef4112e524e1cca9994]]></id>
-    <title><![CDATA[Mechanical Engineer/Engineering Graduate Trainee]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>Due to K2 expansion, APAC Technical and Delivery team is looking to hire Graduate Engineer/Mechanical Engineer to support our internal design team management and design review work. The role is based in Sinagpore working closely with SG HQ based Project Management team to handle the daily design related issues for existing and future projects in APAC region.</p>
-<h3>Key Responsibilities</h3>
-<ul>
-<li>Assist Assistant Project Manager or Site Delivery Manager in data centre design and construction phases for site management and construction quality control.</li>
-<li>Help to monitor construction activities closely on a regular basis and ensure the data centre facility is built to group's standard.</li>
-<li>Help to review design consultant’s work to ensure design documents are sufficiently developed with all necessary engineering calculations in place.</li>
-<li>Help to maintain K2 internal engineering standard with particular focus on HVAC and plumbing systems.</li>
-<li>Help Assistant Project Manager in works related to project commissioning and final handover activities.</li>
-<li>Help Assistant Project Manager in K2 internal engineering design and development activities.</li>
-<li>Help to uphold the engineering and operation procedures following K2 standard.</li>
-</ul>
-<h3><b>Key Requirements</b></h3>
-<ul>
-<li>Bachelor’s in Mechanical or Building Services Engineering OR 1 year of working experience in mechanical building services design and construction project delivery (data centre projects preferred).</li>
-<li>Good knowledge in Electrical HV/LV distribution Engineering with interest in understanding on data centre project and protection study preferred</li>
-</ul>
-<ul>
-<li>Proficiency in MS Office (e.g., Word, Excel, PowerPoint, etc) with experience in Electrical or Mechanical calculation software, such as Etap, IES, E20</li>
-</ul>
-<ul>
-<li>Good command of written and spoken English is required.</li>
-<li>Candidates who are active, initiative, conscientious, sociable, flexible and optimistic.</li>
-</ul>
-<p><b>Interpersonal Requirements</b></p>
-<ul>
-<li>Committed to the delivery of excellent customer service.</li>
-<li>Calm Manner, able to work under pressure.</li>
-<li>Self-motivated, ability to work on own initiative.</li>
-<li>Punctual and reliable.</li>
-<li>Good attention to detail.</li>
-</ul>
-<h3>Education</h3>
-<p>Bachelors in Mechanical Engineering or Others</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa3bef4112e524e1cca9994?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[K2 Strategic (K2 Data Centres)]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-11T08:42:28.662Z]]></date>
   </job>
   <job>
     <id><![CDATA[6aa323f35eaf6a082b35ca2d]]></id>
@@ -218054,41 +217459,577 @@
     <date><![CDATA[2026-09-07T20:32:59.971Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6a9f194c441f54cce2b84518]]></id>
-    <title><![CDATA[Senior Engineering Officer (1 year contract)]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<p><b>Company:</b> Singtel Group</p>
-<p><i>An empowering career at Singtel begins with a Hello. Our purpose, to Empower Every Generation, connects people to the possibilities they need to excel. Every "hello" at Singtel opens doors to new initiatives, growth, and BIG possibilities that takes your career to new heights. So, when you say hello to us, you are really empowered to say…“Hello BIG Possibilities”.</i></p>
-<p><b>Make an impact by:</b></p>
+    <id><![CDATA[6a9f0fde8f0b6aa95134c43f]]></id>
+    <title><![CDATA[Engineer II Mechanical Engineering X]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Sr. Engineer- Mechanical</b></p>
+<p><b>Job Title                           : Sr. Engineer- Mechanical (T10)</b></p>
+<p><b>Department                    : Global MCAD</b></p>
+<p><b>Reports to                       : Sr. Manager – Engineering</b></p>
+<p><b>Description of Essential Duties:</b></p>
 <ul>
-<li>Support and troubleshoot Voice Access network infrastructure to ensure business objectives and network reliability targets are achieved.</li>
-<li>Perform fault diagnosis, troubleshooting, and resolution activities, as well as support project implementation and network upgrades.</li>
-<li>Collaborate with Transmission and cross-functional teams to investigate and resolve network-related issues in a timely manner.</li>
-<li>Manage and respond to 24x7 Business As Usual (BAU) operational requests from internal stakeholders, ensuring service level commitments are met.</li>
-<li>Support, maintain, and administer telecommunications and IT equipment to ensure optimal performance and availability.</li>
-<li>Participate in standby and on-call duties, including responding to after-hours activations and critical incidents.</li>
-<li>Maintain operational documentation and adhere to established processes and procedures.</li>
-<li>Perform any other duties and assignments as assigned by the Manager.</li>
+<li>Lead and contribute to the global environment in providing design engineering support for new product development, Value Analysis/Value Engineering (VAVE), and improvement projects.</li>
+<li>Plan and oversee engineering support activities for New Product Introduction (NPI) and other improvement initiatives, ensuring high-quality output within specified timeframes, in collaboration with senior team members.</li>
+<li>Execute diverse projects and assignments, ranging from concept design to NPD, Bills of Materials (BOM), CAD modeling, detailing (using Creo Tool), and Change Orders, maintaining organizational quality standards.</li>
+<li>Rapidly acquire and assimilate product knowledge essential for project execution.</li>
+<li>Drive the design and development of parts/assemblies, delivering comprehensive design packages comprising 3D models, assemblies, drawings, and BOM structures.</li>
+<li>Demonstrate autonomy and proficiency in work execution with minimal guidance.</li>
+<li>Foster regular interaction with cross-functional teams across global locations to ensure seamless project coordination and meet product design requirements and deadlines.</li>
+<li>Actively participate in scheduled customer and internal review meetings, offering insights and recommendations.</li>
+<li>Provide accurate project estimations based on received requirements.</li>
+<li>Uphold adherence to the organization's project management processes.</li>
+<li>Maintain high standards of quality and schedule adherence as part of the Global Engineering Function, reporting according to the defined communication plan.</li>
+<li>Embrace additional responsibilities assigned by the organization, executing them diligently.</li>
 </ul>
-<p><b>Skills for Success:</b></p>
+<p><b>Required Competency:</b></p>
 <ul>
-<li>Nitec in Computer Networking / Information Technology</li>
+<li>Minimum Bachelor Degree in Mechanical Engineering with relevant exposure to design environment.</li>
+<li>6-8 years of experience on Creo platform in Sheet metal domain is a must.</li>
+<li>Must be expert in 3D modelling and detailing work on Creo with experience on generating Bills of Materials. Should also possess relevant experience and understanding of CO process.</li>
+<li>Working experience on any PLM tools. Agile or PD cloud will be added advantage</li>
+<li>Knowledge and hands on experience of sheet metal fabrication process is must. Experience in a fabrication environment would be an added advantage.</li>
+<li>Experience on telecom/electrical enclosure design is added advantage</li>
+<li>Must own Interpersonal skills &amp; ability to communicate effectively in both written and spoken English</li>
+<li>Self-motivated, disciplined, passionate, Willingness to learn and organized</li>
+<li>Experience in handling large CAD assemblies in CREO and managing modifications as required.</li>
 </ul>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
 <ul>
-<li>CCNA certification is an added advantage.</li>
-<li>Working knowledge of Linux operating systems and administration.</li>
-<li>Strong troubleshooting and problem-solving skills.</li>
-<li>Ability to work independently as well as collaboratively within a team environment.</li>
-<li>Good communication and stakeholder management skills.</li>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20280924</li>
+<li>Job CategoryMechanical Engineering</li>
+<li>Posting Date09/07/2026, 03:54 AM</li>
+<li>LocationsPune, India</li>
 </ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6a9f194c441f54cce2b84518?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fde8f0b6aa95134c43f?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
     <remote>0</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <company><![CDATA[Vertiv]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:26:22.250Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fde24d96c5038ac1084]]></id>
+    <title><![CDATA[Materials and Manufacturing Planning Coordinator]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>Materials &amp; Manufacturing Planning Analyst</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20281298</li>
+<li>Job CategoryMaterials and Manufacturing Planning</li>
+<li>Posting Date09/07/2026, 07:52 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fde24d96c5038ac1084?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>1</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:26:22.118Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fdd4ec5fd576e49c684]]></id>
+    <title><![CDATA[Electrical & Electronics VAVE - Product Testing]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Job Description for</b><b>Engineer – Product Testing(VAVE)</b></p>
+<h3>Job Description</h3>
+<p>Coordinate with design, production, procurement, and product testing teams to validate cost-optimized solutions for existing and new products under VAVE (Value Analysis and Value Engineering) initiatives. The primary responsibility is to ensure reliability, functional integrity, and certification compliance after implementing VAVE changes. This role requires validating design and component modifications through structured testing, automation programs, and compliance assessments. The candidate must ensure that all VAVE changes maintain product performance, safety, and quality standards without compromising customer requirements. Being part of a Global Engineering Function, the role demands strict adherence to defined processes and communication protocols.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Perform testing and validation of VAVE-related design and component changes in power supply products, modules, and systems.</li>
+<li>Conduct hardware and software testing (black box/white box) for communication power products to ensure compliance post-cost optimization.</li>
+<li>Develop and maintain automated test programs for validating VAVE modifications efficiently.</li>
+<li>Formulate test plans, stress conditions, and procedures for evaluating new components or design changes introduced through VAVE.</li>
+<li>Collaborate with design, procurement, reliability, and compliance teams to verify cost-optimized solutions without affecting performance.</li>
+<li>Ensure all VAVE changes comply with UL, CE, and other international safety and certification standards.</li>
+<li>Prepare detailed test reports, risk analysis, and recommendations for each VAVE implementation.</li>
+<li>Participate in root cause analysis for failures during VAVE validation and provide corrective action inputs.</li>
+<li>Drive continuous improvement initiatives to enhance cost competitiveness while maintaining high reliability and safety standards.</li>
+</ul>
+<p><b>Job Specifications:</b></p>
+<ul>
+<li><b>Education:</b> Diploma or Bachelor’s degree in Power Electronics / Electrical Engineering or equivalent.</li>
+<li><b>Experience:</b> 5 to 6 years of experience in power electronics product/module testing (AC/DC chargers, DC/DC converters, UPS preferred).</li>
+<li>Hands-on experience in automation testing tools and programming for test systems.</li>
+<li>Strong understanding of analog and digital circuits, power conversion principles, and common topologies.</li>
+<li>Knowledge of safety certification processes (UL, CE) preferred.</li>
+<li>Familiarity with VAVE methodology, cost optimization principles, and supplier component qualification.</li>
+<li>Proactive, analytical, and result-oriented, with the ability to think critically and solve problems independently.</li>
+<li>Excellent time management skills with the ability to meet deadlines in a fast-paced environment.</li>
+<li>Strong interpersonal and communication skills (written and verbal in English).</li>
+</ul>
+<p><b>Key Skills:</b></p>
+<ul>
+<li>VAVE (Value Analysis &amp; Value Engineering) implementation and testing</li>
+<li>Power electronics testing (AC/DC, DC/DC, UPS)</li>
+<li>Automation testing and scripting</li>
+<li>Analog &amp; digital electronics troubleshooting</li>
+<li>Compliance &amp; certification validation (UL, CE)</li>
+<li>Test plan creation and execution</li>
+<li>Cost optimization validation techniques</li>
+<li>Strong problem-solving and root cause analysis</li>
+<li>Hands-on test and measurement capability (oscilloscopes, power analyzers, etc.)</li>
+</ul>
+<h3>About the Team</h3>
+<p>Work Authorization</p>
+<p>No calls or agencies please. Vertiv will only employ those who are legally authorized to work in the United States. This is not a position for which sponsorship will be provided. Individuals with temporary visas such as E, F-1, H-1, H-2, L, B, J, or TN or who need sponsorship for work authorization now or in the future, are not eligible for hire.</p>
+<p>Equal Opportunity Employer</p>
+<p>We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability.</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20267580</li>
+<li>Job CategoryElectrical &amp; Electronics Engineering</li>
+<li>Posting Date09/06/2026, 03:11 PM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fdd4ec5fd576e49c684?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>23</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:26:21.986Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fa2178ca38b56210cbe]]></id>
+    <title><![CDATA[Engineer I Electrical & Electronics Engineering IX]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Job Description for Engineer – Product (VAVE &amp; Sustaining)</b></p>
+<h3>Job Description</h3>
+<p>Coordinate with design, production, procurement, and product testing teams to validate cost-optimized solutions for existing and new products under VAVE (Value Analysis and Value Engineering) initiatives. The primary responsibility is to ensure reliability, functional integrity, and certification compliance after implementing VAVE changes. This role requires validating design and component modifications through structured testing, automation programs, and compliance assessments. The candidate must ensure that all VAVE changes maintain product performance, safety, and quality standards without compromising customer requirements. Being part of a Global Engineering Function, the role demands strict adherence to defined processes and communication protocols.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Perform testing and validation of VAVE-related design and component changes in power supply products, modules, and systems.</li>
+<li>Conduct hardware and software testing (black box/white box) for communication power products to ensure compliance post-cost optimization.</li>
+<li>Develop and maintain automated test programs for validating VAVE modifications efficiently.</li>
+<li>Formulate test plans, stress conditions, and procedures for evaluating new components or design changes introduced through VAVE.</li>
+<li>Collaborate with design, procurement, reliability, and compliance teams to verify cost-optimized solutions without affecting performance.</li>
+<li>Ensure all VAVE changes comply with UL, CE, and other international safety and certification standards.</li>
+<li>Prepare detailed test reports, risk analysis, and recommendations for each VAVE implementation.</li>
+<li>Participate in root cause analysis for failures during VAVE validation and provide corrective action inputs.</li>
+<li>Drive continuous improvement initiatives to enhance cost competitiveness while maintaining high reliability and safety standards.</li>
+</ul>
+<p><b>Job Specifications:</b></p>
+<ul>
+<li><b>Education:</b> Bachelor’s degree in Power Electronics / Electrical Engineering or equivalent.</li>
+<li><b>Experience:</b> 3 to 4 years of experience in power electronics product/module testing (AC/DC chargers, DC/DC converters, UPS preferred).</li>
+<li>Hands-on experience in automation testing tools and programming for test systems.</li>
+<li>Strong understanding of analog and digital circuits, power conversion principles, and common topologies.</li>
+<li>Knowledge of safety certification processes (UL, CE) preferred.</li>
+<li>Familiarity with VAVE methodology, cost optimization principles, and supplier component qualification.</li>
+<li>Proactive, analytical, and result-oriented, with the ability to think critically and solve problems independently.</li>
+<li>Excellent time management skills with the ability to meet deadlines in a fast-paced environment.</li>
+<li>Strong interpersonal and communication skills (written and verbal in English).</li>
+</ul>
+<p><b>Key Skills:</b></p>
+<ul>
+<li>VAVE (Value Analysis &amp; Value Engineering) implementation and testing</li>
+<li>Power electronics testing (AC/DC rectifier, DC/DC converters, UPS)</li>
+<li>Automation testing and scripting</li>
+<li>Analog &amp; digital electronics troubleshooting</li>
+<li>Compliance &amp; certification validation (UL, CE)</li>
+<li>Test plan creation and execution</li>
+<li>Cost optimization validation techniques</li>
+<li>Strong problem-solving and root cause analysis</li>
+<li>Hands-on test and measurement capability (oscilloscopes, power analyzers, etc.)</li>
+</ul>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20278593</li>
+<li>Job CategoryElectrical &amp; Electronics Engineering</li>
+<li>Posting Date09/07/2026, 02:24 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fa2178ca38b56210cbe?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>23</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:25:22.492Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fa27031e53f37aeeb6f]]></id>
+    <title><![CDATA[Technical Project Lead]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Technical Project Lead (Energy Storage)</b></p>
+<p><b>Pune, India</b></p>
+<h3>Job Description</h3>
+<h3>Job Summary</h3>
+<p>The <b>Technical Project Lead</b> works with the offering management team to refine product requirements and turn them into product specifications that drive cross-functional team development. This role leads the development teams through the NPD process cycle at a technical level (as opposed to high-level program management) to make sure the end product meets the requirements.</p>
+<p>This role will focus on Vertiv <b>Energy Storage</b> product line offerings. The individual will be responsible for understanding product requirements and developing technical product specifications that will drive the cross-functional development teams. This role works through the entire product development cycle to make sure the R&amp;D team stays on schedule and meets the original market requirements. Close collaboration between offering management, system engineering, mechanical engineering, product engineering, firmware engineering, agency compliance, and product integrity teams.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Drive requirements refinement, specification development, and task tracking through iterative review cycles.</li>
+<li>Hold authority on system design decisions as they pertain to meeting market requirements for energy storage products.</li>
+<li>Translate detailed technical development plans into simplified project milestones for executive tracking purposes.</li>
+<li>Must track development progress vs plan and manage resource needs to stay on schedule.</li>
+<li>Provide technical support and leadership to product development teams as the first step in the escalation path if issues or questions arise. Escalate major issues to the appropriate resources and pursue to closure.</li>
+<li>Work with cross-functional teams (Offering Management, Mechanical Engineering, Electrical/System Engineering, Firmware Engineering, Engineering Test) to create development plans and strategy and bring products from ideation to concept and market launch. Example development stages:</li>
+<li>Requirements definition and enrichment by collaborating with cross-functional teams (Service, Sales, Manufacturing, etc.)</li>
+<li>Detailed specification breakdown and work/task breakdown based on higher-level requirements</li>
+<li>Concept development and refinement</li>
+<li>Validation test planning and prototype planning</li>
+<li>Full product or platform development and release into the PLM system</li>
+<li>Prototype part ordering and local assembly</li>
+<li>Prototype validation testing</li>
+<li>Final conformance to specification checks and manufacturing handoff</li>
+<li>Track and report on team and individual performance to management and executive leadership.</li>
+</ul>
+<h3>Requirements</h3>
+<ul>
+<li>Bachelor's Degree in Engineering ( <b>Electrical preferred</b>)</li>
+<li><b>3–4 years</b> of relevant experience in project management on <b>power converters</b>, <b>energy storage</b>, and <b>electrical engineering</b></li>
+<li>SMC (Scrum Master Certification) not required, but a plus</li>
+<li>PMP (Project Management Professional) not required, but a plus</li>
+<li>Prefer experience with power conversion, battery energy storage systems (BESS), or related power electronics product development</li>
+<li>Prefer experience with power lab testing for converters / energy storage systems</li>
+<li>Must be proficient in Microsoft Office</li>
+<li>Prefer experience with PLM (Product Lifecycle Management) software, such as Agile or Oracle Product Development</li>
+<li>Prefer experience leading teams to show task breakdown, prioritization, and management across a group of people</li>
+<li>Prefer experience with Agile/Scrum project framework</li>
+</ul>
+<p><b>The successful candidate will embrace Vertiv's Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>Our Core Principles:</b> Safety \| Integrity \| Respect \| Teamwork \| Inclusion</p>
+<p><b>Our Strategic Priorities</b></p>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<p><b>Vertiv Behaviors</b></p>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers' vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today's data centers, communication networks and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability.</p>
+<p><b>Job Info</b></p>
+<p>|     |     | | --- | --- | | <b>Job Title</b> | Technical Project Lead (Energy Storage) | | <b>Job Category</b> | Electrical &amp; Electronics Engineering | | <b>Location</b> | Pune, India | | <b>Product Line</b> | Energy Storage | | <b>Experience</b> | 3–4 years relevant experience | | <b>Education</b> | Bachelor's Degree in Engineering (Electrical preferred) |</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20279063</li>
+<li>Job CategoryProducts and Solutions - Engineering Project Mgmt.</li>
+<li>Posting Date09/07/2026, 05:42 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fa27031e53f37aeeb6f?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>29</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:25:22.359Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fa1a96e19967564471d]]></id>
+    <title><![CDATA[Engineer II Electrical & Electronics Engineering X]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Job Description for Sr. Engineer – Product (VAVE &amp; Sustaining)</b></p>
+<h3>Job Description</h3>
+<p>Lead and coordinate with design, production, procurement, and product testing teams to validate cost-optimized solutions for existing and new products under VAVE (Value Analysis and Value Engineering) initiatives. The primary responsibility is to ensure reliability, functional integrity, and certification compliance after implementing VAVE changes. This role requires validating design and component modifications through structured testing, automation programs, and compliance assessments. The candidate must ensure that all VAVE changes maintain product performance, safety, and quality standards without compromising customer requirements. Being part of a Global Engineering Function, the role demands strict adherence to defined processes and communication protocols.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Perform testing and validation of VAVE-related design and component changes in power supply products, modules, and systems.</li>
+<li>Conduct hardware and software testing (black box/white box) for communication power products to ensure compliance post-cost optimization.</li>
+<li>Develop and maintain automated test programs for validating VAVE modifications efficiently.</li>
+<li>Formulate test plans, stress conditions, and procedures for evaluating new components or design changes introduced through VAVE.</li>
+<li>Collaborate with design, procurement, reliability, and compliance teams to verify cost-optimized solutions without affecting performance.</li>
+<li>Ensure all VAVE changes comply with UL, CE, and other international safety and certification standards.</li>
+<li>Prepare detailed test reports, risk analysis, and recommendations for each VAVE implementation.</li>
+<li>Participate in root cause analysis for failures during VAVE validation and provide corrective action inputs.</li>
+<li>Drive continuous improvement initiatives to enhance cost competitiveness while maintaining high reliability and safety standards.</li>
+</ul>
+<p><b>Job Specifications:</b></p>
+<ul>
+<li><b>Education:</b> Bachelor’s degree in Power Electronics / Electrical Engineering or equivalent.</li>
+<li><b>Experience:</b> 5 to 6 years of experience in power electronics product/module testing (AC/DC chargers, DC/DC converters, UPS preferred).</li>
+<li>Hands-on experience in automation testing tools and programming for test systems.</li>
+<li>Strong understanding of analog and digital circuits, power conversion principles, and common topologies.</li>
+<li>Knowledge of safety certification processes (UL, CE) preferred.</li>
+<li>Familiarity with VAVE methodology, cost optimization principles, and supplier component qualification.</li>
+<li>Proactive, analytical, and result-oriented, with the ability to think critically and solve problems independently.</li>
+<li>Excellent time management skills with the ability to meet deadlines in a fast-paced environment.</li>
+<li>Strong interpersonal and communication skills (written and verbal in English).</li>
+</ul>
+<p><b>Key Skills:</b></p>
+<ul>
+<li>VAVE (Value Analysis &amp; Value Engineering) implementation and testing</li>
+<li>Power electronics testing (AC/DC rectifier, DC/DC converters, UPS)</li>
+<li>Automation testing and scripting</li>
+<li>Analog &amp; digital electronics troubleshooting</li>
+<li>Compliance &amp; certification validation (UL, CE)</li>
+<li>Test plan creation and execution</li>
+<li>Cost optimization validation techniques</li>
+<li>Strong problem-solving and root cause analysis</li>
+<li>Hands-on test and measurement capability (oscilloscopes, power analyzers, etc.)</li>
+</ul>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20278586</li>
+<li>Job CategoryElectrical &amp; Electronics Engineering</li>
+<li>Posting Date09/07/2026, 01:54 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fa1a96e19967564471d?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>23</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:25:21.387Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fa031d937e7b3e4c718]]></id>
+    <title><![CDATA[Manager Software Engineering IT Systems Software]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>Job Title: Software Manager I</b></p>
+<h3>JOB SUMMARY &amp; RESPONSIBILITIES</h3>
+<p>We are currently seeking a Software Manager I for a full-time position that is responsible for providing development expertise for one of our premier Enterprise Management platforms. The candidate will work closely with the technical managers and senior members of the development team to bring new software products and product enhancements to market. This position works closely with all of the corporate functions providing detailed knowledge transfer about the appliance’s capabilities and functions. Key responsibilities for the position include:</p>
+<ul>
+<li>Help developers plan and estimate tasks</li>
+<li>Work closely with other managers and teams to deliver software products</li>
+<li>Demonstrate a working knowledge of the Agile development process</li>
+<li>Work closely with system testers and project managers to meet delivery schedules</li>
+<li>Work closely with other corporate functions as required.</li>
+<li>Champion effective, responsible use of AI-assisted development tools within the team — establishing practices for where AI tooling accelerates delivery and where rigorous human review is required.</li>
+</ul>
+<h3>QUALIFICATIONS</h3>
+<p><b>Minimum Qualifications:</b></p>
+<ul>
+<li>BS in Computer Science, Engineering or equivalent experience</li>
+<li>Experience with Linux development environment and able to configure own development environment</li>
+<li>5+ years developing Linux applications</li>
+<li>Strong MS Windows user skills (email, Powerpoint, Excel) and able to set-up development environment</li>
+<li>5+ years of C/C++, Python, and BASH languages</li>
+<li>3+ years of working with and developing docker containers</li>
+<li>2+ years working as a development team lead</li>
+<li>2+ years working with scrum teams</li>
+<li>2+ years of experience with software requirement development and agile sprint planning.</li>
+<li>2+ years of experience in software story sizing.</li>
+<li>Understanding of Web application development using HTML/ CSS/JS, PHP, RESTful interfaces, or similar technologies</li>
+<li>Strong debugging and problem-solving skills</li>
+<li>Excellent written and oral communication skills</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>General understanding of Object-oriented design and analysis.</li>
+<li>General understanding of computer security vulnerabilities and protection techniques</li>
+<li>Knowledge of MySQL, PostGres and proficiency in SQL language</li>
+<li>Knowledge of Network and Server Management protocols such as SNMP,TCP/IP</li>
+<li>Enthusiasm for AI-assisted development: hands-on experience using AI coding tools (e.g., agentic coding assistants, code-generation and code-review tools) in daily work, and interest in coaching a team to adopt them effectively — including judgment about where they accelerate delivery and where they need human review</li>
+<li>Experience with HTML5 development</li>
+<li>Experience with Golang</li>
+<li>2+ years of experience as a software development manager</li>
+<li>Some knowledge of deploying and developing CI/CD actions or pipelines</li>
+</ul>
+<h3>POSITION ELIGIBILITY REQUIREMENTS</h3>
+<p>Occasional travel may be required.</p>
+<h3>About Us</h3>
+<p><b>The successful candidate will embrace Vertiv’s Core Principles &amp; Behaviors to help execute our Strategic Priorities.</b></p>
+<p><b>OUR CORE PRINCIPLES:</b> Safety. Integrity. Respect. Teamwork. Inclusion.</p>
+<h3>OUR STRATEGIC PRIORITIES</h3>
+<ul>
+<li>High-Performance Culture</li>
+<li>Customer Focus</li>
+<li>Operational Excellence</li>
+<li>Innovation</li>
+<li>Financial Strength</li>
+</ul>
+<h3>VERTIV BEHAVIORS</h3>
+<ul>
+<li>Own it</li>
+<li>Act with urgency</li>
+<li>Foster a customer-first mindset</li>
+<li>Think big and execute</li>
+<li>Lead by example</li>
+<li>Drive continuous improvement</li>
+<li>Learn and seek out development</li>
+<li>Promote transparent &amp; open communication</li>
+</ul>
+<p><b>About Vertiv</b></p>
+<p>Vertiv (NYSE: VRT) brings together hardware, software, analytics and ongoing services to enable its customers’ vital applications to run continuously, perform optimally and grow with their business needs. Vertiv solves the most important challenges facing today’s data centers, communication networks, and commercial and industrial facilities with a portfolio of power, cooling and IT infrastructure solutions and services that extend from the cloud to the edge of the network. Headquartered in Westerville, Ohio, USA, Vertiv employs around 34,000 people and does business in more than 130 countries. Visit Vertiv.com to learn more.</p>
+<p><b>Equal Opportunity Employer</b></p>
+<p>Vertiv is an Equal Opportunity/Affirmative Action employer. We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability. If you have a disability and are having difficulty accessing or using this website to apply for a position, you can request help by sending an email to [help.join@vertiv.com](mailto:help.join@vertiv.com)</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification 20276594</li>
+<li>Job Category Software Engineering</li>
+<li>Posting Date 09/07/2026, 07:25 AM</li>
+<li>Locations Pune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fa031d937e7b3e4c718?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Vertiv]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-07T19:25:20.719Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6a9f0fa0b8827e18d0e36706]]></id>
+    <title><![CDATA[IT End User Services Senior Analyst]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>IT End User Services Senior Analyst</b></p>
+<h3>POSITION SUMMARY</h3>
+<ul>
+<li>The IT End User Services Senior Analyst provides foundational technical support to all users. They assist in analyzing and troubleshooting issues related to end-user computing digital assets (e.g., laptops, desktops, printers, mobile phones) and serve as a point of escalation for incidents that require local resolution.  Should have knowledge network and server troubleshooting. They work alongside the Platform Service Team to support corporate infrastructure and participate in various IT projects.</li>
+</ul>
+<h3>RESPONSIBILITIES</h3>
+<ul>
+<li>Respond to service desk tickets and outages via phone, email, or online systems, ensuring incident management and escalation when necessary. Provide IT support for internal and external end-users in India and remote offices/ sites.</li>
+<li>Build, configure, re-image, setup, update, repair, upgrade and maintain end-user computing devices (computers and mobile devices) to meet Vertiv’s compliance and security policies Provide second-level user support for hardware and software issues.</li>
+<li>Assist in hardware and software installation/configuration according to corporate policies and guidelines.</li>
+<li>Aid in troubleshooting and diagnosing hardware/software errors. In-depth knowledge of Microsoft Windows client operating systems, 11, 10, 8, 7 / Windows &amp; Microsoft Office up to Office 365 Suite.</li>
+<li>Support basic network and server troubleshooting. Coordinate with global team for immediate resolution and permanent fix plan for recurring issues.</li>
+<li>Provide hands-on assistance for Audio/video conference &amp; meeting room devices.</li>
+<li>Help with local backup operations in alignment with corporate policies and support IT audit requirements.</li>
+<li>IT asset disposal - sorting, and boxing of the IT peripherals, accessories, desktops, and laptops for disposal. Removal of a long-term asset from the company's records.</li>
+<li>Maintain confidentiality on all user data and related information.</li>
+<li>Strong emphasis on Manufacturing and/or Plant experience</li>
+</ul>
+<ul>
+<li>Being part of Asia support team, need to attend meetings with global team weekly &amp; monthly for projects.</li>
+</ul>
+<h3>QUALIFICATIONS</h3>
+<ul>
+<li>Bachelor's degree in computer science or equivalent experience.</li>
+<li>Lead IT End User operation and/or Customer Facing support</li>
+</ul>
+<ul>
+<li>4-7 years of experience in managing IT infrastructure setup.</li>
+<li>Good understanding of networking, server infrastructure, IT asset management, vendor coordination.</li>
+<li>Ability to create and manage IT tickets effectively is required. Experience with ServiceNow preferred</li>
+</ul>
+<ul>
+<li>Proficient in verbal and written communications. Also, able to communicate complex IT issues to non-technical</li>
+</ul>
+<ul>
+<li>Can work effectively under pressure and with minimal supervision.</li>
+</ul>
+<h3>About the Team</h3>
+<p>Work Authorization</p>
+<p>No calls or agencies please. Vertiv will only employ those who are legally authorized to work in the United States. This is not a position for which sponsorship will be provided. Individuals with temporary visas such as E, F-1, H-1, H-2, L, B, J, or TN or who need sponsorship for work authorization now or in the future, are not eligible for hire.</p>
+<p>Equal Opportunity Employer</p>
+<p>We promote equal opportunities for all with respect to hiring, terms of employment, mobility, training, compensation, and occupational health, without discrimination as to age, race, color, religion, creed, sex, pregnancy status (including childbirth, breastfeeding, or related medical conditions), marital status, sexual orientation, gender identity / expression (including transgender status or sexual stereotypes), genetic information, citizenship status, national origin, protected veteran status, political affiliation, or disability.</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification20276444</li>
+<li>Job CategoryInfrastructure</li>
+<li>Posting Date09/07/2026, 03:14 AM</li>
+<li>LocationsPune, India</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6a9f0fa0b8827e18d0e36706?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Vertiv]]></company>
     <category>2</category>
     <contract_type>contract</contract_type>
     <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-07T20:06:36.389Z]]></date>
+    <date><![CDATA[2026-09-07T19:25:20.498Z]]></date>
   </job>
 </jobs>
