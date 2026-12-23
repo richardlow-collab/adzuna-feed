@@ -22258,122 +22258,6 @@
     <date><![CDATA[2026-12-14T20:14:16.140Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b204e173f6f5929a6e9b91f]]></id>
-    <title><![CDATA[Senior Atlassian Platform Engineer in Bengaluru]]></title>
-    <description><![CDATA[<h3>Job Summary</h3>
-<p>The Senior Atlassian Platform Engineer will administer and enhance Equinix’s Atlassian Cloud environment, with primary focus on Jira Software and Confluence. The role combines platform configuration and governance with Python scripting, REST API and webhook integrations, automation, migration project work and ongoing platform support.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Administer Jira Software Cloud projects, including project configurations, workflows, screens, schemes, issue types, custom fields, permissions, roles and user access.</li>
-<li>Administer Confluence spaces, permissions, page restrictions, templates, macros and page layouts; maintain content and documentation standards.</li>
-<li>Develop Python scripts to automate platform administration, bulk updates, data extraction and transformation, issue or content operations, and reporting.</li>
-<li>Develop and support integrations using Atlassian REST APIs and webhooks; work with JSON, HTTP methods and authentication mechanisms, and troubleshoot integration issues.</li>
-<li>Maintain Atlassian platform governance, including administration standards, access and licensing practices, documentation and platform reviews.</li>
-<li>Assess and support migration and implementation initiatives involving Jira and Confluence, including requirements, configuration and data mapping, migration activities and validation.</li>
-<li>Manage platform requests such as project setup, licence requests, configuration and field changes, troubleshooting, and guidance to users on platform functionality.</li>
-<li>Identify recurring manual activities and automate them where appropriate; retain manual handling where automation is not practical or does not provide sufficient value.</li>
-<li>Work with product managers, project managers, architects and engineers to clarify requirements, coordinate changes and communicate progress.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>7+ years of relevant experience in Atlassian administration or platform engineering.</li>
-<li>Strong hands-on experience administering Jira Software Cloud and Confluence Cloud.</li>
-<li>Practical Python scripting experience, including automation of administrative or data-related tasks.</li>
-<li>Hands-on experience with REST APIs and webhooks, including building or supporting integrations.</li>
-<li>Understanding of platform governance, access management and enterprise administration.</li>
-<li>Working knowledge of JSON, HTTP methods and API authentication, such as OAuth 2.0 or API tokens.</li>
-<li>Ability to work independently, take ownership of requests and project deliverables, and communicate effectively with technical and business stakeholders.</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Exposure to Jira Service Management (JSM), Jira Product Discovery (JPD) and Smartsheet.</li>
-<li>Experience with Aha! to Jira Product Discovery migration or similar work-management platform migrations.</li>
-<li>Exposure to Claude or other AI-assisted tools for scripting and workflow automation.</li>
-<li>Experience with Atlassian Marketplace applications such as ScriptRunner; familiarity with Atlassian Guard, user provisioning or SCIM APIs.</li>
-<li>Experience with Jira or Confluence migrations, integrations, bulk operations or reporting using Python libraries such as Pandas.</li>
-<li>Atlassian certifications; a bachelor’s degree in Computer Science, Information Technology or a related discipline is preferred.</li>
-</ul>
-<p>Equinix is committed to ensuring that our employment process is open to all individuals, including those with a disability. If you are a qualified candidate and need assistance or an accommodation, please let us know by completing [this form](https://forms.office.com/pages/responsepage.aspx?id=cbKtcscv_kql7p3mpZ9r-50RYwLmhPpKtmEYPKOcl8hURTBBN0xMTllDRVc0VkJUSEYxMEk1V0NJQS4u&amp;origin=lprLink).</p>
-<p>Equinix is an Equal Employment Opportunity and, in the U.S., an Affirmative Action employer. All qualified applicants will receive consideration for employment without regard to unlawful consideration of race, color, religion, creed, national or ethnic origin, ancestry, place of birth, citizenship, sex, pregnancy / childbirth or related medical conditions, sexual orientation, gender identity or expression, marital or domestic partnership status, age, veteran or military status, physical or mental disability, medical condition, genetic information, political / organizational affiliation, status as a victim or family member of a victim of crime or abuse, or any other status protected by applicable law.</p>
-<p><b>We use artificial intelligence in our hiring process. Learn more </b>[<b>here</b>](https://careers.equinix.com/equinix-ai-guidance-for-candidates)<b>.</b></p>
-<p>View more</p>
-<h3>Join our talent community</h3>
-<p>Didn't find the right role today? Join our talent community to stay connected, learn about life at Equinix and stay updated on future opportunities.</p>
-<p>Join today</p>
-<p>Fraudulent employment offers</p>
-<p>Equinix would like to inform you about ongoing scams involving fraudulent job listings that are being posted on third-party websites. These scams typically involve individuals impersonating Equinix employees and communicating with applicants primarily through email and chat applications such as WhatsApp, Telegram or social media platforms like LinkedIn. In these scams, applicants may receive a counterfeit offer letter in exchange for personal identification information, which is falsely presented as part of a new-hire screening process. We want to emphasize that these communications and offers are entirely illegitimate and fraudulent.</p>
-<p>Please note the following key points to help you identify legitimate Equinix communications. All official Equinix communications come from @equinix.com, @ap.equinix.com, or @eu.equinix.com email addresses. Our hiring process includes a comprehensive interview process that may involve in-person meetings, virtual interviews, and phone interviews. Equinix will never request your Social Security or National ID number during the interview process, nor will we ask you to pay any fees or purchase equipment. If you receive any suspicious messages claiming to be from Equinix, please do not engage with them and report the incident to us at careers@equinix.com.</p>
-<h3>About us</h3>
-<p>Equinix, Inc. (Nasdaq: EQIX) shortens the path to boundless connectivity anywhere in the world. Its digital infrastructure, data center footprint and interconnected ecosystems empower innovations that enhance our work, life and planet. Equinix connects economies, countries, organizations and communities, delivering seamless digital experiences and cutting-edge AI quickly, efficiently and everywhere.</p>
-<p>Machine readable files for U.S. benefits</p>
-<p>The Transparency in Coverage Final Rules require certain group health plans to disclose on a public website information regarding in-network provider rates and historical out-of-network allowed amounts and billed charges for covered items and services in two separate machine-readable files (MRFs).</p>
-<p>The MRFs for the benefit package options under the Anthem Blue Cross Life and Health Insurance Company and Kaiser Foundation Health Plan Inc. are linked below: [Anthem Blue Cross Life and Health Insurance Company and Kaiser Foundation Health Plan Inc.</p>
-<p>Notice: We use artificial intelligence in our hiring process. Learn more here.](https://www.anthem.com/machine-readable-file)</p>
-<p>Fraudulent employment offers</p>
-<p>Equinix would like to inform you about ongoing scams involving fraudulent job listings that are being posted on third-party websites. These scams typically involve individuals impersonating Equinix employees and communicating with applicants primarily through email and chat applications such as WhatsApp, Telegram or social media platforms like LinkedIn. In these scams, applicants may receive a counterfeit offer letter in exchange for personal identification information, which is falsely presented as part of a new-hire screening process. We want to emphasize that these communications and offers are entirely illegitimate and fraudulent.</p>
-<p>Please note the following key points to help you identify legitimate Equinix communications. All official Equinix communications come from @equinix.com, @ap.equinix.com, or @eu.equinix.com email addresses. Our hiring process includes a comprehensive interview process that may involve in-person meetings, virtual interviews, and phone interviews. Equinix will never request your Social Security or National ID number during the interview process, nor will we ask you to pay any fees or purchase equipment. If you receive any suspicious messages claiming to be from Equinix, please do not engage with them and report the incident to us at careers@equinix.com.</p>
-<h3>About us</h3>
-<p>Equinix, Inc. (Nasdaq: EQIX) shortens the path to boundless connectivity anywhere in the world. Its digital infrastructure, data center footprint and interconnected ecosystems empower innovations that enhance our work, life and planet. Equinix connects economies, countries, organizations and communities, delivering seamless digital experiences and cutting-edge AI quickly, efficiently and everywhere.</p>
-<p>Machine readable files for U.S. benefits</p>
-<p>The Transparency in Coverage Final Rules require certain group health plans to disclose on a public website information regarding in-network provider rates and historical out-of-network allowed amounts and billed charges for covered items and services in two separate machine-readable files (MRFs).</p>
-<p>The MRFs for the benefit package options under the Anthem Blue Cross Life and Health Insurance Company and Kaiser Foundation Health Plan Inc. are linked below: [Anthem Blue Cross Life and Health Insurance Company and Kaiser Foundation Health Plan Inc.</p>
-<p>Notice: We use artificial intelligence in our hiring process. Learn more here.](https://www.anthem.com/machine-readable-file)</p>
-<p>COMPANY</p>
-<p>About</p>
-<p>Careers</p>
-<p>Leadership</p>
-<p>Newsroom</p>
-<p>Sustainability</p>
-<p>Local Engagement</p>
-<p>Equinix Foundation</p>
-<p>Investor Relations</p>
-<p>Products</p>
-<p>Connectivity</p>
-<p>Colocation</p>
-<p>Managed Services</p>
-<p>Partners</p>
-<p>Partner login</p>
-<p>Reseller directory</p>
-<p>Authorized distributors</p>
-<p>Technology service distributors</p>
-<p>COMPANY</p>
-<p>About</p>
-<p>Careers</p>
-<p>Leadership</p>
-<p>Newsroom</p>
-<p>Sustainability</p>
-<p>Local Engagement</p>
-<p>Equinix Foundation</p>
-<p>Investor Relations</p>
-<p>Products</p>
-<p>Connectivity</p>
-<p>Colocation</p>
-<p>Managed Services</p>
-<p>Partners</p>
-<p>Partner login</p>
-<p>Reseller directory</p>
-<p>Authorized distributors</p>
-<p>Technology service distributors</p>
-<p>© Equinix Inc.</p>
-<p>Legal</p>
-<p>Privacy</p>
-<p>Preferences</p>
-<p>Binding corporate rules</p>
-<p>Patents</p>
-<p>Gender pay report (UK)</p>
-<p>Modern slavery act</p>
-<p>Cookie Preferences</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b204e173f6f5929a6e9b91f?src=adzuna]]></url>
-    <location><![CDATA[Search jobs, IN]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Equinix]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-14T20:14:15.386Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b2049cb6951bd15b96915e7]]></id>
     <title><![CDATA[System Administrator (12-Month fixed term contract)]]></title>
     <description><![CDATA[<h3>About us</h3>
@@ -36785,59 +36669,6 @@
     <date><![CDATA[2026-12-07T18:11:58.111Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b16f6e18ce14069b27297fe]]></id>
-    <title><![CDATA[Senior Design Engineer]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<p>Job Duties/Responsibilities include, but are not limited to:</p>
-<ul>
-<li>Responsible for delivering on NPI, NTI, CPI and Cost Reduction for engine cooling components</li>
-<li>Serve as the primary technical owner for oil cooler, charge coolers products supporting LPSD engine platforms.</li>
-<li>Provide technical leadership for Assurance of Supply (AoS) activities including alternate source qualification, supplier transitions, capacity assessments, and supply risk mitigation.</li>
-<li>Facilitating thorough Design FMEA’S and developing component DVP&amp;R’s</li>
-<li>Coordinating Validation testing and simulation activities (FEA/CFD) locally, and with our supply base</li>
-<li>Design / Release accountability for cooling components</li>
-<li>Maintaining component project plans as part of traditional product development cycles</li>
-<li>Participate and present program status of the Design to key stake holders / platform teams</li>
-<li>Lead failure issue resolution on cooling components</li>
-<li>Manage APQP (Advanced Product Quality Planning) and CPPD (Concurrent Product and Process Development) to ensure cooling products are developed to meet time, cost, and quality requirements within budget.</li>
-<li>Collaborate with cross functional teams from purchasing, suppliers, and CAT product group customers</li>
-<li>Experience with 3D design software (CREO, SOLIDWORKS, etc.)</li>
-<li>Travel (~10%) to CAT product group customers, suppliers and Caterpillar manufacturing facilities</li>
-<li>Job Location: Ch. Sambhajinagar, India</li>
-</ul>
-<p>Basic Qualifications:</p>
-<ul>
-<li>Bachelor’s degree in engineering (Mechanical, Agricultural, or Aeronautical Engineering preferred) with minimum of 10 years relevant work experience, or Master’s degree in engineering (Mechanical, Agricultural, or Aeronautical) with minimum of 08 years relevant work experience</li>
-<li>Minimum of 2 years of component design and validation experience</li>
-<li>Previous working knowledge of NPI and APQP process</li>
-<li>Strong interpersonal skills, leadership qualities, and demonstrated excellent communication skills</li>
-<li>Previous supplier collaboration experience</li>
-<li>Self-starter with good multitasking skills to optimize and deliver desired results under challenging requirements of quality, cost (development and product), and timelines</li>
-</ul>
-<p>Top Candidates Will Have:</p>
-<ul>
-<li>Experience leading NPI, CPI and Cost Reduction projects with proven results</li>
-<li>Previous experience in cooling components</li>
-<li>Ability to present to senior leadership and experience in leading problem resolution consensus meetings</li>
-<li>Experience managing multiple programs to break down roadblocks to meet program deliverables</li>
-<li>Excellent analytical and problem-solving skills to creatively solve issues (NPI / CPI corrective actions)</li>
-<li>Good mechanical aptitude</li>
-</ul>
-<p><b>Posting Dates:</b></p>
-<p>December 7, 2026 - December 20, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b16f6e18ce14069b27297fe?src=adzuna]]></url>
-    <location><![CDATA[Ch. Sambhajinagar, India, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Caterpillar]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-07T18:11:45.632Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b16f6d8fc26a988c0f82564]]></id>
     <title><![CDATA[Accountant-1]]></title>
     <description><![CDATA[<h3>Job Description</h3>
@@ -36970,114 +36801,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-12-07T18:11:36.583Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b16f6d82a8d4f0840eb362b]]></id>
-    <title><![CDATA[IT Analyst-Applications]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Description</h3>
-<p><b>About Caterpillar</b></p>
-<p>Caterpillar Inc. is the world’s leading manufacturer of construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines and diesel-electric locomotives. For nearly 100 years, we’ve been helping customers build a better, more sustainable world and are committed to and contributing to a reduced-carbon future. Our innovative products and services, backed by our global dealer network, provide exceptional value that helps customers succeed.</p>
-<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Summary</h3>
-<p>We are seeking a skilled <b>IT Analyst-Applications</b> join <b>YC CAT INDIA ENGR SOLTNS PRVT</b></p>
-<p>The preference for this role is to be based out of <b>Bangalore – Caterpillar PSN.</b>The role will be responsible for both application development and production support for business-critical applications within the Procurement and Sales landscape. The candidate is expected to troubleshoot complex application and integration issues, implement enhancements, improve application reliability, and collaborate with business, functional, infrastructure, and support teams.</p>
-<h3>What you will do</h3>
-<h3>Responsibilities</h3>
-<ul>
-<li>Participates in developing, coding and testing computer programs for multiple projects.</li>
-<li>Participate in preparing technical and procedural documentation required in application system development.</li>
-<li>Creates detailed flowcharts to show processing logic for simple application programs.</li>
-<li>Contribute solutions for programming system operations, including encoding, testing, debugging and documenting programs.</li>
-</ul>
-<p><b>What you will have:</b></p>
-<p>Degree Requirement Degree or equivalent experience desired</p>
-<p><b>Skill Descriptors</b> <b>Core Application Systems</b>: Knowledge of major production application systems used for delivery of services to internal and external clients; ability to leverage major production application systems in diverse situations. <b>Level Working Knowledge:</b></p>
-<ul>
-<li>Helps create contingency plans to mitigate impact of disruption on core applications.</li>
-<li>Identifies key players, criticalities, roles, and responsibilities.</li>
-<li>Investigates application-related issues with both business and IT professionals.</li>
-<li>Recommends enhancements for a major application system or related subsystems.</li>
-<li>Works with core application systems for a major business unit or function.</li>
-</ul>
-<p><b>Problem Solving:</b> Knowledge of approaches, tools, techniques for recognizing, anticipating, and resolving organizational, operational or process problems; ability to apply knowledge of problem solving appropriately to diverse situations. <b>Level Working Knowledge:</b></p>
-<ul>
-<li>Identifies and documents specific problems and resolution alternatives.</li>
-<li>Examines a specific problem and understands the perspective of each involved stakeholder.</li>
-<li>Develops alternative techniques for assessing accuracy and relevance of information.</li>
-<li>Helps to analyze risks and benefits of alternative approaches and obtain decision on resolution.</li>
-<li>Uses fact-finding techniques and diagnostic tools to identify problems.</li>
-</ul>
-<p>Application Design, Architecture: Knowledge of application design and architecture principles and practices; ability to utilize application design methodologies, tools, and techniques to convert business requirements and logical models into a technical application design. <b>Level Extensive Experience:</b></p>
-<ul>
-<li>Analyzes system requirements and translates them into detailed design specifications.</li>
-<li>Designs complex application architectures that meet performance, scalability, and reliability requirements.</li>
-<li>Evaluates and selects appropriate pattern, components, technologies, and tools for application development; integrates them with technical design.</li>
-<li>Leads application design reviews and walkthroughs to ensure alignment between business requirements and technical solution.</li>
-<li>Troubleshoots complex design issues and provides innovative solutions.</li>
-<li>Prepares technical design documents and blueprints for applications.</li>
-</ul>
-<p>Implementation: Knowledge of how to run applications for organizations; ability to implement application software within an organization and help end-users perform specific tasks (ex: accounting or graphic design). Level Working Knowledge:</p>
-<ul>
-<li>Tracks problems associated with the quality and effectiveness of application software.</li>
-<li>Researches the benefits and drawbacks of an organization's application software.</li>
-<li>Drafts application software usage for the department's needs.</li>
-<li>Provides instant support for end users of application software.</li>
-<li>Implements a specific application software under the supervision of management.</li>
-</ul>
-<p><b>Requirements Analysis:</b> Knowledge of tools, methods, and techniques of requirement analysis; ability to elicit, analyze and record required business functionality and non-functionality requirements to ensure the success of a system or software development project. <b>Level Working Knowledge:</b></p>
-<ul>
-<li>Follows policies, practices and standards for determining functional and informational requirements.</li>
-<li>Confirms deliverables associated with requirements analysis.</li>
-<li>Communicates with customers and users to elicit and gather client requirements.</li>
-<li>Participates in the preparation of detailed documentation and requirements.</li>
-<li>Utilizes specific organizational methods, tools and techniques for requirements analysis.</li>
-</ul>
-<p><b>System and Technology Integration:</b> Knowledge of the features and facilities of systems; ability to integrate and communicate among applications, databases and technology platforms. <b>Level Working Knowledge:</b></p>
-<ul>
-<li>Assists with current and planned integration initiatives.</li>
-<li>Explores major issues and considerations for successful system integration.</li>
-<li>Works with applications, data, technology bridges and a variety of platforms.</li>
-<li>Works with existing interfaces as well as integration and migration plans within own area.</li>
-<li>Plays an active role in local integration efforts.</li>
-</ul>
-<p><b>System Testing: Knowledge of system and software testing;</b> ability to design, plan and execute system testing strategies and tactics to ensure the quality of software at all stages of the system life cycle. <b>Level Working Knowledge:</b></p>
-<ul>
-<li>Supports the project leader in developing and executing system test plans.</li>
-<li>Evaluates system documentation and user manuals for usability, accuracy and completeness.</li>
-<li>Executes test cases, analyzes test results and reports on findings regularly.</li>
-<li>Tests system components for compliance with functional requirements.</li>
-<li>Participates in the testing of a system's ability to recover from hardware or software failures.</li>
-</ul>
-<p><b>What you will get:</b></p>
-<p>Work Life Harmony</p>
-<p>Earned and medical leave.</p>
-<p>Relocation assistance</p>
-<p><b>Holistic Development</b></p>
-<p>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</p>
-<p>Career developments opportunities with global prospects</p>
-<p><b>Health and Wellness</b></p>
-<p>Medical coverage -Medical, life and personal accident coverage</p>
-<p>Employee mental wellness assistance program</p>
-<p><b>Financial Wellness</b></p>
-<p>Employee investment plan</p>
-<p>Pay for performance -Annual incentive Bonus plan.</p>
-<p><b>Additional Information:</b></p>
-<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at [www.caterpillar.com/careers](http://www.caterpillar.com/careers)</p>
-<p><b>Posting Dates:</b></p>
-<p>December 7, 2026 - December 22, 2026 Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b16f6d82a8d4f0840eb362b?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Caterpillar]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-07T18:11:36.065Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b16f6d7499b332e40381d2b]]></id>
@@ -56815,75 +56538,6 @@
     <date><![CDATA[2026-11-25T19:43:23.594Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
-    <title><![CDATA[Senior AI Engineer]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
     <title><![CDATA[Transformation & Continuous Improvement Specialist]]></title>
     <description><![CDATA[<p>IND | Bangalore | 12/3, Bommasandra</p>
@@ -63887,142 +63541,6 @@
     <contract_type>contract</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-22T19:44:47.020Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b032f4b64a93f962a407ac9]]></id>
-    <title><![CDATA[Manager Level 1 - RTR]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p><b>Your Work Shapes the World at Caterpillar Inc.</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<p><b>Your Impact Shapes the World at Caterpillar Inc</b></p>
-<p>When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.</p>
-<h3>Job Summary</h3>
-<p>We are seeking a skilled <b>Manager Level 1 - RTR</b>to join our <b>Global Business Services RTR -Global Finance Services Division Team.</b></p>
-<p>To perform Record To Report (RTR) activities for Global entities (US, EAME, APAC) based entities as part of Centre of Excellence (COE) team from Bangalore Global Business Services (GBS) Organization as per – standard processes.</p>
-<p>The preference for this role is to be based out of <b>Whitefield Office, Bangalore, India</b></p>
-<h3>What you will do</h3>
-<ul>
-<li>Provides timely and accurate financial record keeping and reporting as directed by management.</li>
-<li>Maintaining financial records in accordance with GAAP and organizational standards.</li>
-<li>Creating reports on financial performance and providing insightful analysis for internal and external use.</li>
-</ul>
-<p>Upon request, take part in special projects and ad hoc reporting requests.</p>
-<ul>
-<li>Maintain, implement, and adhere to internal controls while ensuring that accounting procedures comply with GAAP.</li>
-</ul>
-<p><b>What you will have</b></p>
-<ul>
-<li>3-4 years of Accounting Degree or equivalent.</li>
-<li>Professional Certification from CA/CMA institute/US CPA/CMA preferrable</li>
-<li>2-3 years of relevant experience in captive accounting service centres or large corporates with</li>
-<li>Manufacturing &amp; Service nature of business</li>
-<li>Basics in handling multiple ERP's and varied accounting tools</li>
-<li>Basics in Data Analytical skills and Interpretation of results</li>
-<li>Basics in understanding accounting/business issues</li>
-<li>Flexibility to work in multiple shift timings (APAC, EAME, US)</li>
-<li><b>The position requires the candidate to work a 5-a day -week schedule in the office</b></li>
-</ul>
-<p><b>Skills desired:</b></p>
-<p><b>Accuracy and Attention to Detail:</b> Understanding the necessity and value of accuracy; ability to complete tasks with high levels of precision. Level Working Knowledge:</p>
-<ul>
-<li>Accurately gauges the impact and cost of errors, omissions, and oversights.</li>
-<li>Utilizes specific approaches and tools for checking and cross-checking outputs.</li>
-<li>Processes limited amounts of detailed information with good accuracy.</li>
-<li>Learns from mistakes and applies lessons learned.</li>
-<li>Develops and uses checklists to ensure that information goes out error-free.</li>
-</ul>
-<p><b>Analytical Thinking</b>: Knowledge of techniques and tools that promote effective analysis; ability to determine the root cause of organizational problems and create alternative solutions that resolve these problems. Level Working Knowledge:</p>
-<ul>
-<li>Approaches a situation or problem by defining the problem or issue and determining its significance.</li>
-<li>Makes a systematic comparison of two or more alternative solutions.</li>
-<li>Uses flow charts, Pareto charts, fish diagrams, etc. to disclose meaningful data patterns.</li>
-<li>Identifies the major forces, events and people impacting and impacted by the situation at hand.</li>
-<li>Uses logic and intuition to make inferences about the meaning of the data and arrive at conclusions.</li>
-</ul>
-<p><b>Effective Communications</b>: Understanding of effective communication concepts, tools and techniques; ability to effectively transmit, receive, and accurately interpret ideas, information, and needs through the application of appropriate communication behaviors. Level Working Knowledge:</p>
-<ul>
-<li>Delivers helpful feedback that focuses on behaviors without offending the recipient.</li>
-<li>Listens to feedback without defensiveness and uses it for own communication effectiveness.</li>
-<li>Makes oral presentations and writes reports needed for own work.</li>
-<li>Avoids technical jargon when inappropriate.</li>
-<li>Looks for and considers non-verbal cues from individuals and groups.</li>
-</ul>
-<p><b>Managing Multiple Priorities</b>: Knowledge of effective self-management practices; ability to manage multiple concurrent objectives, projects, groups, or activities, making effective judgments as to prioritizing and time allocation. Level Working Knowledge:</p>
-<ul>
-<li>Recognizes changing demands and priorities; validates changes with management.</li>
-<li>Obtains information about how current assignments contribute to organizational goals.</li>
-<li>Completes current work according to assigned priorities.</li>
-<li>Responds to day-to-day operational priorities while still making progress on project work.</li>
-<li>Performs at least 2-3 concurrent activities without reducing productivity.</li>
-</ul>
-<p><b>Problem Solving:</b> Knowledge of approaches, tools, techniques for recognizing, anticipating, and resolving organizational, operational or process problems; ability to apply knowledge of problem solving appropriately to diverse situations. Level Working Knowledge:</p>
-<ul>
-<li>Identifies and documents specific problems and resolution alternatives.</li>
-<li>Examines a specific problem and understands the perspective of each involved stakeholder.</li>
-<li>Develops alternative techniques for assessing accuracy and relevance of information.</li>
-<li>Helps to analyze risks and benefits of alternative approaches and obtain decision on resolution.</li>
-<li>Uses fact-finding techniques and diagnostic tools to identify problems.</li>
-</ul>
-<p><b>Accounting:</b>Knowledge of accounting methods, processes, and tools; ability to maintain and prepare financial statements and reports using accounting methods and processes. Level Working Knowledge:</p>
-<ul>
-<li>Utilizes cost monitoring practices, techniques and considerations.</li>
-<li>Works with financial transactions and related documentation within the organization.</li>
-<li>Participates in accounting practices of classifying and recording financial data.</li>
-<li>Maintains existing charts of accounts.</li>
-<li>Follows regulations for entering and reporting the financial content in major accounting systems.</li>
-</ul>
-<p><b>Financial Analysis:</b> Knowledge of tools and approaches of financial analysis; ability to read, interpret and draw accurate conclusions from financial and numerical material. Level Working Knowledge:</p>
-<ul>
-<li>Applies principles used to evaluate the economics of investment decisions.</li>
-<li>Interprets major types of financial statements issued by the organization.</li>
-<li>Utilizes basic qualitative and quantitative tools and techniques with proficiency.</li>
-<li>Works with a specific financial analysis tool set.</li>
-<li>Implements valid financial analysis aligned with key criteria.</li>
-</ul>
-<p><b>Financial Reporting:</b> Knowledge of processes, methods, and tools of financial reporting; ability to create and maintain accurate and thorough financial reports. Level Working Knowledge:</p>
-<ul>
-<li>Follows organizational practices and guidelines for product profitability reporting.</li>
-<li>Analyzes errors or inaccuracies in financial reports.</li>
-<li>Uses basic tools to create simple financial reports.</li>
-<li>Monitors compliance with organizational standards for financial report writing.</li>
-<li>Implements organizational methods and procedures for financial report writing.</li>
-</ul>
-<p><b>What you will get:</b></p>
-<ul>
-<li>Work Life Harmony</li>
-<li>Earned and medical leave.</li>
-<li>Relocation assistance</li>
-</ul>
-<p><b>Holistic Development</b></p>
-<ul>
-<li>Personal and professional development through Caterpillar ‘s employee resource groups across the globe</li>
-<li>Career developments opportunities with global prospects</li>
-</ul>
-<p><b>Health and Wellness</b></p>
-<ul>
-<li>Medical coverage -Medical, life and personal accident coverage</li>
-<li>Employee mental wellness assistance program</li>
-</ul>
-<p><b>Financial Wellness</b></p>
-<ul>
-<li>Employee investment plan</li>
-<li>Pay for performance -Annual incentive Bonus plan.</li>
-</ul>
-<p><b>Additional Information:</b></p>
-<p>Caterpillar is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status; however, as a global company, Caterpillar offers many job opportunities outside of the U.S. which can be found through our employment website at [www.caterpillar.com/careers](http://www.caterpillar.com/careers)</p>
-<p>Caterpillar is an Equal Opportunity Employer (EEO)</p>
-<p>EEO/AA Employer. All qualified individuals, including minorities, females, veterans and individuals with disabilities - are encouraged to apply.</p>
-<p><b>Posting Dates:</b></p>
-<p>Caterpillar is an Equal Opportunity Employer. Qualified applicants of any age are encouraged to apply</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b032f4b64a93f962a407ac9?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Caterpillar]]></company>
-    <category>1</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-22T18:07:07.502Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b032f4b59ee7723de824ede]]></id>
@@ -73269,75 +72787,6 @@
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
-    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
-    <description><![CDATA[<p>Singapore, Singapore</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<h3>Powering the Future with AIDA</h3>
-<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
-<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
-<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
-<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
-<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
-<h3>How you will make an impact</h3>
-<ul>
-<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
-</ul>
-<ul>
-<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
-<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
-<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
-</ul>
-<ul>
-<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
-</ul>
-<ul>
-<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
-<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
-<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
-<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
-<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
-<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
-<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
-<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
-<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
-</ul>
-<ul>
-<li>Balancing between process and approval management vs project timelines</li>
-</ul>
-<h3>Skills for Success</h3>
-<ul>
-<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
-<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
-<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
-</ul>
-<ul>
-<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
-<li>Good knowledge in LLM integration and orchestration.</li>
-<li>Knowledge in prompt engineering.</li>
-<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
-<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
-<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
-<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
-<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
-<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
-<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
-<li>Experience in building secure, enterprise-grade integrations.</li>
-</ul>
-<h3>Are you ready to say hello to BIG Possibilities?</h3>
-<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6afb62bac1bad11c59ae1f89]]></id>
     <title><![CDATA[QR023 - Quality Administrative Assistant]]></title>
     <description><![CDATA[<h3>Job Summary</h3>
@@ -76490,63 +75939,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-13T19:36:28.017Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6af7609178398487d7b446df]]></id>
-    <title><![CDATA[Process Lead - Hire to Retire (Comp & Ben)]]></title>
-    <description><![CDATA[<p><b>Hello Visionary!</b><i>*</i>*</p>
-<p>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</p>
-<p>We provide our Hire-to-Retire services along the complete lifecycle of an employee from onboarding to pension services and leverage our powerful ecosystem of leading external and internal partners and our network of key delivery centers We believe in the value of industry best-practice standards achieved through evolving technology and digitalization. We focus on employee experience as a key driver of our actions. In doing so, we deliver flexibility, quality and efficiency for the businesses we partner with</p>
-<h3>Position Overview</h3>
-<p>Seeking a self-driven, customer-centric professional with hands-on experience in managing end-to-end Employee Benefits and HR Operations, including Retirement Trusts, Insurance Benefits, Car Leasing, and Employee Data Management.</p>
-<p>Coordinate with insurance companies, brokers, leasing partners, banks, EPFO, and other vendors to ensure seamless benefit administration Manage the vendors and ensure timely service delivery in respect.</p>
-<h3>You’ll make a difference by</h3>
-<h3>Group Mediclaim Insurance, Group Term/Life Insurance, Group Personal Accident Insurance</h3>
-<ul>
-<li>Manage the vendors and ensure timely service delivery in respect Group Mediclaim Insurance, Group Term/Life Insurance, Group Personal Accident Insurance, and Car Leasing Benefits</li>
-<li>Coordinate with insurance companies, brokers, leasing partners, banks, EPFO, and other vendors to ensure seamless benefit administration.</li>
-<li>Collect, validate, and reconcile monthly employee and vendor data; share validated inputs with Payroll for benefit processing and deductions.</li>
-</ul>
-<h3>Car Leasing Benefits</h3>
-<ul>
-<li>Handle end-to-end car leasing operations through Leasing Partners, including processing new requests, validating monthly lease rentals, coordinating with leasing companies, and facilitating vendor payments.</li>
-<li>Collect, validate, and reconcile monthly employee and vendor data; share validated inputs with Payroll for benefit processing and deductions.</li>
-</ul>
-<p><b>EPF monthly compliances and remittances &amp; Administration of Gratuity and Superannuation Trusts:</b><i>*</i>*</p>
-<ul>
-<li>Ensure monthly ECR preparation, EPF/EPS remittances, statutory filings, and compliance with applicable regulations.</li>
-<li>Handle compliance, accounting, taxation, payment processing, and statutory operations related to Provident Fund, Gratuity, and Superannuation Trusts.</li>
-<li>Perform large-volume employee data management, reconciliation, validation, and reporting activities with high accuracy.</li>
-<li>Collaborate with HR teams across multiple locations and cross-functional stakeholders for employee benefit administration and issue resolution.</li>
-<li>Manage employee queries, escalations, and service requests while ensuring a high standard of customer experience.</li>
-<li>Support employee lifecycle events and maintain accurate employee records across HR systems and data management platforms</li>
-</ul>
-<h3>Your success is grounded in</h3>
-<ul>
-<li>6yrs – 8yrs of experience</li>
-<li>Strong knowledge of Provident Fund, Gratuity, Superannuation, Employee Insurance Benefits, and Car Leasing Programs.</li>
-<li>Sound understanding of employee benefits administration, statutory compliance, payroll interfaces, and vendor management.</li>
-<li>Excellent data management and reconciliation skills, particularly for large employee populations.</li>
-<li>Proficiency in MS Office, especially Advanced Excel and Word.</li>
-<li>Strong stakeholder management, customer service, and vendor management skills.</li>
-<li>Excellent verbal and written communication abilities.</li>
-<li>Good understanding of employee lifecycle processes and HR operations.</li>
-<li>Experience working with employee data management systems and HR technology platforms.</li>
-<li>Ability to work independently, manage multiple priorities, and drive operational excellence.</li>
-</ul>
-<p><b>Join us and be yourself!</b><i>*</i>*</p>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>
-<p>This role is based in <b>Bangalore</b>. You’ll also get to visit other locations in India and beyond, so you’ll need to go where this journey takes you. In return, you’ll get the chance to work with teams impacting entire cities, countries – and the shape of things to come.</p>
-<p>We’re Siemens. A collection of over 312,000 minds building the future, one day at a time in over 200 countries. We're dedicated to equality, and we encourage applications that reflect the diversity of the communities we work in. All employment decisions at Siemens are based on qualifications, merit and business need. Bring your curiosity and imagination and help us shape tomorrow.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6af7609178398487d7b446df?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>6</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-13T19:10:09.616Z]]></date>
   </job>
   <job>
     <id><![CDATA[6af75d759d4741f97606527a]]></id>
@@ -119049,54 +118441,6 @@
     <date><![CDATA[2026-10-15T21:54:59.148Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6ad14b279ba0716d11374890]]></id>
-    <title><![CDATA[Data Center Operations Engineer]]></title>
-    <description><![CDATA[<p>We empower our people to stay resilient and relevant in a constantly changing world. We’re looking for people who are always searching for creative ways to grow and learn. People who want to make a real impact, now and in the future. Does that sound like you? Then it seems like you’d make a great addition to our vibrant international team.</p>
-<h3>You'll make a difference by</h3>
-<ul>
-<li><b>Maintaining critical data center operations</b> by performing routine inspections, monitoring environmental conditions, supporting hardware lifecycle activities, and coordinating with facilities, security, and vendors to ensure operational reliability.</li>
-<li><b>Supporting server and virtualization platforms</b> through installation, configuration, patching, monitoring, capacity management, troubleshooting, and controlled implementation of approved infrastructure changes.</li>
-<li><b>Managing storage, backup, and recovery activities</b> by monitoring storage health and performance, validating backup operations, supporting restore requests, and participating in disaster recovery and business continuity exercises.</li>
-<li><b>Responding to incidents and improving system stability</b> by monitoring infrastructure alerts, diagnosing and resolving issues, communicating incident updates, and contributing to root cause analysis and preventive actions.</li>
-<li><b>Ensuring security, compliance, and operational governance</b> through infrastructure patching, vulnerability remediation, access reviews, audit support, configuration management, and maintenance of accurate asset and system records.</li>
-<li><b>Collaborating on infrastructure projects and operational improvements</b> by supporting factory digitalization initiatives, platform upgrades, system implementations, process optimization, and the development of technical documentation and knowledge resources.</li>
-</ul>
-<h3>Your defining qualities</h3>
-<ul>
-<li><b>Relevant technical education and experience</b> with a diploma or bachelor’s degree in IT, computer science, engineering, or a related field, combined with experience in infrastructure operations, data center support, or enterprise IT environments.</li>
-<li><b>Strong server administration fundamentals</b> with hands-on experience supporting Windows Server or Linux environments and a working understanding of both operating systems.</li>
-<li><b>Knowledge of core infrastructure technologies</b> including server hardware, RAID, storage platforms, virtualization, backup and recovery, monitoring tools, and log analysis.</li>
-<li><b>Understanding of data center environments</b> including power systems, UPS, cooling, structured cabling, physical security, asset management, and environmental monitoring.</li>
-<li><b>Basic networking troubleshooting capability</b> with knowledge of TCP/IP, DNS, NTP, VLANs, and server-side connectivity diagnostics to support effective issue escalation.</li>
-<li><b>A detail-oriented and collaborative mindset</b> with strong communication skills in English, a commitment to operational excellence and security practices, and the flexibility to support on-site operations, planned maintenance, and emergency response activities when required.</li>
-</ul>
-<h3>In return, we offer you</h3>
-<ul>
-<li><b>Flexible Work Environment: </b>Including a mobile working policy that supports your well-being and allows you to prioritize what matters most.</li>
-<li><b>Competitive Compensation &amp; Benefits:</b> A comprehensive package to reward your contributions.</li>
-<li><b>Values-Driven Culture:</b> An inclusive workplace that prioritizes diversity and belonging.</li>
-<li><b>Continuous Learning &amp; Development:</b> Opportunities to grow your skills and advance your career.</li>
-</ul>
-<h3>Recruitment Process</h3>
-<ul>
-<li><b>CV Screening</b></li>
-<li><b>If shortlisted, a session with our TA Consultant to understand your motivation &amp; your past experiences</b></li>
-<li><b>1-3 Business Interviews</b></li>
-<li><b>Offer Stage</b></li>
-</ul>
-<h3>Transform the everyday with us!</h3>
-<p>We value your unique identity and perspective and are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society. Come bring your authentic self and create a better tomorrow with us.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ad14b279ba0716d11374890?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-15T21:52:39.209Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6ad147da2510a604914324c7]]></id>
     <title><![CDATA[Senior Kubernetes Platform Engineer]]></title>
     <description><![CDATA[<p><b>AI FactoryOS Operations</b></p>
@@ -135071,51 +134415,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-10-05T21:56:28.042Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6ac419ad72421b0427bf85e4]]></id>
-    <title><![CDATA[Real Estate Strategy Manager (f/m/d)]]></title>
-    <description><![CDATA[<p><b>Senior Manager - Real Estate</b></p>
-<p>Siemens Real Estate is responsible for Siemens' global real estate portfolio. Worldwide, we manage 8.7 million square meters of office and production space across around 1,400 locations. We design, plan and build. We operate our properties and provide the associated services. We are passionate about people, our planet and business needs. Across the entire real estate life cycle, we combine decades of experience with state-of-the-art technical expertise. We provide solutions for the transformation of the world of work and for sustainable growth. Drawing on this expertise, we also advise external companies.</p>
-<p>Are you wondering how we will work in the future and how we can put people at the center? How can buildings become a key enabler of sustainable growth, and how can data help reduce CO2 emissions? Then join us. We look forward to receiving your application!</p>
-<h3>About the role</h3>
-<p>As Real Estate Strategy Manager based in India, you will be part of the global SRE Portfolio &amp; Strategy Location Strategy team. You will develop fact-based location and portfolio strategies for Siemens in India and across Asia Pacific and Japan (APJ), connect local and regional market and regulatory insights with global portfolio objectives, and prepare transparent decision proposals for senior management. In this role, you will work closely with Siemens businesses, country and regional SRE teams, internal expert functions, and external advisors across APJ and internationally.</p>
-<p><b>Your tasks and responsibilities:</b></p>
-<ul>
-<li>Develop customer- and portfolio-driven real estate strategies for Siemens locations in India and across Asia Pacific and Japan (APJ), and contribute regional perspectives to global portfolio and location strategy initiatives.</li>
-<li>Lead the preparation of location concepts, strategy papers, feasibility and pre-development studies, site selection assessments, master plans, and management decision proposals.</li>
-<li>Structure and evaluate strategic real estate options, including consolidation, relocation, acquisition, leasing, redevelopment, sale and leaseback, and disposal scenarios, from business, customer, financial, sustainability, and real estate perspectives.</li>
-<li>Analyze portfolio, location, infrastructure, demographic, workforce, and real estate market data for India and other APJ countries, including office, industrial, R&amp;D, logistics, and emerging asset classes, and translate the findings into clear recommendations.</li>
-<li>Assess country-specific market and regulatory conditions across India and APJ, including land and lease structures, zoning and development parameters, infrastructure plans, approval requirements, and location risks, in cooperation with local experts.</li>
-<li>Manage interdisciplinary strategy projects and coordinate stakeholders across Siemens businesses, SRE functions, finance, legal, sustainability, operations, and external partners in India, across APJ, and internationally.</li>
-<li>Manage and challenge external International Property Consultants (IPCs), brokers, valuers, and other advisors in India and across APJ, ensuring high-quality market intelligence, assumptions, benchmarks, and deliverables.</li>
-<li>Apply artificial intelligence and advanced analytics to improve market research, portfolio transparency, scenario development, option comparisons, risk identification, and the preparation of decision documents, while observing applicable governance, data protection, and confidentiality requirements.</li>
-<li>Develop reusable standards, templates, data-driven methods, and best practices for Location Strategy and support knowledge transfer among India, the wider APJ region, and the global team.</li>
-<li>Prepare concise, management-ready presentations and communicate complex analyses and recommendations clearly to senior stakeholders.</li>
-</ul>
-<p><b>Profile:</b></p>
-<ul>
-<li>You are a Master’s in Business Administration with background in Architecture or Civil Engineering with focus/ interest in Real Estate, Urban Planning or a comparable field.</li>
-<li>You have 5- 10 years of relevant professional experience in Corporate Real Estate, real estate strategy, portfolio management, location advisory, or management consulting.</li>
-<li>Experience with an International Property Consultant (IPC) or another leading real estate advisory firm in India or elsewhere in APJ, combined with exposure to regional and international projects or clients, is highly desirable.</li>
-<li>You have a strong understanding of the Indian commercial real estate market and sound knowledge of other APJ markets; experience across office, industrial, manufacturing, R&amp;D, or logistics locations is preferred.</li>
-<li>You have successfully managed real estate strategy or customer projects, particularly location concepts, portfolio optimization, site selection, feasibility studies, or strategic option comparisons.</li>
-<li>You have sound knowledge of real estate market analysis, financial and cash flow modelling, valuation principles, business cases, and scenario and risk analysis.</li>
-<li>You are experienced in working with data and digital tools and are confident in using AI-enabled applications and analytical methods to enhance the quality and efficiency of strategic real estate work.</li>
-<li>You think entrepreneurially, work independently and collaboratively, and are able to structure complex topics, challenge assumptions, and translate analyses into practical, easy-to-understand recommendations.</li>
-<li>You are confident in managing senior stakeholders and external advisors in a culturally diverse, international environment.</li>
-<li>You are proficient in Microsoft 365 and collaboration platforms; experience with Power BI, SharePoint, SAP, data platforms, or comparable tools is an advantage.</li>
-<li>Business-fluent English and willingness to travel within India, across APJ, and internationally complete your profile; additional Asian language skills are an advantage.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ac419ad72421b0427bf85e4?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Siemens]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-05T21:42:05.803Z]]></date>
   </job>
   <job>
     <id><![CDATA[6ac419a682deb7df222f6e10]]></id>
@@ -202466,104 +201765,6 @@
     <date><![CDATA[2026-09-14T08:15:10.707Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6aa7ac35090f12ede126131a]]></id>
-    <title><![CDATA[Data Center Critical Environment Technician Manager - Evening shift]]></title>
-    <description><![CDATA[<h3>Overview</h3>
-<p>_<b>Note:</b>This position is for the evening shift. Additionally, due to the nature of this role, the employee will be required to be available on-call as needed, including weekends, and holidays, to support operational needs. The employee may be expected to respond within a reasonable timeframe when contacted and may be required to provide support either remotely or on-site. These expectations will be applied in a manner consistent with applicable employment standards legislation._</p>
-<p>In alignment with our Microsoft values, we are committed to cultivating an inclusive work environment for all employees to positively impact our culture every day and we need you as a <b>Data Center Critical Environment Technician Manager.</b></p>
-<p>Microsoft’s Cloud Operations &amp; Innovation (CO+I) is the engine that powers our cloud services. As a CO+I CE Technician Manager, you will perform a key role in delivering the core infrastructure and foundational technologies for Microsoft's online services including Bing, Office 365, Xbox, OneDrive, and the Microsoft Azure platform. As a group, CO+I is focused on the personal and professional development for all employees and offers trainings and growth opportunities including Career Rotation Programs, Diversity &amp; Inclusion trainings and events, and professional certifications.</p>
-<p>Our infrastructure is comprised of a large global portfolio of more than 200 datacenters in 32 countries and millions of servers. Our foundation is built upon and managed by a team of subject matter experts working to support services for more than 1 billion customers and 20 million businesses in over 90 countries worldwide.</p>
-<p>With environmental sustainability and optimization at the forefront of our datacenter design and operations, we continue to grow and evolve as we meet the ever-changing business demands that hold Microsoft as a world-class cloud provider.</p>
-<p>Microsoft’s mission is to empower every person and every organization on the planet to achieve more. As employees we come together with a growth mindset, innovate to empower others, and collaborate to realize our shared goals. Each day we build on our values of respect, integrity, and accountability to create a culture of inclusion where everyone can thrive at work and beyond.</p>
-<h3>Responsibilities</h3>
-<p><b>_People Management_</b></p>
-<ul>
-<li>Managers deliver success through empowerment and accountability by modeling, coaching, and caring.</li>
-<li>Model - Live our culture; Embody our values; Practice our leadership principles.</li>
-<li>Coach - Define team objectives and outcomes; Enable success across boundaries; Help the team adapt and learn.</li>
-<li>Care - Attract and retain great people; Know each individual’s capabilities and aspirations; Invest in the growth of others.</li>
-</ul>
-<p><b>_Equipment and Systems Operations_</b></p>
-<ul>
-<li>Serve as an operations specialist one or more major area of operations (e.g., electrical, mechanical, controls, generators, and work on advanced tasks independently.</li>
-<li>Oversee and coach team with the inspection of critical environment-related facility equipment (e.g., controls, heating, ventilation, and air conditioning [HVAC], mechanical systems), building, and grounds regularly for unsafe or abnormal conditions to develop and analyze trends.</li>
-<li>Monitor performance of maintenance and operations utilizing telemetry, control systems, and other platforms and is able to identify all alarms.</li>
-<li>Utilize internal computerized maintenance management system (CMMS) to track all equipment assets and to complete work order requests for maintenance work and generate reporting to identify outstanding and ongoing work orders.</li>
-<li>Safely and quickly respond to and lead an onsite incident response team for all abnormal conditions that impact operations and coordinate with other critical facilities professionals to perform corrective repairs.</li>
-<li>Enhances, develops new, or follows preexisting emergency operating procedures (EOPs), methods of procedure (MOPs), and standard operating procedures (SOPs) in relation to incidents.</li>
-<li>Gathers necessary information and creates incident timelines/data, root-cause analyses, and/or action items following an abnormal condition.</li>
-</ul>
-<p><b>_Equipment and Systems Maintenance_</b></p>
-<ul>
-<li>Guide, oversee, and perform various types of maintenance (e.g., planned, predictive, corrective) and repairs following methods of procedure (MOPs), and standard operating procedures (SOPs) for one or more disciplines and one or more types of equipment (e.g., electrical, mechanical, cooling systems) and escalate when appropriate.</li>
-<li>Serve as a subject matter expert for one type of equipment and oversee everyday tasks and troubleshooting within their area of expertise</li>
-<li>Have a hands-on understanding of how equipment works within disciplines they have been trained and how to troubleshoot equipment, systems, subsystems, and components independently within their trained discipline(s).</li>
-<li>Provide and/or assign team to provide necessary escort to third-party contractors, sub contractors, vendors, and service providers on site for all severity leveled procedures. Coordinate and schedule supplier/vendor on-site activities and recognizes circumstances when to stop supplier work to address potential and/or identified concerns.</li>
-<li>Take part in getting third-party work underway (e.g., making sure systems are properly energized/deenergized), ensuring the work is started and completed in a safe manner in accordance with standard practices, procedures, federal/local legislation, and municipal codes.</li>
-<li>Advises colleagues on inspection and supervision issues.</li>
-<li>Provides consultation to lower-level colleagues in troubleshooting systems and problems</li>
-</ul>
-<p><b>_Critical Environment Culture_</b></p>
-<ul>
-<li>Understands, follows, ensures, and coaches team on safety and security requirements (e.g., job hazard assessments [JHAs], toolbox talks), and business processes and procedures to properly perform work in a safe, quality, and reliable manner in accordance with applicable federal, state, local, and Microsoft requirements.</li>
-<li>Proactively ensures safety and security requirements are followed and met for the work of themselves and others.</li>
-<li>Maintain safe working conditions and escalate immediately when unsafe working conditions are observed.</li>
-<li>Assesses and identifies appropriate resources and equipment necessary to fully support environmental health and safety (EH&amp;S) objectives.</li>
-<li>Participates in required meetings, trainings, and necessary handoffs.</li>
-</ul>
-<p><b>_Other_</b></p>
-<ul>
-<li>Embody our [culture](https://careers.microsoft.com/us/en/culture) and [values](https://www.microsoft.com/en-us/about/corporate-values)</li>
-</ul>
-<h3>Qualifications</h3>
-<h3>Required Qualifications</h3>
-<ul>
-<li>High School Diploma, GED, or equivalent AND 3+ years mission critical services work/applied learning experience (e.g., high availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields)</li>
-<li>OR equivalent experience.</li>
-</ul>
-<ul>
-<li>Ability to work evening shifts, including shift assignments during non-standard business hours that may include evening, nighttime, weekends, and/or holidays</li>
-</ul>
-<p><b>Other Requirements:</b></p>
-<p>Ability to meet Microsoft, customer and/or government security screening requirements are required for this role. These requirements include, but are not limited to the following specialized security screenings:</p>
-<ul>
-<li>Microsoft Cloud Background Check: This position will be required to pass the Microsoft Cloud background check upon hire/transfer and every two years thereafter</li>
-<li>The successful candidate currently has the ability to obtain Reliability Status screening from a duly authorized department or agency of the Government of Canada. This process includes but is not limited to:</li>
-<li>Verification of identity, background, education, professional credentials, personal and professional references, credit check and criminal background check.</li>
-<li>Reliability Status screening may also require a security questionnaire and security interview.</li>
-<li>To obtain the requisite clearance within required timelines, applicants <b>must have five (5) years of continuous Canadian residency</b> and must not have lived or worked outside of Canada for more than six (6) months during that time unless Microsoft is satisfied that the requisite clearance can nevertheless be obtained within required timelines.</li>
-</ul>
-<p><b>Additional or Preferred Qualifications</b><b>:</b></p>
-<ul>
-<li>High School Diploma, GED, or equivalent AND 6+ years mission critical services experience (e.g., high-availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields)</li>
-<li>OR Associate's Degree or technical trade certification (e.g., military, trade school), or higher-equivalent education AND 5+ years mission-critical services experience (e.g., high-availability assembly/manufacturing/critical infrastructure environments such as data centers, oil and gas refineries, hospitals, pharmaceutical, manufacturing, or related fields)</li>
-<li>OR equivalent experience.</li>
-</ul>
-<ul>
-<li>1+ year(s) people management experience.</li>
-<li>1+ year(s) experience in a specialized area (e.g., mechanical field, electrical field, controls field) or related field.</li>
-</ul>
-<p>Critical Environment Ops M3 - The typical base pay range for this role across Canada is CAD $78,500 - CAD $146,000 per year.</p>
-<p>Find additional pay information here:</p>
-<p>Critical Environment Ops M3 - L'échelle salariale de base typique pour ce rôle dans l'ensemble du Canada est de 78,500 $ CAD à 146,000 $ CAD par année. Pour plus d'information au sujet de la rémunération, veuillez cliquer ici:</p>
-<p>Ce poste sera ouvert pendant au moins cinq jours et les candidatures seront acceptées de façon continue jusqu’à ce que le poste soit pourvu.</p>
-<p>This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.</p>
-<ul>
-<li><i> </i></li>
-</ul>
-<p>Microsoft est un employeur offrant l’égalité d’accès à l’emploi. Tous les candidats qualifiés seront pris en considération pour l’emploi, sans égard à l’âge, à l’ascendance, à la citoyenneté, à la couleur, aux congés médicaux ou familiaux, à l’identité ou à l’expression de genre, aux renseignements génétiques, à l’état d’immigration, à l’état matrimonial, à l’état de santé, à l’origine nationale, à un éventuel handicap physique ou mental, à l’affiliation politique, au statut de vétéran protégé ou au statut militaire, à la race, à l’ethnie, à la religion, au sexe (y compris la grossesse), à l’orientation sexuelle ou à toute autre caractéristique protégée par les lois, ordonnances et règlements locaux applicables. Si vous avez besoin d’aide avec des accommodements religieux et/ou d’un accommodement raisonnable en raison d’un handicap pendant le processus de candidature, apprenez-en plus sur la [<b>demande d’accommodement.</b>](https://careers.microsoft.com/v2/ca/fr/accessibility.html)</p>
-<p>Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about [<b>requesting accommodations.</b>](https://careers.microsoft.com/v2/global/en/accessibility.html)</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa7ac35090f12ede126131a?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Microsoft (Datacenters)]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-14T08:11:33.801Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6aa7a467849128bd754e30b4]]></id>
     <title><![CDATA[Program Controls Specialist I]]></title>
     <description><![CDATA[<h3>Job Description</h3>
@@ -221546,5 +220747,741 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-09T19:06:27.986Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1ae31220ef126e420844d]]></id>
+    <title><![CDATA[Senior Manager CFS Industrial Sales]]></title>
+    <description><![CDATA[<p><b>Who we are: -</b></p>
+<p>Johnson Controls, a global leader in thermal management, mission-critical building systems, energy efficiency, and decarbonization, helps customers use energy more productively, reduce carbon emissions, and operate with the precision and resilience required in rapidly expanding industries such as data centers, healthcare, pharmaceuticals, advanced manufacturing, and higher education.</p>
+<p>For more than 140 years, Johnson Controls has delivered performance where it really matters. Backed by advanced technology, lifecycle services and an industry-leading field organization, we elevate customer performance, turn goals into real-world results and help move society forward.</p>
+<p><b>What you will do :-</b></p>
+<p>The primary responsibility will be Sales in the Industrial vertical. Shall focus on Industrial projects and sell solutions related to Fire Detection, Fire Protection, Security Systems and Building management Systems as an added advantage. Knowledge on Fire Protection systems such as Gas based suppression systems, Water Mist, Hydrants, Foam, and CO2 will be of added advantage along with Fire Detection and Security background.</p>
+<p><b>How you will do it:-</b></p>
+<ul>
+<li>He would be meeting potential customers in the Industrial segment in the western region of India.</li>
+<li>Customers in the field of Oil and Gas, Power, Cement, Heavy Industries, Steel, Automobile, etc.</li>
+<li>He will be meeting and providing JCI solutions in the field of Security, Fire Detection &amp;#43; Fire Protection systems to Industrial Consultants.</li>
+<li>He would be meeting and interacting with Consultants such as Jacobs, Worley, Thyssenkrupp, Toyo, Tecnimont, TCE, Aker solutions etc</li>
+<li>He would be working primarily on large projects in the Industrial segment. He would be responsible for Presales &amp; Sales and able to handle techno –commercial negotiations.</li>
+</ul>
+<p><b>What we look for :-</b></p>
+<ul>
+<li>We look for a graduate in the field of engineering with 12 to 15 years of experience in the field of Industrial sales (preferably)</li>
+<li>He shall have a proven track records of selling Fire Detection, Fire Protection, and Security systems.</li>
+<li>BMS would be an added advantage (not mandatory)</li>
+<li>Shall have excellent communication skills both written and spoken English. Shall be a go-getter, self-motivated individual.</li>
+<li>Shall have good techno-commercial skills and shall be able to close large deals on his own.</li>
+<li>Shall have expose to technical documentation and tender submission processes especially for Industrial projects.</li>
+<li>Shall be technically well adverse with the above mentioned system and able to understand engineering drawings .</li>
+<li>Shall have excellent Presentation skills.</li>
+<li>Shall have knowledge on the various Industrial Fire norms as well as NFPA guidelines. (Must)</li>
+</ul>
+<p><b>What we offer:-</b></p>
+<p>We offer an exciting and challenging position. Joining us you will become part of a leading global multi-industrial corporation defined by its stimulating work environment and job satisfaction. In addition, we offer outstanding career development opportunities which will stretch your abilities and channel your talents</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1ae31220ef126e420844d?src=adzuna]]></url>
+    <location><![CDATA[Bengaluru, Karnataka]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T19:06:25.868Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1ae303a005db500c1fb31]]></id>
+    <title><![CDATA[Application Engineer]]></title>
+    <description><![CDATA[<p>**</p>
+<h3>Job Description</h3>
+<h3>What you will do</h3>
+<p>The primary responsibility for this role is to lead Building Management System global projects detailed engineering as per country specific standards from India Engineering center. Independent execution of project throughout the lifecycle<b>, </b>handle first level escalation. Follow processes, maintain required quality standards and on time deliveries to ensure customer satisfaction.</p>
+<p><b>How you will do it</b></p>
+<ul>
+<li>Review MEP drawings and identify HAVC equipment, dampers and sensors</li>
+<li>Review control specifications and sequence of operations</li>
+<li>Generation of initial review sheets and RFI’s</li>
+<li>Creation of Bill of material, selection of sensors, control valves, dampers, air flow stations, controllers etc.</li>
+<li>Control devices and controller wiring, terminations, interlock wiring</li>
+<li>Preparation of I/O Summery</li>
+<li>Preparation of BMS network architecture</li>
+<li>Software programming of supervisory and DDC level controllers, prepare test plan, perform simulation and delivering commissioning package to field from India Engineering center</li>
+<li>Ensure quality assurance and defect free hardware and software package delivery</li>
+<li>Adherence with all processes and guidelines to execute project within timeline</li>
+</ul>
+<p><b>What we look for</b></p>
+<ul>
+<li>BE/ME (Instrumentation / Electrical/ Electronics / Electronics &amp; Communication</li>
+<li>Knowledge of HVAC systems like Chilled Water System, Cooling Towers, Primary &amp; Secondary pumping systems, Hot Water System, Different types of AHUs, FCUs, VAV systems etc.</li>
+<li>Strong knowledge of BMS architecture with different types of Operator workstations, Supervisory Controllers, DDC controllers, Sensors &amp; Actuators etc.</li>
+<li>Knowledge of different types of network protocols like BACNet, LON, Modbus, OPC, and other protocols</li>
+<li>Must be proficient in wiring of starters, field devices, safety interlocks &amp; panels</li>
+<li>Experience in engineering, installing and commissioning of HVAC &amp; BMS systems for infrastructure projects like pharmaceuticals, airports, commercial buildings, hospitals</li>
+<li>Experience in the field of Industrial Automation (PLC programming/SCADA) will be added an advantage</li>
+</ul>
+<ul>
+<li>Must be a quick learner &amp; should have a keen eye for problem solving</li>
+<li>Proficient in written and verbal communication</li>
+<li>Ability to demonstrate good leadership skills</li>
+</ul>
+<p><b>Preferred</b></p>
+<p>4 to 8 years of relevant experience in Building Automation Industry, BMS Design Engineering or Industrial Automation.</p>
+<p>Johnson Controls is an equal employment opportunity and affirmative action employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, age, protected veteran status, status as a qualified individual with a disability, or any other characteristic protected by law. For more information, please view EEO is the Law. If you are an individual with a disability and you require an accommodation during the application process, please visit [www.johnsoncontrols.com/tomorrowneedsyou](http://www.johnsoncontrols.com/tomorrowneedsyou).</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1ae303a005db500c1fb31?src=adzuna]]></url>
+    <location><![CDATA[IND Bangalore D 601, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T19:06:24.921Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1ae2f78b2f45241b585fc]]></id>
+    <title><![CDATA[HVAC Equipment Service Technician 1]]></title>
+    <description><![CDATA[<h3>Job Summary</h3>
+<h3>We are seeking a skilled and customer-focused Service Engineer - HVAC to install, maintain, troubleshoot, and repair heating, ventilation, and air conditioning (HVAC) systems. The ideal candidate should possess strong technical expertise in commercial and industrial HVAC equipment and be capable of delivering quality service while ensuring customer satisfaction.</h3>
+<p>##</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Perform installation, commissioning, testing, and maintenance of HVAC systems.</li>
+<li>Diagnose and troubleshoot issues related to chillers, AHUs, FCUs, VRF/VRV systems, package units, and other HVAC equipment.</li>
+<li>Conduct preventive and corrective maintenance activities.</li>
+<li>Attend service calls and provide timely resolution of customer complaints.</li>
+<li>Prepare detailed service reports and maintenance records.</li>
+<li>Monitor system performance and recommend improvements to enhance efficiency.</li>
+<li>Ensure compliance with safety standards, company policies, and industry regulations.</li>
+<li>Coordinate with customers, contractors, and internal teams for project execution and service delivery.</li>
+<li>Manage spare parts requirements and inventory for service activities.</li>
+<li>Support warranty and annual maintenance contract (AMC) activities.</li>
+</ul>
+<h3>Required Qualifications</h3>
+<ul>
+<li>Diploma / Bachelor's Degree in Mechanical Engineering, Electrical Engineering, Refrigeration &amp; Air Conditioning, or related field.</li>
+<li>Relevant HVAC certification is preferred.</li>
+</ul>
+<h3>Required Skills</h3>
+<ul>
+<li>Strong knowledge of HVAC systems and refrigeration principles.</li>
+<li>Hands-on experience with VRF/VRV systems, chillers, cooling towers, AHUs, FCUs, and ducting systems.</li>
+<li>Ability to read technical drawings, wiring diagrams, and schematics.</li>
+<li>Knowledge of HVAC controls and building management systems (BMS).</li>
+<li>Strong troubleshooting and fault diagnosis skills.</li>
+<li>Good communication and customer-handling abilities.</li>
+<li>Proficiency in MS Office and service documentation.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1ae2f78b2f45241b585fc?src=adzuna]]></url>
+    <location><![CDATA[Ahmedabad, Gujarat]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Johnson Controls]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T19:06:23.757Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a6de7e72eb960d892f17]]></id>
+    <title><![CDATA[Asst. Manager- AHU Design]]></title>
+    <description><![CDATA[<p>###</p>
+<h3><b>Role:</b> <b> </b>Asst. Manager AHU Design Development</h3>
+<h3><b>Location:</b> Gurugram, India</h3>
+<h3><b>Full/ Part-time:</b> Full time</h3>
+<p>###</p>
+<p>###</p>
+<h3><b>Build a career with confidence</b></h3>
+<p>###</p>
+<h3>Carrier Global Corporation, global leader in intelligent climate and energy solutions is committed to creating solutions that matter for people and our planet for generations to come. From the beginning, we've led in inventing new technologies and entirely new industries. Today, we continue to lead because we have a world-class, diverse workforce that puts the customer at the center of everything we do.</h3>
+<p>###</p>
+<h3>About the role</h3>
+<p>###</p>
+<h3>Responsible for AHU design from scratch, Key component selections, Bill of materials, Fabrication drawings &amp; Panel layout.</h3>
+<p>###</p>
+<h3>JOB RESPONSIBILITIES</h3>
+<h3><i>*</i>*</h3>
+<ul>
+<li>### Responsible for AHU design from scratch, Key component selections, Bill of materials, Fabrication drawings &amp; Panel layout.</li>
+<li>### HVAC system design, simulations and Heat transfer calculations, AHU &amp; Data centre products design etc</li>
+</ul>
+<ul>
+<li>### Knowledge of Eurovent, AHRI and other international standards.</li>
+<li>### Testing and qualification of AHU, Factory witness test</li>
+</ul>
+<ul>
+<li>### Understanding of DFMEA, SFMEA, Key failures and ability to con‐duct RRCA.</li>
+<li>### Customer interface for any technical discussion, addressing design change or production / site related issues.</li>
+<li>### Knowledge of AHU selling tool development and the inputs.</li>
+<li>### Compliance &amp; Documentation: Generate data sheets, compliance statements, and material submittals matching industry codes.</li>
+</ul>
+<p>###</p>
+<h3>EDUCATION PREFERRED</h3>
+<p>###</p>
+<h3>Bachelors / Master’s Degree in Mechanical Engineering</h3>
+<p>###</p>
+<h3><b>EXPERIENCE PREFERRED</b>:</h3>
+<h3>4-8 years in Design/R&amp;D and Development of Airside products (AHU/FCU/FWU/CRAH)</h3>
+<p>###</p>
+<h3><b>Essential Competencies/ Primary Skill Set</b>:</h3>
+<ul>
+<li>### Understand HVAC and good knowledge on Airside products like Air Handling Units / Fan coil units / Fan wall units / CRAH etc.</li>
+<li>### Proficiency in psychometrics, heat load analysis, AutoCAD, and AHU selection tools.</li>
+<li>### Basic understanding on the Airside products requirements and applicable standards.</li>
+<li>### Knowledge about Eurovent and AHRI certification</li>
+</ul>
+<ul>
+<li>### Conduct thermal load calculations, airflow analysis, and capacity assessments to optimize mechanical system performance.</li>
+<li>### VAVE (Value Analysis Value Engineering) and product costing, should costing analysis</li>
+</ul>
+<ul>
+<li>### Design and drawing review, review designs/ drawings and prepare Bills of Materials.</li>
+<li>### Tracks and follow-up of all projects and provide status updates regularly.</li>
+<li>### Product Innovation – identify relevant trends in products and initiate actions.</li>
+<li>### Engage with other cross functional team for execution of the projects.</li>
+<li>### Adherence to project time schedule, risk identification &amp; mitigation.</li>
+<li>### Maintain detailed documentation, including design specifications, as-built drawings and maintenance manuals.</li>
+</ul>
+<p>### <b>Desirable Competencies/ Secondary Skill Set:</b></p>
+<ul>
+<li>### Good understanding of the manufacturing process &amp; quality control knowledge</li>
+</ul>
+<ul>
+<li>### HVAC products related codes &amp; Standards and expert in compliance process</li>
+</ul>
+<ul>
+<li>### Experience on ProE/AutoCAD</li>
+</ul>
+<ul>
+<li>### Customer interface for any technical discussion.</li>
+<li>### Ability to adapt quickly to an existing, complex environment.</li>
+<li>### undefined</li>
+</ul>
+<ul>
+<li>### undefined</li>
+</ul>
+<h3><i>*</i>*</h3>
+<h3><i>*</i>*</h3>
+<h3>Minimum Requirements</h3>
+<p>Requires theoretical to advanced knowledge obtained through a University degree, combined with experience Practical knowledge of Carrier organization, programs or systems with the ability to make enhancements and leverage in daily work University Degree or equivalent A minimum of 3 years prior relevant experience</p>
+<p>###</p>
+<h3>Benefits</h3>
+<p>###</p>
+<h3>We offer a competitive total rewards package that may include other benefits and well‑being programs.</h3>
+<ul>
+<li>### Enjoy your best years with our retirement savings plan</li>
+</ul>
+<ul>
+<li>### Have peace of mind and body with our health insurance</li>
+</ul>
+<ul>
+<li>### Make yourself a priority with flexible schedules, parental leave and our holiday purchase scheme</li>
+</ul>
+<ul>
+<li>### Drive forward your career through professional development opportunities</li>
+</ul>
+<ul>
+<li>### Achieve your personal goals with our Employee Assistance Programme</li>
+</ul>
+<p>###</p>
+<h3><b>Apply Now</b></h3>
+<p><b>Carrier is An Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or veteran status, age or any other federally protected class.</b></p>
+<p><b>Job Applicant's Privacy Notice:</b></p>
+<p>Click on this [link](https://www.corporate.carrier.com/legal/privacy-notice-job-applicant/) to read the Job Applicant's Privacy Notice</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a6de7e72eb960d892f17?src=adzuna]]></url>
+    <location><![CDATA[Gurugram, Haryana]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Carrier]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:35:10.673Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a49dd0a42f27fdf1ed70]]></id>
+    <title><![CDATA[Sr Program Specialist (Airport)]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p><b>THE FUTURE IS WHAT WE MAKE IT.</b></p>
+<p>_<b>Sr Program Specialist (Airport)</b>_</p>
+<p>_<b>Jurong, Singapore</b>_</p>
+<p>Start your career by making an impact and real connections with some of the most meaningful challenges around. When you join Honeywell, you become a member of our performance culture comprised of diverse leaders, thinkers, innovators, dreamers, and doers who are changing the future.</p>
+<p><b>Make the Best You.</b></p>
+<p>Working at Honeywell is not just creating incredible things. You will collaborate with top minds, grow through continuous learning, and benefit from an inclusive environment that rewards performance and celebrate achievements.</p>
+<p><b>Join Us and Make an Impact.</b></p>
+<p>The Senior Project Engineer is responsible for the engineering, execution, installation, testing, commissioning, and successful delivery of airport systems projects involving Airfield Ground Lighting Control &amp; Monitoring Systems (AGLCMS), Airfield Lighting Facilities (AFL), Constant Current Regulators (CCR), Emergency Response Systems (ERS), Airfield Electrical Infrastructure, and related airport systems.</p>
+<p>The role serves as the technical lead during project execution, coordinating engineering design, procurement support, site installation, system integration, FAT/SAT activities, commissioning, and handover. The Senior Project Engineer works closely with clients, airport authorities, consultants, subcontractors, and internal stakeholders to ensure projects are delivered safely, on schedule, within budget, and in accordance with ICAO, FAA, EASA, and airport authority standards.</p>
+<h3>Key Responsibilities</h3>
+<p><b>Engineering &amp; Technical Leadership</b></p>
+<ul>
+<li>Lead the detailed engineering design, review, and implementation of airport and airfield-related systems.</li>
+<li>Prepare and review:</li>
+<li>System architecture drawings</li>
+<li>Shop drawings</li>
+<li>Single-line diagrams</li>
+<li>Cable schedules</li>
+<li>Interface documents</li>
+<li>Method statements</li>
+<li>Testing and commissioning procedures</li>
+<li>Ensure compliance with:</li>
+<li>ICAO Annex 14</li>
+<li>FAA Advisory Circulars</li>
+<li>EASA Standards</li>
+<li>Airport Authority Specifications</li>
+<li>Client Technical Requirements</li>
+<li>Provide technical support throughout project lifecycle from concept to handover.</li>
+</ul>
+<p><b>Project Execution</b></p>
+<ul>
+<li>Support the Project Manager in planning and executing airport projects.</li>
+<li>Monitor project schedules and engineering deliverables.</li>
+<li>Coordinate engineering, procurement, installation, testing, and commissioning activities.</li>
+<li>Track project progress and proactively identify execution risks.</li>
+<li>Prepare weekly and monthly project reports.</li>
+<li>Participate in project review meetings and stakeholder discussions.</li>
+</ul>
+<p><b>Airport Systems Responsibilities</b></p>
+<p>Lead engineering and implementation activities for:</p>
+<p>Airfield Ground Lighting Systems (AGL)</p>
+<ul>
+<li>Runway Lighting</li>
+<li>Taxiway Lighting</li>
+<li>Stop Bars</li>
+<li>Approach Lighting Systems</li>
+<li>Airfield Guidance Signs</li>
+<li>PAPI Systems</li>
+<li>Apron Lighting Interfaces</li>
+</ul>
+<p><b>Site Installation Management</b></p>
+<ul>
+<li>Supervise subcontractors and installation teams.</li>
+<li>Verify installations comply with approved drawings and specifications.</li>
+<li>Coordinate site activities with airport operations personnel.</li>
+<li>Conduct site inspections and quality checks.</li>
+<li>Ensure work is performed safely within operational airside environments.</li>
+<li>Manage site issues, technical queries, and design clarifications.</li>
+</ul>
+<h3>Must Have</h3>
+<ul>
+<li>Degree in Electrical Engineering, Electronics Engineering, Mechatronics Engineering, Airport Engineering or related discipline.</li>
+<li>5–10 years of engineering and project execution experience.</li>
+<li>Minimum 3 years of airport or airfield systems experience.</li>
+<li>Hands-on experience in:</li>
+<li>AGLCMS</li>
+<li>AFL Systems</li>
+<li>CCR Systems</li>
+<li>Airfield Power and Lighting Infrastructure</li>
+<li>Testing &amp; Commissioning</li>
+<li>Airport Construction Projects</li>
+</ul>
+<p><b>We Value:</b></p>
+<ul>
+<li>Experience working in operational airports.</li>
+<li>Experience in greenfield or brownfield airport expansion projects.</li>
+<li>International airport project experience.</li>
+<li>Experience leading site engineers and commissioning teams.</li>
+<li>Strong technical problem-solving skills</li>
+<li>Leadership and team coordination</li>
+<li>Effective stakeholder management</li>
+</ul>
+<h3>Who We Are</h3>
+<p>The Future Is What We Make It at Honeywell. From sustainable aviation fuel and life-saving healthcare sensors to collaborating on every NASA space mission since the 1950’s, over 100 years of innovation has always been driven by an investment in our people. Learn more about Honeywell:</p>
+<p><b>Discover More</b></p>
+<p>Our focus at Honeywell is innovation that drives business, improves the bottom line and creates solutions for our customers and communities around the world. There’s a lot for you to discover. Our solutions, our case studies, our #Futureshapers, and so much more.</p>
+<p>Honeywell is an equal opportunity employer. Qualified applicants will be considered without regard to age, race, creed, color, national origin, ancestry, marital status, affectional or sexual orientation, gender identity or expression, disability, nationality, sex, religion, or veteran status.</p>
+<p>For more information on how we process your information in the job application process, please refer to [honeywell.com/us/en/privacy-statement](https://www.honeywell.com/us/en/privacy-statement).</p>
+<p>If a disability prevents you from applying for a job through our website, e-mail [accessibility@honeywell.com](mailto:accessibility@honeywell.com) No other requests will be acknowledged.</p>
+<p><b>Copyright © 2026 Honeywell International Inc.</b></p>
+<h3>Required Skills</h3>
+<ul>
+<li>AGL Control and Monitoring Systems</li>
+<li>Airfield Ground Lighting</li>
+<li>Airfield Operations Experience</li>
+<li>Aviation Standards and Compliance Knowledge</li>
+<li>Electrical Engineering</li>
+<li>Network and OT Systems</li>
+<li>Project Managment</li>
+<li>Systems Integration</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a49dd0a42f27fdf1ed70?src=adzuna]]></url>
+    <location><![CDATA[Jurong, Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>12</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:25:33.611Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a49df35f251c73e5aa1c]]></id>
+    <title><![CDATA[AI Engr II]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>As an AI Engr II here at Honeywell, you will be responsible for developing and implementing AI algorithms, models, and systems to solve complex business problems. You will collaborate with cross-functional teams to integrate AI solutions into existing systems and processes, ensuring scalability, efficiency, and robustness.</p>
+<p>In this role, you will impact the development and deployment of advanced AI solutions, contributing to Honeywell's commitment to innovation and cutting-edge technology. This position will play a key role in driving technical excellence within the organization and shaping the future of AI technology at Honeywell.</p>
+<p>At Honeywell, our people leaders play a critical role in developing and supporting our employees to help them perform at their best and drive change across the company. Help to build a strong, diverse team by recruiting talent, identifying, and developing successors, driving retention and engagement, and fostering an inclusive culture.</p>
+<h3>Responsibilities</h3>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Design and develop AI algorithms and models</li>
+<li>Collaborate with cross-functional teams to understand business requirements</li>
+<li>Implement and test AI solutions</li>
+<li>Stay updated with the latest advancements in AI technology</li>
+</ul>
+<h3>Qualifications</h3>
+<h3>YOU MUST HAVE</h3>
+<ul>
+<li>Bachelor’s degree from an accredited institution in a technical discipline such as science, technology, engineering, mathematics</li>
+<li>2+ years of experience in AI-related technology projects</li>
+<li>Proficiency in programming languages such as Python, TensorFlow, and PyTorch</li>
+</ul>
+<h3>WE VALUE</h3>
+<ul>
+<li>Master’s degree in Computer Science, Artificial Intelligence, or another related field</li>
+<li>Experience working in an agile development environment</li>
+<li>Strong problem-solving skills and attention to detail</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a49df35f251c73e5aa1c?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>29</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:25:33.398Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a49d0b25bc1316508cb3]]></id>
+    <title><![CDATA[Program Specialist I]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>As a Program Specialist I here at Honeywell, you will be responsible for supporting the planning, coordination, and execution of various CCC Projects to ensure they meet organizational goals and deliver value. You will play a key role in assisting project management activities, tracking progress and facilitating communication among stakeholders. You will play a key role in coordination with CIC leads for successful project testing (FATs) &amp; taking care of shipment &amp; dispatches from Honeywell, Factory.</p>
+<p>You will report directly to our Program Manager and you’ll work out of our Pune, India location on an On-site work schedule.</p>
+<p>In this role, you will impact the successful delivery and administration of programs that drive business objectives and enhance operational efficiency within the organization.</p>
+<h3>Responsibilities</h3>
+<h3>KEY RESPONSIBILITIES</h3>
+<ul>
+<li>Lead cross-functional coordination with procurement, planning, manufacturing, and logistics teams</li>
+<li>Assist in the planning and execution of program activities to meet defined objectives.</li>
+<li>Track program progress, prepare reports, and communicate updates to stakeholders.</li>
+</ul>
+<h3>Qualifications</h3>
+<h3>YOU MUST HAVE</h3>
+<ul>
+<li>Experience in program coordination or related roles.</li>
+<li>Strong organizational skills and attention to detail.</li>
+<li>Proficiency in program tracking tools and reporting software.</li>
+<li>Ability to collaborate effectively with cross-functional teams.</li>
+</ul>
+<h3>WE VALUE</h3>
+<ul>
+<li>Bachelor's degree in Business, Engineering, or a related field.</li>
+<li>3 years of experience in program support or administration.</li>
+<li>Good analytical skills and problem-solving ability.</li>
+<li>Ability to adapt to a dynamic work environment and manage multiple priorities.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a49d0b25bc1316508cb3?src=adzuna]]></url>
+    <location><![CDATA[Pune, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>12</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:25:33.234Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a459987e5fec77617bf3]]></id>
+    <title><![CDATA[Customer Facing Project Manager]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>The Customer Facing Project Manager will use expert skills to scope projects, develop proposal documents, generate demand for services and training as well as ensure issues are resolved and kept within budget and timeline. The Customer Facing Project Manager will be familiar with validation documents and procedures.</p>
+<p>Your prominently developed skills in business process operations and improvement activities will be on display. Bring your established record of managing multiple and competing priorities along with your proven leadership and people management skills to an established leader in the Quality Management Software industry.</p>
+<h3>Responsibilities</h3>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Deliver weekly integrated status of all project related activities – including project status, issue resolution, risk management and financial status.</li>
+<li>Conduct performance monitoring, information, and reporting; help diagnose root cause of problems.</li>
+<li>Identify and escalate critical issues in timely manner.</li>
+<li>Review documentation and deliverables from project team to ensure quality delivery of services.</li>
+<li>Ensure teams are taking corrective action as necessary to deliver complete scope, desired quality and timeliness of customer projects and strategic programs.</li>
+<li>Keep team apprised via project plans, meetings and discussion minutes of project tasks identified, tasks to be completed, and work not completed.</li>
+<li>Act as a single point of contact within the project for Support, Product Management and Research &amp; Development.</li>
+<li>Support Sparta PMO initiatives and assist with relevant SOP updates.</li>
+<li>Ensure adherence to common processes, such as:</li>
+</ul>
+<p>o     AGILE implementation methodology</p>
+<p>o    Software Development LifeCycle (SDLC)</p>
+<h3>Qualifications</h3>
+<h3>YOU MUST HAVE</h3>
+<ul>
+<li>2+ years of Project Management experience.</li>
+<li>Must have prior customer facing experience and strong communication skills (oral, written and presentation) negotiation, influencing and relationship skills along with high personal integrity, credibility, and energy.</li>
+<li>2+ years of demonstrated leadership within a matrixed organization, managing cross-divisional projects and building effective cross-functional teams and relationships.</li>
+<li>2+ years of demonstrated experience working with Project Teams defining, estimating &amp; scheduling project work to achieve project scope and ensure resource allocation is mapped to requirements.</li>
+<li>2+ years Demonstrated experience managing project financials including the PO burn rate throughout the project lifecycle.</li>
+</ul>
+<h3>WE VALUE</h3>
+<ul>
+<li>Product Life-Cycle Management (PLM) process</li>
+<li>PRIME implementation methodology</li>
+<li>Successful completion of Bachelors’ degree or relevant business / information technology or equivalent experience</li>
+<li>Experience with software implementations</li>
+<li>Strong experience with the MS Office Suite particularly Project, Excel, PowerPoint, Visio.</li>
+<li>Candidates with Salesforce experience will receive priority consideration</li>
+<li>Agile Scrum Certification</li>
+<li>Work experience in Life Sciences, Medical Device, Consumer Packaged Goods (CPG) or Discrete</li>
+<li>Manufacturing highly preferred</li>
+<li>Travel is occasional as warranted by project work; frequency will vary depending on project requirements</li>
+<li>Experience working with subcontractors during all phases of program lifecycle</li>
+<li>Experience utilizing MS Office Suite, SAP and other business tools used in the execution of subcontracts management activities</li>
+<li>Bi-lingual- Spanish</li>
+</ul>
+<p>The annual base salary range for this position is $85,600 - $106,800. Please note that this salary information serves as a general guideline. Honeywell considers various factors when extending an offer, including but not limited to the scope and responsibilities of the position, the candidate's work experience, education and training, key skills, as well as market and business considerations.</p>
+<h3>ABOUT HONEYWELL</h3>
+<p>Honeywell International Inc. (Nasdaq: HON) invents and commercializes technologies that address some of the world's most critical challenges around energy, safety, security, productivity, and global urbanization. We are a leading software-industrial company committed to introducing state-of-the-art technology solutions to improve efficiency, productivity, sustainability, and safety in high-growth businesses in broad-based, attractive industrial-end markets. Our products and solutions enable a safer, more comfortable, and more productive world, enhancing the quality of life of people around the globe. <b>Learn more</b> _(_ [_https://www.honeywell.com/us/en_](https://www.honeywell.com/us/en) _)_</p>
+<h3>THE BUSINESS UNIT</h3>
+<p>Honeywell Process Solutions (HPS) is a global leader in automation control and industrial software, providing advanced solutions that improve safety, reliability, and efficiency for process industries. HPS delivers innovative technologies and services that enable customers to optimize operations, reduce costs, and increase productivity across a wide range of sectors including oil and gas, refining, chemicals, and power generation.</p>
+<h3>BENEFITS OF WORKING FOR HONEYWELL</h3>
+<p>In addition to a competitive salary, leading-edge work, and developing solutions side-by-side with dedicated experts in their fields, Honeywell employees are eligible for a comprehensive benefits package. This package includes employer subsidized Medical, Dental, Vision, and Life Insurance; Short-Term and Long-Term Disability; 401(k) match, Flexible Spending Accounts, Health Savings Accounts, EAP, and Educational Assistance; Parental Leave, Paid Time Off (for vacation, personal business, sick time, and parental leave), and 12 Paid Holidays. <b>For more information visit:</b>[<b>Benefits at Honeywell</b>](https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbenefits.honeywell.com%2F&amp;data=05%7C02%7CChristopher.Ferguson%40Honeywell.com%7C497c7dca4f2a4518c71908deaafeff4c%7C96ece5269c7d48b08daf8b93c90a5d18%7C0%7C0%7C639136209871778591%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=tzPvcHcW%2BZj7f017Dm1hCfW7yzO6U9Hp%2F8ScMkI1tZ0%3D&amp;reserved=0)</p>
+<p>The application period for the job is estimated to be 40 days from the job posting date; however, this may be shortened or extended depending on business needs and the availability of qualified candidates. <b>Posting Date: September 8, 2026.</b></p>
+<p>_Honeywell is an equal opportunity employer. Qualified applicants will be considered without regard to age, race, creed, color, national origin, ancestry, marital status, affectional or sexual orientation, gender identity or expression, disability, nationality, sex, religion, or veteran status._ <b>Learn more</b> _(_ [_https://www.honeywell.com/us/en/company/inclusion-and-engagement_](https://www.honeywell.com/us/en/company/inclusion-and-engagement) _)_</p>
+<h3>Required Skills</h3>
+<ul>
+<li>Financial Accum</li>
+<li>Project Management</li>
+<li>Scope Management</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a459987e5fec77617bf3?src=adzuna]]></url>
+    <location><![CDATA[Wellington]]></location>
+    <country><![CDATA[NZ]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>12</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:24:25.595Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a411002c397a86087734]]></id>
+    <title><![CDATA[Advanced Data Scientist]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<h3>Key Responsibilities</h3>
+<ul>
+<li><b>Mathematical Formulation:</b> Translate ambiguous business problems into mathematically sound framework objectives and optimisation targets.</li>
+<li><b>Production-Grade Engineering:</b> Write clean, modular, and maintainable code using production-level design patterns to scale mathematical models.</li>
+<li><b>Big Data Processing:</b> Design and manage scalable data pipelines to process massive datasets efficiently for model training and inference.</li>
+<li><b>Deep Learning &amp; Vision Development:</b> Build, train, and fine-tune complex neural networks across text, audio, and visual modalities.</li>
+<li><b>Cloud Deployment:</b> Architect and deploy models to cloud environments, leveraging distributed computing and robust cloud infrastructure.</li>
+</ul>
+<p><b>Required Technical Skills &amp; Competencies</b></p>
+<p><b>1\. Tooling, Libraries &amp; Software Engineering</b></p>
+<ul>
+<li><b>Core Language:</b> Advanced proficiency in <b>Python</b> with a strict adherence to <b>Object-Oriented Programming (OOP)</b> principles, clean coding standards, and design patterns.</li>
+<li><b>Machine Learning Libraries:</b> Advanced proficiency in <b>scikit-learn (sklearn)</b> for data preprocessing, feature engineering, and baseline modelling.</li>
+<li><b>Deep Learning Frameworks:</b> Core expertise in <b>PyTorch</b> (preferred) or <b>TensorFlow</b> for building, customizing, and training deep neural networks from scratch.</li>
+<li><b>Big Data Ecosystem:</b> Experience with <b>Apache Spark (PySpark)</b> and the <b>Hadoop Ecosystem</b> (HDFS, Hive, MapReduce) for handling, transforming, and querying large-scale distributed datasets.</li>
+<li><b>Cloud Architecture:</b> Experience building and deploying scalable machine learning applications on major cloud platforms ( <b>AWS</b>, <b>Azure</b>, or <b>GCP</b>).</li>
+</ul>
+<p><b>2\. Core Mathematics &amp; First-Principles ML</b></p>
+<ul>
+<li><b>Foundational Math:</b> Solid foundation in Linear Algebra (eigenvalues, SVD, matrix decompositions), Multivariable Calculus (partial derivatives, gradients, Jacobians), and Probability Theory (Bayesian inference, probability distributions, expectation maximization).</li>
+<li><b>Machine Learning:</b> In-depth understanding of standard Machine Learning algorithms (Trees, Boosting, SVMs, GMMs) with the ability to explain the underlying loss functions and optimizations mathematically.</li>
+<li><b>Deep Foundations:</b> Thorough understanding of Multi-Layer Perceptrons (MLPs), mathematical derivation of backpropagation, hyperparameter initialization strategies (Xavier, He), optimization variants (Adam, RMSProp), and advanced regularization techniques (L1/L2, Dropout, Batch Normalization).</li>
+</ul>
+<p><b>3\. Advanced Natural Language Processing (NLP)</b></p>
+<ul>
+<li><b>Sequential Networks:</b> Hands-on experience with sequence modeling, including Word Embeddings (Word2Vec, FastText), RNNs, LSTMs, and GRUs.</li>
+<li><b>Transformer Ecosystem:</b> Deep structural knowledge of the Transformer architecture (Self-Attention math, Multi-Head mechanisms).</li>
+<li><b>Pre-trained NLP Models:</b> Experience implementing and fine-tuning encoder-only (BERT, RoBERTa) and decoder-only (GPT series) architectures.</li>
+</ul>
+<p><b>4\. Computer Vision (CV) &amp; Document AI</b></p>
+<ul>
+<li><b>Spatial Networks:</b> Deep understanding of Convolutional Neural Networks (CNNs), feature map mathematics, pooling operations, and advanced CV backbones.</li>
+<li><b>OCR &amp; Document Processing:</b> Proven track record building or customizing Optical Character Recognition (OCR) systems for complex text extraction pipelines.</li>
+<li><b>Vision Transformers:</b> Familiarity with the adaptation of attention mechanics to visual tasks (ViTs, Swin Transformers).</li>
+</ul>
+<p><b>Education &amp; Experience</b></p>
+<h3>Qualifications</h3>
+<ul>
+<li><b>Education:</b> Bachelor’s, Master's, or Ph.D. in a highly quantitative field (Mathematics, Statistics, Econometrics, Computer Science, Physics, or Operations Research).</li>
+<li><b>Experience:</b> 4 to 6 years of industry experience working as a Data Scientist or Machine Learning Engineer with a portfolio of complex multimodal projects.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a411002c397a86087734?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>29</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:23:13.339Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a38c34a3051f534e270f]]></id>
+    <title><![CDATA[Sr Advanced Software Engr]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>As a Sr IT Analyst here at Honeywell, you will lead complex, high-impact IT projects, using your expertise to provide guidance on IT strategy and drive data-informed decision-making. Your responsibilities will involve analyzing intricate IT systems, identifying areas for improvement and innovation, and offering solutions to address business challenges. By staying current with emerging IT trends and technologies, you will directly contribute to the organization's technology roadmap. Your work as a Sr IT Analyst will not only enhance operational efficiency but also maintain our competitive edge and position as a global technology leader.</p>
+<p>In this role, you will be instrumental in driving the organization's technology strategies and projects, aligning them with business objectives. Your expertise will lead to data-informed decision-making, enhancing operational efficiency, and contributing to the organization's technology roadmap. By analyzing complex IT systems and offering innovative solutions, you will play a key role in shaping the future of technology at Honeywell. Join us in this influential position, and be a driving force behind technological excellence, innovation, and the organization's continued leadership in the global technology landscape.</p>
+<h3>Responsibilities</h3>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Lead the analysis, design, and implementation of business systems</li>
+<li>Gather and document business requirements from stakeholders</li>
+<li>Collaborate with crossfunctional teams to develop technology solutions</li>
+<li>Perform system testing and ensure quality assurance</li>
+<li>Provide technical guidance and support to the team</li>
+</ul>
+<h3>Qualifications</h3>
+<h3>YOU MUST HAVE</h3>
+<ul>
+<li>5+ years of experience in IT analysis, project leadership, or related roles.</li>
+<li>Exceptional problem-solving and analytical skills.</li>
+<li>Proficiency in data analysis tools and techniques.</li>
+<li>Strong communication and collaboration abilities.</li>
+<li>Ability to adapt to changing technologies and industry trends.</li>
+</ul>
+<h3>WE VALUE</h3>
+<ul>
+<li>Bachelor's degree in Information Technology, Computer Science, or a related field.</li>
+<li>Relevant industry certifications.</li>
+<li>Experience with project management methodologies.</li>
+<li>Innovation-driven mindset.</li>
+<li>Ability to simplify complex technical concepts.</li>
+<li>Passion for staying at the forefront of IT trends.</li>
+<li>Demonstrated leadership in technology innovation and process improvement.</li>
+<li>Strong research and presentation skills.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a38c34a3051f534e270f?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:21:00.481Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a38bc31829e5a4bb3d78]]></id>
+    <title><![CDATA[Senior Application Engineering Supervisor]]></title>
+    <description><![CDATA[<h3>Key Responsibilities</h3>
+<ul>
+<li>Lead and manage engineering project execution across the SEA region for HCI products and solutions (base portfolio and NPI).</li>
+<li>Own overall project delivery performance, ensuring schedule adherence, quality standards, and customer satisfaction.</li>
+<li>Drive billability and optimize resource utilization across the regional engineering team.</li>
+<li>Develop and implement structured training and development plans for engineers aligned with business needs and emerging market demands.</li>
+<li>Mentor and coach engineering team members to enhance technical proficiency and leadership capabilities.</li>
+<li>Build a high-performance engineering team with strong domain expertise in HCI solutions.</li>
+<li>Own and drive Field Sales Lead (FSL) targets, contributing to additional order intake generated through engineering activities.</li>
+<li>Collaborate with sales teams to identify opportunities and expand the project pipeline through engineering-driven engagements.</li>
+<li>Support revenue growth by aligning engineering capabilities with business strategies.</li>
+<li>Provide technical expertise during pre-sales activities, including clarifications, proposal development, and bid submissions.</li>
+<li>Actively participate in pursuit strategies, contributing technical insights to strengthen competitive positioning.</li>
+<li>Support risk assessment and solution validation to ensure feasible and optimized proposals.</li>
+<li>Deliver technical consultancy to clients during sales pursuits, influencing decision-making through strong technical advocacy.</li>
+<li>Engage customers to understand requirements, recommend optimal solutions, and build long-term relationships.</li>
+<li>Position Honeywell solutions effectively based on client needs and industry best practices.</li>
+<li>Serve as the regional technical authority for expertise either in Data domain (MES, APM, PI) or Process domain (Optimization: APC | Simulation: OTS, HPDT, USD)</li>
+<li>Drive standardization, best practices, and innovation in simulation solutions across the SEA region.</li>
+<li>Support complex project execution with deep technical guidance and problem-solving.</li>
+<li>Act as the Voice of Customer (VoC), capturing field insights and translating them into actionable feedback for product development.</li>
+<li>Influence product roadmap and enhancements based on customer needs, market trends, and project learnings.</li>
+<li>Collaborate with global product teams to align solutions with regional requirements.</li>
+</ul>
+<p><b>Key Experience &amp; Capabilities:</b></p>
+<ul>
+<li>Bachelor’s degree in Engineering (Chemical, Process, Control Systems, or related discipline).</li>
+<li>Master’s degree or MBA is an added advantage.</li>
+<li>Minimum 6 years of experience in engineering, with a strong background in L4 data domain, or L3 process domain, or industrial software solutions.</li>
+<li>Proven experience in engineering leadership or management role, preferably managing regional or cross-functional teams.</li>
+<li>Demonstrated involvement in project delivery, proposal development, and technical sales support.</li>
+<li>Experience working in oil &amp; gas, petrochemicals, refining, or process industries preferred.</li>
+<li>Track record in customer engagement, technical consultancy, and influencing stakeholders.</li>
+</ul>
+<h3>Who We Are</h3>
+<p>The Future Is What We Make It at Honeywell. From sustainable aviation fuel and life-saving healthcare sensors to collaborating on every NASA space mission since the 1950’s, over 100 years of innovation has always been driven by an investment in our people. Learn more about Honeywell:</p>
+<p><b>Discover More</b></p>
+<p>Our focus at Honeywell is innovation that drives business, improves the bottom line and creates solutions for our customers and communities around the world. There’s a lot for you to discover. Our solutions, our case studies, our #Futureshapers, and so much more.</p>
+<p>Honeywell is an equal opportunity employer. Qualified applicants will be considered without regard to age, race, creed, color, national origin, ancestry, marital status, affectional or sexual orientation, gender identity or expression, disability, nationality, sex, religion, or veteran status.</p>
+<p>For more information on how we process your information in the job application process, please refer to[honeywell.com/us/en/privacy-statement](https://www.honeywell.com/us/en/privacy-statement).</p>
+<p>If a disability prevents you from applying for a job through our website,e-mail[accessibility@honeywell.com](mailto:accessibility@honeywell.com) No other requests will be acknowledged.</p>
+<p><b>Copyright © 2024 Honeywell International Inc.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a38bc31829e5a4bb3d78?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>12</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:20:59.644Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a325421c272396522216]]></id>
+    <title><![CDATA[Sr Channel Sales Rep]]></title>
+    <description><![CDATA[<h3>About Us</h3>
+<p>Honeywell Technologies is a global, pure-play automation company with a legacy of innovating to help solve the world’s most mission-critical challenges, enhancing the quality of life for people and communities around the world. We serve the building, industrial and process sectors with a broad portfolio of services, solutions and products, underpinned by our Honeywell Technologies Accelerator operating system and Honeywell Technologies Forge intelligence layer. By combining the deep domain expertise of our more than 50,000 employees with decades of data from our global installed base, we are uniquely positioned to lead the industrial sector’s transition from automation to autonomy.</p>
+<h3>Job Info</h3>
+<ul>
+<li>Job Identification156789</li>
+<li>Job CategorySales</li>
+<li>Posting Date09/09/2026, 01:36 AM</li>
+<li>Apply Before09/11/2026, 08:06 PM</li>
+<li>Job ScheduleFull time</li>
+<li>Locations Times Square, 10 floor, E Wing, Times Square, Mumbai, MH, 400059, IN</li>
+<li>Hire EligibilityInternal and External</li>
+<li>Relocation PackageNone</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a325421c272396522216?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:19:17.083Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6aa1a32441201781cf93ca45]]></id>
+    <title><![CDATA[Channel Sales Rep I]]></title>
+    <description><![CDATA[<h3>Job Description</h3>
+<p>As a Channel Sales Rep I here at Honeywell, you will be instrumental in driving the company's sales growth through effective channel management. Your expertise in building and nurturing relationships with channel partners will enable you to identify new business opportunities and deliver value-added solutions. By leading contract negotiations and ensuring customer satisfaction, you will play a pivotal role in driving revenue success and positioning the company as a leader in the industry.</p>
+<p>In this role, you will impact the company's success significantly. By developing and executing channel sales strategies, you will drive revenue growth and expand the company's market presence through effective collaboration with channel partners. Your ability to build strong relationships, identify new business opportunities, and deliver value-added solutions will contribute to the company's overall success and solidify its position as a leader in the industry.</p>
+<h3>Responsibilities</h3>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Develop and maintain strong relationships with channel partners</li>
+<li>Identify new business opportunities and collaborate with the sales team to deliver valueadded solutions</li>
+<li>Support the channel sales team in achieving sales targets</li>
+<li>Ensure customer satisfaction through effective account management</li>
+<li>Monitor market trends and competitor activities to identify areas for improvement and growth</li>
+</ul>
+<h3>Qualifications</h3>
+<h3>YOU MUST HAVE</h3>
+<ul>
+<li>Minimum of 0+ years of experience in account management or sales, with a proven track record of managing key accounts and driving revenue growth</li>
+<li>Strong leadership and team management skills</li>
+<li>Ability to build and maintain strong relationships with customers and internal stakeholders</li>
+<li>Strategic thinking and problem-solving abilities</li>
+<li>Proficient in CRM software and Microsoft Office Suite</li>
+</ul>
+<h3>WE VALUE</h3>
+<ul>
+<li>Bachelor's degree in Marketing, Business, or related field</li>
+<li>Proven ability to drive revenue growth and achieve sales targets</li>
+<li>Strong business acumen and understanding of market dynamics</li>
+<li>Ability to effectively manage strategic accounts and navigate complex sales cycles</li>
+<li>Customer-focused mindset with a passion for delivering exceptional service</li>
+<li>Leadership skills to inspire and motivate a high-performing team</li>
+<li>Continuous learning mindset and willingness to adapt to changing market trends</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6aa1a32441201781cf93ca45?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Honeywell]]></company>
+    <category>3</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-09-09T18:19:16.881Z]]></date>
   </job>
 </jobs>
