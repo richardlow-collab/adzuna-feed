@@ -1,6 +1,726 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <jobs>
   <job>
+    <id><![CDATA[6b2ec9a61c513e14d3d0c8e3]]></id>
+    <title><![CDATA[Commercial Manager]]></title>
+    <description><![CDATA[<p>Want to be a part of Asia Pacific &amp; Middle East's (APME) largest, most innovative, and rapidly growing data centre company?</p>
+<p>AirTrunk is a hyperscale data centre company with a powerful purpose - to scale and sustain the relentless growth of the region’s digital future. We do this by continuously redefining and delivering the digital infrastructure that meet the needs of our customers - the world’s most transformational companies. And we’re doing so sustainably, for today and tomorrow.</p>
+<p>Having opened Australia’s first and largest hyperscale data centres in 2017, we set our eyes on rapid expansion and now operate a platform of hyperscale data centres across the APME region. With backing from our investors, including Blackstone, this is just the beginning…</p>
+<p>Come join the A-Team at AirTrunk, where the cloud meets the ground.</p>
+<p><b>Your Impact</b></p>
+<p>As Commercial Manager based in our HQ in Sydney, you will report to the Senior Commercial Manager and play a key role within the Development team, leading the negotiation, execution and ongoing management of critical contracts across AirTrunk's hyperscale data centre projects. Working closely with teams and leadership across APJ, you will make your mark in a number of ways:</p>
+<ul>
+<li>You will lead complex contract negotiations, particularly MSAs with General Contractors and OSE vendors, ensuring commercial and legal positions are optimised and risk is effectively managed</li>
+</ul>
+<ul>
+<li>You will act as a trusted commercial and contractual advisor to internal stakeholders, providing clear guidance on contract terms, risk allocation and negotiation strategy</li>
+</ul>
+<ul>
+<li>You will help shape and continuously improve AirTrunk's contracting frameworks, templates, governance and procurement practices at scale</li>
+</ul>
+<h3>What you'll do</h3>
+<ul>
+<li>Lead the drafting, review, negotiation and execution of contracts, with a strong focus on risk allocation, legal robustness and commercial outcomes</li>
+</ul>
+<ul>
+<li>Drive MSA and key supplier negotiations, working closely with internal stakeholders to align on strategy, positions and approvals</li>
+</ul>
+<ul>
+<li>Manage contractual correspondence, variations, claims and dispute resolution processes where required</li>
+</ul>
+<ul>
+<li>Oversee contract governance processes, including approvals, compliance with internal frameworks and accurate documentation of negotiated positions</li>
+</ul>
+<ul>
+<li>Support purchase order and cost management workflows, ensuring alignment with contractual terms and commercial intent</li>
+</ul>
+<ul>
+<li>Provide clear, practical advice to Development, Finance and delivery teams on contractual matters, commercial risk and mitigation options</li>
+</ul>
+<ul>
+<li>Identify, assess and proactively manage contractual risks and issues across the full project lifecycle</li>
+</ul>
+<ul>
+<li>Contribute to the refinement of standard contract templates, negotiation playbooks and procurement practices to increase consistency, speed and commercial discipline</li>
+</ul>
+<h3>What you'll bring</h3>
+<ul>
+<li>Proven experience managing contracts or holding a commercial management role within complex construction, engineering or development environments</li>
+</ul>
+<ul>
+<li>Experience leading contract negotiations and managing commercial and contractual issues across the project lifecycle</li>
+</ul>
+<ul>
+<li>Certificate or degree in Engineering, Law, Quantity Surveying, Business/Commerce or a related discipline</li>
+</ul>
+<ul>
+<li>Strong commercial acumen, high attention to detail and the ability to balance risk allocation, legal robustness and practical business outcomes</li>
+</ul>
+<ul>
+<li>Excellent stakeholder management, communication and influencing skills, with the ability to provide clear advice to diverse internal teams</li>
+</ul>
+<ul>
+<li>Highly collaborative, resourceful and comfortable operating in fast-paced project environments across cultures and geographies</li>
+</ul>
+<p><b>The AirTrunk Culture</b></p>
+<p>Working at AirTrunk is a once in a lifetime opportunity to fast-track your career and amplify your impact. Whilst you’re helping scale our region’s digital future, we’ll help you Grow@Hyperscale and unleash your full potential.</p>
+<p>The pace in which we operate means you’ll feel an electric atmosphere at AirTrunk. We are a team of challengers and collaborative problem solvers who break new ground every day. We do this by living our values, going above and beyond, and being dynamic, transparent, and responsive.</p>
+<p>Every AirTrunker brings their own unique background and diverse perspective to find solutions to problems that matter. We make sure you have everything you need to make your mark and thrive in a flexible and safe working environment, where everyone feels welcome. Our benefits empower AirTrunkers to stay positively charged.</p>
+<p>Now’s your chance to [Grow@Hyperscale](mailto:Grow@Hyperscale).</p>
+<p><b><i>To all recruitment agencies: AirTrunk does not accept agency resumes. Please do not forward resumes to our jobs alias, AirTrunk employees or any other organisation location. AirTrunk is not responsible for any fees related to unsolicited resumes.</b></i></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2ec9a61c513e14d3d0c8e3?src=adzuna]]></url>
+    <location><![CDATA[North Sydney, AU]]></location>
+    <country><![CDATA[AU]]></country>
+    <remote>0</remote>
+    <company><![CDATA[AirTrunk]]></company>
+    <category>3</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T19:53:10.333Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2ec22ca79f2133a840f0e7]]></id>
+    <title><![CDATA[Database Administrator]]></title>
+    <description><![CDATA[<h3>Key Responsibilities</h3>
+<p><b>Database Administration</b></p>
+<ul>
+<li>Install, configure, upgrade and maintain database systems, including MySQL and Microsoft SQL Server.</li>
+<li>Monitor and optimise database performance, including query tuning, indexing and storage optimisation.</li>
+<li>Ensure database security, access control and compliance with corporate and regulatory requirements.</li>
+<li>Perform regular database backups, restoration and disaster recovery planning.</li>
+<li>Troubleshoot and resolve database-related incidents and outages.</li>
+<li>Manage database replication, clustering and high-availability configurations.</li>
+<li>Collaborate with developers to design and optimise database schemas.</li>
+<li>Work closely with third-party application teams and vendors to ensure system availability, security and supportability.</li>
+<li>Maintain documentation of database architecture, operational procedures and best practices.</li>
+<li>Support data migrations, system integrations and environment upgrades.</li>
+<li>Support relevant audits and compliance activities.</li>
+</ul>
+<p><b>Data Lake &amp; Object Storage Administration (MinIO / SeaweedFS)</b></p>
+<ul>
+<li>Manage and maintain object-storage platforms such as MinIO and SeaweedFS to support data-lake, backup and application workloads.</li>
+<li>Configure and administer standalone or distributed storage clusters, including erasure coding, load balancing and multi-node scaling.</li>
+<li>Design and implement bucket structures, lifecycle policies and storage tiering to optimise data organisation and storage utilisation.</li>
+<li>Manage access controls, credential rotation and API security for S3-compatible workloads.</li>
+<li>Monitor system health, storage capacity, I/O performance and cluster reliability.</li>
+<li>Implement backup, replication and disaster recovery strategies for object-storage environments.</li>
+<li>Integrate object-storage platforms with analytics applications, ETL pipelines and other application services using S3 APIs.</li>
+<li>Collaborate with data engineering teams to support data ingestion, metadata management and large-object workflows.</li>
+<li>Support audits and compliance requirements for data-lake environments.</li>
+</ul>
+<p><b>IVANTI ITSM Administration</b></p>
+<ul>
+<li>Support the administration, configuration and maintenance of the IVANTI ITSM platform.</li>
+<li>Configure and maintain ITSM modules, including Change Management, Incident Management, Asset Management and Service Requests.</li>
+<li>Support workflow configuration, reporting and system maintenance to ensure platform availability and user satisfaction.</li>
+<li>Support IVANTI integration with third-party applications and portals through APIs.</li>
+<li>Maintain Configuration Management Database (CMDB) records to ensure data accuracy and integrity.</li>
+</ul>
+<p><b>Operational Support</b></p>
+<ul>
+<li>Participate in a rotating 24×7 on-call standby roster to support critical operational incidents outside regular office hours.</li>
+<li>Provide on-site technical support across multiple locations in Singapore, where required for operational and security purposes.</li>
+<li>Provide remote technical support for overseas deployments when required.</li>
+</ul>
+<p><b>Required Qualifications &amp; Experience</b></p>
+<ul>
+<li>Bachelor’s degree in computer science, Information Technology or a related discipline, or equivalent practical experience.</li>
+<li>Proven experience in database administration or a similar technical role.</li>
+<li>Strong SQL proficiency and understanding of database design principles.</li>
+<li>Hands-on experience in database backup, recovery, troubleshooting and performance tuning.</li>
+<li>Good understanding of Linux and Windows operating systems and networking fundamentals.</li>
+<li>Experience with object-storage or S3-compatible technologies such as MinIO, SeaweedFS, AWS S3 or Ceph RGW.</li>
+<li>Familiarity with distributed storage concepts, including replication, erasure coding and cluster architecture.</li>
+</ul>
+<p><b>Preferred Skills &amp; Experience</b></p>
+<ul>
+<li>Experience deploying or administering MinIO or SeaweedFS in production environments.</li>
+<li>Knowledge of automation and scripting using Shell, Python or PowerShell.</li>
+<li>Familiarity with monitoring and observability tools such as Prometheus and Grafana.</li>
+<li>Experience with data-lake architectures, including lifecycle management, storage tiering and metadata catalogues.</li>
+<li>Exposure to data warehousing or ETL processes.</li>
+<li>Relevant database, cloud or storage certifications.</li>
+<li>Experience in IVANTI ITSM administration, configuration and integration.</li>
+</ul>
+<p><b>Key Competencies</b></p>
+<ul>
+<li>Strong analytical, troubleshooting and problem-solving skills.</li>
+<li>Good attention to detail and commitment to data accuracy.</li>
+<li>Effective communication and collaboration skills.</li>
+<li>Ability to prioritise and resolve technical incidents effectively, including during on-call support.</li>
+<li>Ability to collaborate with cross-functional teams, including developers, platform engineers, data engineers and external vendors.</li>
+</ul>
+<p><b>Tools &amp; Technologies</b></p>
+<ul>
+<li><b>Databases:</b> MySQL, Microsoft SQL Server</li>
+</ul>
+<ul>
+<li><b>Object Storage:</b> MinIO, SeaweedFS, AWS S3 and other S3-compatible platforms</li>
+</ul>
+<ul>
+<li><b>ITSM:</b> IVANTI</li>
+</ul>
+<ul>
+<li><b>Monitoring:</b> Prometheus, Grafana</li>
+</ul>
+<ul>
+<li><b>Scripting:</b> Shell, Python, PowerShell</li>
+</ul>
+<ul>
+<li><b>Operating Systems:</b> Linux, Windows</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2ec22ca79f2133a840f0e7?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T19:21:16.677Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2ebd9f6f304bfc74b794e4]]></id>
+    <title><![CDATA[Engine Field Service Technician - Level III]]></title>
+    <description><![CDATA[<h3>Job Summary</h3>
+<p>The Engine Field Service Technician – Level II is responsible for diagnosing and completing less complex repairs, maintenance and troubleshooting activities on engines and related components at customer sites.</p>
+<p>The role involves delivering timely and effective field service support, ensuring customer satisfaction, maintaining equipment reliability and adhering to Cummins' established technical, quality, health, safety and environmental standards.</p>
+<p>The position requires a foundational understanding of engine systems, the ability to use specialized diagnostic tools, and the capability to independently handle routine service and repair activities while escalating complex technical issues to senior technicians or supervisors.</p>
+<p><b>1. Key Responsibilities</b></p>
+<ul>
+<li><b>Customer Service and Engagement:</b>  Interact with customers in a courteous and professional manner, understand their service requirements, anticipate their needs and ensure prompt and effective resolution of service requests.</li>
+</ul>
+<ul>
+<li><b>Engine Diagnostics and Troubleshooting:</b>  Diagnose engine-related issues by interpreting customer complaints, following documented troubleshooting procedures and using specialized mechanical and electronic diagnostic tools.</li>
+</ul>
+<ul>
+<li><b>Field Repairs and Maintenance:</b>  Perform less complex repairs, inspections and preventive maintenance activities on engines and related components at customer locations, in accordance with established service schedules and technical standards.</li>
+</ul>
+<ul>
+<li><b>Technical Execution:</b>  Identify and arrange the required parts, tools and equipment for service activities. Execute repairs using approved procedures, service publications and technical guidelines.</li>
+</ul>
+<ul>
+<li><b>Engine Systems Understanding:</b>  Apply knowledge of mechanical, electrical and electronic engine systems, including fuel systems, exhaust, cooling, heating, driveline, aftertreatment, controls and sensors, to support effective diagnosis and repair.</li>
+</ul>
+<ul>
+<li><b>Use of Diagnostic Tools:</b>  Identify and utilize appropriate electronic service tools, hardware and software to diagnose issues, interpret diagnostic results and determine the next steps for service resolution.</li>
+</ul>
+<ul>
+<li><b>Repair Validation:</b>  Validate completed repairs by performing appropriate checks and confirming that the original customer complaint or equipment issue has been resolved.</li>
+</ul>
+<ul>
+<li><b>Technical Escalation:</b>  Escalate unresolved or complex technical issues to experienced Field Service Technicians or supervisors, ensuring proper documentation of troubleshooting activities and findings.</li>
+</ul>
+<ul>
+<li><b>Service Documentation:</b>  Maintain accurate service records, including service worksheets, timesheets, warranty claims, quality documents and technical information through prescribed forms or business systems.</li>
+</ul>
+<ul>
+<li><b>Customer Support and Service Opportunities:</b>  Identify additional service opportunities and communicate relevant recommendations to customers to support equipment performance and customer satisfaction.</li>
+</ul>
+<ul>
+<li><b>Tools and Equipment Maintenance:</b>  Maintain service vehicles, tools and diagnostic equipment in a clean, safe and operational condition.</li>
+</ul>
+<ul>
+<li><b>Health, Safety and Environmental Compliance:</b>  Follow all applicable Health, Safety and Environmental (HSE) policies, procedures and regulatory requirements. Proactively identify and report safety concerns, incidents and unsafe conditions to the supervisor and site management.</li>
+</ul>
+<ul>
+<li><b>Learning and Development:</b>  Complete all required technical and functional training in line with individual skill development needs and business requirements.</li>
+</ul>
+<p><b>Key Competencies</b></p>
+<p><b>Behavioral Competencies</b></p>
+<ul>
+<li><b>Communicates Effectively:</b>  Communicates clearly and professionally across different audiences and adapts communication approaches to meet customer and stakeholder needs.</li>
+</ul>
+<ul>
+<li><b>Customer Focus:</b>  Builds positive customer relationships and demonstrates a customer-centric approach while delivering service solutions.</li>
+</ul>
+<ul>
+<li><b>Manages Complexity:</b>  Analyzes technical information, identifies problems and applies structured problem-solving approaches to resolve service issues.</li>
+</ul>
+<ul>
+<li><b>Self-Development:</b>  Demonstrates a willingness to learn, acquire new technical skills and actively pursue opportunities for professional development.</li>
+</ul>
+<ul>
+<li><b>Develops Talent:</b>  Demonstrates a collaborative approach by sharing knowledge and supporting the development of colleagues.</li>
+</ul>
+<ul>
+<li><b>Health and Safety Fundamentals:</b>  Demonstrates proactive safety behaviors, follows established safety practices, identifies potential risks and contributes to a safe working environment.</li>
+</ul>
+<ul>
+<li><b>Values Differences:</b>  Respects diverse perspectives, backgrounds and working styles and collaborates effectively with different teams and stakeholders.</li>
+</ul>
+<p><b>Technical Competencies</b></p>
+<ul>
+<li><b>Diagnostics Application:</b>  Ability to understand customer complaints, develop troubleshooting plans, follow guided diagnostic workflows, identify failed components and validate completed repairs.</li>
+</ul>
+<ul>
+<li><b>Electronic Service Tool Application:</b>  Ability to identify and operate relevant electronic diagnostic hardware and software, interpret diagnostic outputs and determine appropriate service actions.</li>
+</ul>
+<ul>
+<li><b>Engine Systems Interactions:</b>  Foundational understanding of mechanical, electrical and electronic engine systems and their interactions, including fuel, cooling, exhaust, aftertreatment, controls and sensors.</li>
+</ul>
+<ul>
+<li><b>Product Repair and Maintenance:</b>  Ability to perform engine repairs, preventive maintenance, component replacement, disassembly and assembly activities in accordance with technical guidelines and quality standards.</li>
+</ul>
+<ul>
+<li><b>Service Documentation:</b>  Ability to accurately record customer, equipment and technical information, document troubleshooting activities and maintain service records in the designated business systems.</li>
+</ul>
+<ul>
+<li><b>Technical Escalation:</b>  Ability to recognize issues beyond the scope of expertise, seek appropriate technical support and ensure effective documentation and handover for timely resolution.</li>
+</ul>
+<p><b>3. Qualifications and Certifications</b></p>
+<ul>
+<li>Vocational diploma or equivalent technical qualification from a recognized technical institution in Mechanical, Automobile, Electrical or a relevant engineering discipline.</li>
+</ul>
+<ul>
+<li>Apprentice-trained Engine Technician qualification will be preferred.</li>
+</ul>
+<ul>
+<li>Valid local driving licence/permit is mandatory.</li>
+</ul>
+<ul>
+<li>Must meet applicable licensing and compliance requirements, including export control or sanctions-related regulations, wherever relevant.</li>
+</ul>
+<p><b>4. Skills Required</b></p>
+<ul>
+<li>Basic engine diagnostics, troubleshooting and repair skills.</li>
+</ul>
+<ul>
+<li>Working knowledge of diesel engines and related mechanical and electrical systems.</li>
+</ul>
+<ul>
+<li>Familiarity with electronic diagnostic tools and service equipment.</li>
+</ul>
+<ul>
+<li>Ability to read and interpret technical manuals, service publications, wiring diagrams and repair procedures.</li>
+</ul>
+<ul>
+<li>Understanding of preventive maintenance practices and service standards.</li>
+</ul>
+<ul>
+<li>Basic computer skills and ability to use service management systems for documentation and reporting.</li>
+</ul>
+<ul>
+<li>Good verbal and written communication skills.</li>
+</ul>
+<ul>
+<li>Customer handling and problem-solving abilities.</li>
+</ul>
+<ul>
+<li>Ability to work independently at customer sites while collaborating with senior technicians and supervisors.</li>
+</ul>
+<ul>
+<li>Strong commitment to quality, safety and customer satisfaction.</li>
+</ul>
+<p><b>5. Experience Required</b></p>
+<ul>
+<li>Basic-level experience in field service, engine maintenance, troubleshooting or repair activities.</li>
+</ul>
+<ul>
+<li>Intermediate-level knowledge of and/or hands-on experience with engine products.</li>
+</ul>
+<ul>
+<li>Prior customer service or customer-facing technical support experience.</li>
+</ul>
+<ul>
+<li>Practical exposure to engine diagnostics, preventive maintenance and repair activities will be preferred.</li>
+</ul>
+<ul>
+<li><b>DETC &amp; Power Car Knowledge:</b>  Hands-on expertise in diesel engines, auxiliary power generation, OHE workflows</li>
+</ul>
+<ul>
+<li><b>DEMU &amp; Traction Motors:</b>  Understanding of electric-diesel propulsion, bogies, gearboxes, and under-truck mechanical maintenance</li>
+</ul>
+<ul>
+<li><b>Track Machines:</b>  Experience with heavy maintenance equipment, hydraulic/pneumatic systems, and track safety protocols</li>
+</ul>
+<ul>
+<li><b>Communication Skills:</b>  Clear, precise technical reporting and coordination across field depots and administrative teams</li>
+</ul>
+<ul>
+<li><b>Customer Handling:</b>  Managing client expectations, resolving vendor/depot queries, and maintaining service standards with railway officials</li>
+</ul>
+<ul>
+<li><b>Railway Applications:</b>  Proficiency in railway segment</li>
+</ul>
+<p><b>Job</b>  Service</p>
+<p><b>Organization</b>  Cummins Inc.</p>
+<p><b>Role Category</b>  On-site with Flexibility</p>
+<p><b>Job Type</b>  Technician</p>
+<p><b>ReqID</b>  2444717</p>
+<p><b>Relocation Package</b>  Yes</p>
+<p><b>100% On-Site</b>  No</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2ebd9f6f304bfc74b794e4?src=adzuna]]></url>
+    <location><![CDATA[Bengaluru, Karnataka]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Cummins]]></company>
+    <category>5</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T19:01:51.731Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2ebd9f0e5540b77a72d9cf]]></id>
+    <title><![CDATA[Pricing Manager]]></title>
+    <description><![CDATA[<p>Being part of Cummins means working alongside today’s most innovative thinkers to solve the world’s toughest problems. We are proud to offer learning and development opportunities designed to promote individual performance and spark purpose and trust within our teams. We look to hire the best and then help you to become even better. Thank you for your interest in continuing to grow your Cummins career!</p>
+<p>We are looking for a talented Pricing manager to join our team in Tuas South, Singapore.</p>
+<p>The Pricing Manager is responsible for developing pricing for Power Generation (PG) products across the APAC region. The role combines market research, customer needs analysis, competitive intelligence, and cost and margin analysis to develop prices that strengthen market competitiveness while delivering sustainable, profitable growth.</p>
+<h3>Key Responsibilities</h3>
+<ul>
+<li>Maintains accurate pricing data in order management and rebates systems including account setup and data verification; tracks and monitors win/loss data such as requests for quotes.</li>
+</ul>
+<ul>
+<li>Produces and secures the distribution of pricing information (electronic media and catalogs) and maintains a library of analytical programs. Implements pricing changes throughout the company and the customer base.</li>
+</ul>
+<ul>
+<li>Makes pricing recommendations on new product pricing and price changes; implements and reviews price adjustments; executes pricing strategy at a new product or market segment level. Leads, manages, or participates in pricing improvement projects; develops outcome and pricing improvements.</li>
+</ul>
+<ul>
+<li>Creates reports and analysis; presents results and conclusions to managers. Provides direct and prompt assistance to customers regarding complex pricing issues through various media (phone, email, fax, letter).</li>
+</ul>
+<ul>
+<li>Maintains confidential information and manages the use of this information appropriately.</li>
+</ul>
+<ul>
+<li>Contributes to continuous improvement teams and implements new processes and programs.</li>
+</ul>
+<ul>
+<li>Coaches and mentors less experienced Pricing Analysts.</li>
+</ul>
+<ul>
+<li>Pricing Strategy</li>
+</ul>
+<ul>
+<li>Conduct market &amp; pricing analysis to facilitate pricing strategy decision for PG products in APAC, including gensets, G-drives, containerized product and integrated power solutions, and related options and accessories.</li>
+</ul>
+<ul>
+<li>Lead periodic price reviews and price adjustments and define pricing for new product introductions.</li>
+</ul>
+<ul>
+<li>Provide pricing recommendations and deal support for strategic accounts, key projects, and tenders.</li>
+</ul>
+<ul>
+<li>Market Research and Customer Needs Analysis</li>
+</ul>
+<ul>
+<li>Analyze customer requirements, purchasing behavior, value drivers, and price sensitivity across segments and channels.</li>
+</ul>
+<ul>
+<li>Monitor and track competition dynamic, build and maintain competitive price benchmarks.</li>
+</ul>
+<ul>
+<li>Translate market and customer insights into value-based pricing and positioning for each product family.</li>
+</ul>
+<ul>
+<li>Cost and Profitability Analysis</li>
+</ul>
+<ul>
+<li>Partner with various teams to analyze product costs, cost changes, and margin structures.</li>
+</ul>
+<ul>
+<li>Perform price-volume-margin analysis and scenario modeling to evaluate the profitability impact of pricing decisions.</li>
+</ul>
+<ul>
+<li>Track price realization, and margin performance, and recommend pricing actions to protect profitability.</li>
+</ul>
+<ul>
+<li>Ensure pricing supports the regional AOP targets for revenue and margin.</li>
+</ul>
+<ul>
+<li>Pricing Governance and Cross-functional Collaboration</li>
+</ul>
+<ul>
+<li>Work closely with Sales, Product Management, Finance, Supply Chain, and Marketing teams to align pricing with business strategy.</li>
+</ul>
+<ul>
+<li>Take lead in pricing realization execution &amp; governance.</li>
+</ul>
+<ul>
+<li>Communicate pricing decisions, rationale, and updates clearly to internal stakeholders.</li>
+</ul>
+<p><b>Competencies:</b></p>
+<ul>
+<li>Builds networks - Effectively building formal and informal relationship networks inside and outside the organization.</li>
+</ul>
+<ul>
+<li>Collaborates - Building partnerships and working collaboratively with others to meet shared objectives.</li>
+</ul>
+<ul>
+<li>Communicates effectively - Developing and delivering multi-mode communications that convey a clear understanding of the unique needs of different audiences.</li>
+</ul>
+<ul>
+<li>Customer focus - Building strong customer relationships and delivering customer-centric solutions.</li>
+</ul>
+<ul>
+<li>Ensures accountability - Holding self and others accountable to meet commitments.</li>
+</ul>
+<ul>
+<li>Manages ambiguity - Operating effectively, even when things are not certain or the way forward is not clear.</li>
+</ul>
+<ul>
+<li>Market Forecasting - Analyses and interprets market data from a variety of internal and external sources and modelling to formulate unbiased market projections specific to business segment.</li>
+</ul>
+<ul>
+<li>Pricing Strategy - Develops prices by aligning and building consensus with key stakeholders across functions to achieve business targets.</li>
+</ul>
+<ul>
+<li>Translating Relevant Market Data - Collects and categorizes customer voices and market information by leveraging appropriate research tools and techniques; analyses research findings to identify opportunities to deliver customer solutions.</li>
+</ul>
+<ul>
+<li>Values differences - Recognizing the value that different perspectives and cultures bring to an organization.</li>
+</ul>
+<p><b>Education, Licenses, Certifications:</b></p>
+<ul>
+<li>College, university, or equivalent degree in Finance, Marketing, Strategy, Accounting or a related subject required.</li>
+</ul>
+<ul>
+<li>This position may require licensing for compliance with export controls or sanctions regulations.</li>
+</ul>
+<ul>
+<li>Intermediate level of relevant work experience required.</li>
+</ul>
+<p><b>Job</b>  Marketing</p>
+<p><b>Organization</b>  Cummins Inc.</p>
+<p><b>Role Category</b>  On-site with Flexibility</p>
+<p><b>Job Type</b>  Exempt - Experienced</p>
+<p><b>ReqID</b>  2442548</p>
+<p><b>Relocation Package</b>  No</p>
+<p><b>100% On-Site</b>  No</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2ebd9f0e5540b77a72d9cf?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Cummins]]></company>
+    <category>1</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T19:01:51.706Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2ebb19169ac65542333c1b]]></id>
+    <title><![CDATA[Senior/Executive, Asset Management, Logistics (Based in Singapore)]]></title>
+    <description><![CDATA[<h3>The Role</h3>
+<p>This position will be part of Mapletree Logistics Trust (MLT), supporting the Asset Management department to formulate and execute asset management strategies and plans for the real estate portfolio, including marketing strategies to optimise income and realise the highest value of Logistics assets.</p>
+<h3><b>Job Responsibilities</b></h3>
+<ul>
+<li>Manage the operational performance of assigned assets.</li>
+<li>Handle leasing activities of assigned assets.</li>
+<li>Formulate and execute strategies and plans to optimise income.</li>
+<li>Undertake ad hoc projects relating to asset enhancement, divestment evaluation and market research.</li>
+</ul>
+<h3>Job Requirements</h3>
+<ul>
+<li>Degree in Real Estate, Finance, Business or any related discipline.</li>
+<li>At least 1 to 2 years of relevant working experience.</li>
+<li>Must be comfortable with numbers, proficient in Excel.</li>
+<li>Ability to think out of the box.</li>
+<li>Posseses CEA-registered Real Estate Salesperson (RES) will be a bonus.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2ebb19169ac65542333c1b?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Mapletree]]></company>
+    <category>10</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T18:51:05.064Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2eb9037c6f78ef32e1c9c5]]></id>
+    <title><![CDATA[Data Centre Engineering Operations Engineer, Data Centre Engineering Operations engineer]]></title>
+    <description><![CDATA[<p>AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.</p>
+<p>You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.</p>
+<p>AWS Infrastructure Operations is hiring a Data Center Engineering Operations Engineer to maintain and operate the critical infrastructure that keeps AWS's global cloud running 24/7.</p>
+<h3>What You'll Do</h3>
+<p>1/ Manage day-to-day engineering operations of data center critical infrastructure 2/ Plan and execute corrective and preventative maintenance 3/ Respond to facility incidents as a first responder 4/ Supervise specialist vendors and contractors 5/ Drive operational excellence across safety, security, availability, and cost 6/ Develop into a subject matter expert for your facility</p>
+<h3>What You'll Need</h3>
+<p>1/ Experience in critical facilities management 2/ Strong technical understanding of data center systems 3/ Results-driven mindset with a focus on continuous improvement Why It Matters: You're not just maintaining a building — you're ensuring the reliability of infrastructure that millions of AWS customers depend on every day.</p>
+<p>Key job responsibilities The Data Center Engineering Operation Engineer is responsible for ensuring that all electrical, mechanical, and fire/life safety equipment within the data center is operating within contract parameters within facilities. Often this will be including risk management and mitigation, corrective and preventative maintenance of critical infrastructure, vendor management and metric reporting.</p>
+<ul>
+<li>Act as the site primary point of contact for internal and external stakeholders involving communication and relationship management.</li>
+<li>Meet daily hours of operations, on call requirements and response during rotations.</li>
+<li>Manage minor and major planned and unplanned site works for critical infrastructure, with a solid understanding of the works involved, risks, mitigation and seeking approvals within relevant SLA’s as required.</li>
+<li>Responsible for the on-site management of contractors, sub-contractors and vendors, ensuring that all work performed is in accordance with established practices, procedures &amp; local legislation.</li>
+<li>Establish performance benchmarks, conduct analysis, and prepare reports on all aspects of the data center facility infrastructure operations and maintenance.</li>
+<li>Generate change management requests &amp; incident management tickets for DCEO activities.</li>
+<li>Work with DCO managers (IT), Networking, Logistics, Safety, Security and other business leaders and operating partners to coordinate projects, manage capacity, and optimize plant safety, performance, reliability, sustainability and efficiency.</li>
+<li>Establish documentation relevant to technical support of business &amp; facility operations.</li>
+<li>Drive &amp; implement projects to increase current facility capacity, efficiency, sustainability &amp; reliability.</li>
+<li>Assist in recruiting efforts.</li>
+<li>Support operating partners in the resolution of any infrastructure engineering issues</li>
+</ul>
+<p>A day in the life In day today scale, you will be involved in:</p>
+<ul>
+<li>Troubleshoot facility and rack-level events within internal Service Level Agreements (SLA).</li>
+<li>Perform rack installs, rack decommissioning, and facility MEP management.</li>
+<li>Provide operational readings and key performance indicators to make sure uptime is maintained</li>
+<li>Responsible for the on-site management of contractors, sub-contractors and vendors, ensuring that all work performed is in accordance with established practices, procedures &amp; local legislation.</li>
+<li>Performance and oversight of maintenance and operations on all electrical, mechanical, and fire/life safety equipment within the data center.</li>
+<li>Work schedule changes depending on specific site needs. Shifts can be up to 12-hours and may rotate on a predefined schedule. Some locations have on-call rotations.</li>
+</ul>
+<p>About the team About AWS Diverse Experiences Amazon values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying.</p>
+<p>Why AWS Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.</p>
+<p>Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there’s nothing we can’t achieve.</p>
+<p>Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.</p>
+<p>Mentorship and Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.</p>
+<h3>Basic Qualifications</h3>
+<ul>
+<li>2+ years of relevant work experience</li>
+<li>Experience in relevant work</li>
+<li>Can bend or twist the body into unusual positions while working</li>
+<li>Can use hands to manipulate small wires and objects</li>
+<li>Can walk on job sites in uneven terrain</li>
+<li>Can work at heights and from ladders</li>
+<li>Experience in vendor management</li>
+<li>Diploma in electrical/Mechanical engineering with Min 8 years experience</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>4+ years of data center engineering experience</li>
+<li>Bachelor's degree in Electrical Engineering, Mechanical Engineering, or a related field</li>
+<li>Knowledge of network design and layout as well as low voltage (copper/ fiber) cabling</li>
+<li>Experience in data center engineering</li>
+<li>Can perform physical tasks all day without becoming overly tired</li>
+<li>Knowledge of electrical systems in critical Data Center operations that include but are not limited to utility substation feeds, transformers, switchgear, VFI Class UPS, DRUPS, PDUs, ATS, STS, SLA/VRLA batteries and associated systems, diesel/gas turbine generators and related fuel systems, Surge Suppression, Active Harmonic Filtering, battery monitoring systems, branch circuit monitoring systems or SCADA systems</li>
+<li>Knowledge of mission critical systems (data centers, hospitals, power plants, military facilities, etc.)</li>
+<li>Experience in operations and on-call support for data center facilities, mission critical plants, or production facilities</li>
+</ul>
+<p>Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit [https://amazon.jobs/content/en/how-we-hire/accommodations](https://amazon.jobs/content/en/how-we-hire/accommodations) for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2eb9037c6f78ef32e1c9c5?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Amazon Web Services]]></company>
+    <category>2</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T18:42:11.394Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2eb8f59ac82dc6a4c834e4]]></id>
+    <title><![CDATA[APAC Warehouse Manager]]></title>
+    <description><![CDATA[<p>AWS Infrastructure Services owns the design, planning, delivery, and operation of all AWS global infrastructure. In other words, we’re the people who keep the cloud running. We support all AWS data centers and all of the servers, storage, networking, power, and cooling equipment that ensure our customers have continual access to the innovation they rely on. We work on the most challenging problems, with thousands of variables impacting the supply chain — and we’re looking for talented people who want to help.</p>
+<p>You’ll join a diverse team of software, hardware, and network engineers, supply chain specialists, security experts, operations managers, and other vital roles. You’ll collaborate with people across AWS to help us deliver the highest standards for safety and security while providing seemingly infinite capacity at the lowest possible cost for our customers. And you’ll experience an inclusive culture that welcomes bold ideas and empowers you to own them to completion.</p>
+<p>Key job responsibilities Key job responsibilities</p>
+<ul>
+<li>Drive vendor operational excellence across end-to-end warehousing workflow</li>
+<li>Maintain and optimize KPIs and operational metrics to track warehousing performance</li>
+<li>Manage escalations promptly through Root Cause Corrective Action (RCCA) identification and effective communication</li>
+<li>Analyze operational data to improve service levels, efficiency, and process flows</li>
+</ul>
+<p>Tactical/Strategic Activities:</p>
+<ul>
+<li>Mitigate operational risk and develop Business Continuity Planning (BCP)</li>
+<li>Automate dashboard and metric reporting</li>
+<li>Develop and review SOPs to streamline workflow</li>
+<li>Lead business reviews with vendors and stakeholders to drive continuous improvement</li>
+<li>Collaborate with cross-functional teams to achieve organizational goals</li>
+</ul>
+<h3>Basic Qualifications</h3>
+<ul>
+<li>5+ years of procurement, supply chain, inventory management, contract management, lease administration or operations experience</li>
+<li>5+ years of relevant strategic sourcing including vendor negotiations, global contract management, process improvement, operational and financial analysis experience</li>
+<li>Bachelor's degree in Supply Chain, Business, Engineering, Finance, or a related technical field</li>
+<li>Experience in procurement, supply chain, inventory management, contract management, lease administration or operations</li>
+<li>Experience in strategic sourcing including vendor negotiations, global contract management, process improvement, operational and financial analysis</li>
+<li>Experience with data analysis tools such as Advanced Excel, SQL, Tableau, Python</li>
+<li>Experience in global supply chain management, managing cross-functional teams in a fast-paced consumer electronics product company</li>
+</ul>
+<h3>Preferred Qualifications</h3>
+<ul>
+<li>4+ years of program, project, product management, or leading a product implementation process experience</li>
+<li>Master's degree in Business Administration, Finance, Economics, Computer Science, or a related field</li>
+<li>Experience in program, project, product management, or leading a product implementation process</li>
+<li>Experience in data centers, infrastructure service providers, or related technology companies</li>
+</ul>
+<p>Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit [https://amazon.jobs/content/en/how-we-hire/accommodations](https://amazon.jobs/content/en/how-we-hire/accommodations) for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2eb8f59ac82dc6a4c834e4?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Amazon Web Services]]></company>
+    <category>10</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T18:41:57.917Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2eb2424efd57b92f0a0054]]></id>
+    <title><![CDATA[Assistant Manager - Key Account Sales]]></title>
+    <description><![CDATA[<p>We are seeking an energetic Assistant Manager – Key Account Sales to manage and expand strategic B2B ITES accounts in Jaipur and surrounding regions. You will build strong client relationships, deliver tailored electrical and digital solutions, achieve revenue targets, and collaborate with cross‑functional teams to ensure seamless project execution.</p>
+<h3>Responsibilities</h3>
+<ul>
+<li>Identify, acquire and nurture key B2B ITES accounts in Jaipur and nearby territories.</li>
+<li>Develop and execute account plans to meet or exceed sales targets.</li>
+<li>Conduct product presentations and solution demos for senior client stakeholders.</li>
+<li>Negotiate contracts, pricing and service agreements in line with company policies.</li>
+<li>Coordinate with engineering, delivery and support teams for seamless project execution.</li>
+<li>Monitor account performance, forecast sales, and report pipeline status to senior management.</li>
+<li>Resolve client issues promptly to maintain high customer satisfaction.</li>
+<li>Analyze market trends and competitor activities to recommend strategic actions.</li>
+<li>Participate in trade shows, industry events and networking activities to enhance brand visibility.</li>
+<li>Maintain accurate CRM records and ensure compliance with internal processes.</li>
+</ul>
+<h3>Qualifications</h3>
+<ul>
+<li>Bachelor's degree in Engineering (B.Tech) or Science (B.Sc).</li>
+<li>3–4 years of proven B2B sales experience, preferably in ITES or related technology sectors.</li>
+<li>Demonstrated success in managing key accounts and achieving revenue growth.</li>
+<li>Strong understanding of electrical and digital system solutions (advantageous).</li>
+<li>Excellent communication, negotiation and presentation skills.</li>
+<li>Ability to travel within Jaipur and nearby territories as required.</li>
+<li>Proficiency with CRM tools and MS Office suite.</li>
+<li>Result‑oriented mindset with strong analytical and problem‑solving abilities.</li>
+<li>Team player who can collaborate effectively across functions.</li>
+<li>Fluency in English and Hindi.</li>
+</ul>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2eb2424efd57b92f0a0054?src=adzuna]]></url>
+    <location><![CDATA[Jaipur, IN]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Legrand]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T18:13:22.510Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b2eb2429e07ae32502461fb]]></id>
+    <title><![CDATA[Sales Executive]]></title>
+    <description><![CDATA[<h3>JOB PURPOSE</h3>
+<p>Support the sales teams in identifying business opportunities, prospecting, and scheduling meetings throughout the sales process. Aim for optimizing the use and control of sales effectiveness and for contributing to maximize business opportunities and leverage sales.</p>
+<h3>KEY RESPONSIBILITIES</h3>
+<p><b>Data Collection and Analysis</b> Collate and analyze data using preset tools, methods, and formats. Involves working independently.</p>
+<p><b>Sales Opportunities Creation</b> Identify potential customers by obtaining information, referrals, and recommendations from existing customers.</p>
+<p><b>Document Preparation</b> Organize and prepare complex documents using a variety of applications for technology devices, such as standard office software. Also responsible for gathering and summarizing data for special reports.</p>
+<h3>KEY COMPETENCIES</h3>
+<p><b>Ensures Accountability</b> Holds self and others accountable to meet commitments. For example, accepts responsibility for own work, both successes and failures. Handles fair share and does not make excuses for problems. Usually meets commitments to others.</p>
+<p><b>Communicates Effectively</b> Develops and delivers multi-mode communications that convey a clear understanding of the unique needs of different audiences. For example, listens attentively and takes an interest. Keeps others well informed; conveys information clearly, concisely, and professionally when speaking or writing.</p>
+<p><b>Plans and Aligns</b> Plans and prioritizes work to meet commitments aligned with organizational goals. For example, outlines clear plans that put actions in a logical sequence; conveys some time frames. Aligns own work with relevant workgroups. Takes some steps to reduce bottlenecks and speed up the work.</p>
+<h3>KEY SKILLS</h3>
+<p><b>Computer Skills</b> Works with full competence to understand and effectively use standard office equipment and standard software packages to support business processes. Typically works without supervision and may provide technical guidance.</p>
+<p><b>Expands the Service</b> Works at an intermediate level to grow the value of the account through cross-sell and up-sell opportunities. Typically works with guidance.</p>
+<p><b>Service Into Sales</b> Works at an intermediate level to recognize sales opportunities during service interactions to enhance overall customer service. Typically works with guidance.</p>
+<h3>Responsibilities</h3>
+<p>Candidate must accomplish the assigned sales target on monthly, quarterly and yearly basis.</p>
+<p>Channel Management, product approval.</p>
+<h3>Qualifications</h3>
+<p>Candidate minimum qualification should be B. Tech Electrical.</p>
+<p>Should have at least 3 years of work experience in the electrical industries.</p>
+<p>Should have basic knowledge of Protection and wiring devices.</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2eb2429e07ae32502461fb?src=adzuna]]></url>
+    <location><![CDATA[Uttar Pradesh, IN]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Legrand]]></company>
+    <category>3</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-25T18:13:22.206Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b2d7372f44fefcd3a740637]]></id>
     <title><![CDATA[Cybersecurity Technical Lead - SOAR & AI]]></title>
     <description><![CDATA[<ul>
@@ -65,6 +785,7 @@
 <li><b>Collaborative and Fast-Paced Environment, Passionate and High Performing Team!</b></li>
 <li><b>Complex technical environment with both legacy and emerging technology</b></li>
 </ul>
+<p>###</p>
 <h3><b>About us;</b></h3>
 <p>Established in 2007, CDC Data Centres is Australia’s leading operator of sovereign, secure, world-class data centre facilities. Headquartered in Canberra with multiple facilities in the ACT, NSW, VIC and New Zealand, CDC’s diversified operations provide secure data centre configurations that support co-location, containerised and hyperscale compute environments with all campuses interconnected with high-speed carrier grade networks.</p>
 <p>At CDC we are passionate about creating an inclusive workplace that promotes and values diversity. We believe that everyone’s unique experiences enable us to deliver meaningful benefits for our people, our clients and communities. Our mission is to attract, retain and grow the world’s best data centre team. Our people are responsive, innovative and trusted in supporting our customers. Together, we configure the landscape to meet the security, reliability, connectivity and sustainability needs for today and tomorrow.</p>
@@ -184,6 +905,7 @@
 <ul>
 <li><b>Complex technical environment with both legacy and emerging technology</b></li>
 </ul>
+<p>###</p>
 <h3><b>About us;</b></h3>
 <p>Established in 2007, CDC Data Centres is Australia’s leading operator of sovereign, secure, world-class data centre facilities. Headquartered in Canberra with multiple facilities in the ACT, NSW, VIC and New Zealand, CDC’s diversified operations provide secure data centre configurations that support co-location, containerised and hyperscale compute environments with all campuses interconnected with high-speed carrier grade networks.</p>
 <p>At CDC we are passionate about creating an inclusive workplace that promotes and values diversity. We believe that everyone’s unique experiences enable us to deliver meaningful benefits for our people, our clients and communities. Our mission is to attract, retain and grow the world’s best data centre team. Our people are responsive, innovative and trusted in supporting our customers. Together, we configure the landscape to meet the security, reliability, connectivity and sustainability needs for today and tomorrow.</p>
@@ -1807,7 +2529,7 @@
 <p><b>Relocation Package</b>  Yes</p>
 <p><b>100% On-Site</b>  No</p>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b2d6c29b76a1a52fc523a84?src=adzuna]]></url>
-    <location><![CDATA[Greater Noida, IN]]></location>
+    <location><![CDATA[Greater Noida, Uttar Pradesh]]></location>
     <country><![CDATA[IN]]></country>
     <remote>0</remote>
     <company><![CDATA[Cummins]]></company>
@@ -2700,6 +3422,214 @@
     <date><![CDATA[2026-12-24T18:33:05.946Z]]></date>
   </job>
   <job>
+    <id><![CDATA[6b2d62a1ddf93b0572df3af8]]></id>
+    <title><![CDATA[Manager/ Sr. Manager - HVAC National Accounts]]></title>
+    <description><![CDATA[<h3>About the role</h3>
+<p>this role would be responsible to drive revenue growth and profitability for Carrier India's HVAC business by developing and managing strategic key accounts, generating large project opportunities, influencing consultants and decision-makers, and ensuring successful execution of sales strategies across assigned national accounts.</p>
+<h3>Key Responsibilities</h3>
+<p><b>Strategic Account Management</b></p>
+<ul>
+<li>Manage and grow relationships with assigned National and Key Accounts.</li>
+<li>Develop annual account plans with revenue, margin, and market share objectives.</li>
+<li>Build executive-level relationships with CXOs, Facility Heads, Procurement Teams, Engineering Heads, Project Directors, and Consultants.</li>
+<li>Identify opportunities across customer locations and business units.</li>
+</ul>
+<p><b>Business Development</b></p>
+<ul>
+<li>Generate sales for Carrier's HVAC portfolio</li>
+<li>Create and maintain opportunity pipelines.</li>
+<li>Drive specification and product approvals with consultants and end-users.</li>
+</ul>
+<p><b>Project Sales Management</b></p>
+<ul>
+<li>Lead the complete sales cycle from opportunity identification to order closure.</li>
+<li>Prepare techno-commercial proposals.</li>
+<li>Participate in tendering and contract negotiations.</li>
+<li>Coordinate with application engineering, estimation, legal, finance, and operations teams.</li>
+</ul>
+<p><b>Stakeholder Engagement</b></p>
+<ul>
+<li>Engage regularly with:Real Estate Developers</li>
+<li>BFSI Customers</li>
+<li>IT/ITeS Companies</li>
+<li>Hospitals</li>
+<li>Pharma Companies</li>
+<li>Manufacturing Organizations</li>
+<li>Central and State Government Organizations</li>
+</ul>
+<p>Collaborate with MEP consultants, architects, project management consultants (PMCs), and EPC contractors. <b>Revenue &amp; Profitability Management</b></p>
+<ul>
+<li>Achieve annual booking, billing, and collection targets.</li>
+<li>Maintain target gross margins.</li>
+<li>Forecast monthly and quarterly business accurately.</li>
+<li>Track project profitability and risk exposure.</li>
+</ul>
+<p><b>Cross-Functional Coordination</b></p>
+<ul>
+<li>Coordinate with:Service Operations</li>
+<li>Supply Chain</li>
+<li>Project Execution</li>
+<li>Finance</li>
+<li>Product Management</li>
+</ul>
+<p>Ensure smooth project handover after order booking. <b>Customer Retention &amp; Growth</b></p>
+<ul>
+<li>Increase wallet share in existing accounts.</li>
+<li>Drive retrofit and replacement opportunities.</li>
+<li>Promote Carrier service contracts and lifecycle solutions.</li>
+<li>Monitor customer satisfaction and resolve escalations.</li>
+</ul>
+<h3>Benefits</h3>
+<p>We offer a competitive total rewards package that may include other benefits and well‑being programs. Offerings vary by role and location and are designed to support employees’ health, security, and success.</p>
+<p><b>Equal Treatment and Non-Discrimination</b></p>
+<p>Carrier is committed to equal treatment and non-discrimination principles. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, or disability, or any other applicable protected class.</p>
+<p><b>Job Applicant Privacy Notice</b></p>
+<p>Please review Carrier’s [<b>Job Applicant Privacy Notice</b>](https://www.corporate.carrier.com/legal/privacy-notice-job-applicant/) ,</p>
+<p><b>Use of AI in Recruitment</b></p>
+<p>Technology enabled tools may support parts of the recruitment process, with oversight by people.</p>
+<p><b>Apply Now!</b></p>
+<p><b>Carrier is An Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or veteran status, age or any other federally protected class.</b></p>
+<p><b>Job Applicant's Privacy Notice:</b></p>
+<p>Click on this [link](https://www.corporate.carrier.com/legal/privacy-notice-job-applicant/) to read the Job Applicant's Privacy Notice</p>
+<h3>Share This Job</h3>
+<ul>
+<li>[X](https://x.com/intent/post?text=Manager%2f&amp;#x2B;Sr.&amp;#x2B;Manager&amp;#x2B;-&amp;#x2B;HVAC&amp;#x2B;National&amp;#x2B;Accounts%c2%a0%c2%a0&amp;url=https://jobs.carrier.com/en/job/mumbai/manager-sr-manager-hvac-national-accounts/29289/104976801456?utm_source=twitter.com%26utm_medium=social_post%26utm_campaign=Carrier_social)</li>
+</ul>
+<ul>
+<li>[Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fjobs.carrier.com%2fen%2fjob%2fmumbai%2fmanager-sr-manager-hvac-national-accounts%2f29289%2f104976801456%3futm_source%3dfacebook.com%26utm_medium%3dsocial_post%26utm_campaign%3dCarrier_social)</li>
+</ul>
+<ul>
+<li>[LinkedIn](http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fjobs.carrier.com%2fen%2fjob%2fmumbai%2fmanager-sr-manager-hvac-national-accounts%2f29289%2f104976801456%3futm_source%3dlinkedin.com%26utm_medium%3dsocial_post%26utm_campaign%3dCarrier_social&amp;title=Manager%2f&amp;#x2B;Sr.&amp;#x2B;Manager&amp;#x2B;-&amp;#x2B;HVAC&amp;#x2B;National&amp;#x2B;Accounts%c2%a0%c2%a0)</li>
+</ul>
+<ul>
+<li>[Email](/cdn-cgi/l/email-protection#cdf2beb8afa7a8aeb9f080aca3acaaa8bfe8ff8be8fffd9ebfe3e8fffd80aca3acaaa8bfe8fffde0e8fffd859b8c8ee8fffd83acb9a4a2a3aca1e8fffd8caeaea2b8a3b9bee88effe88cfde88effe88cfdebaca0bdf6afa2a9b4f0a5b9b9bdbee8feace8ffabe8ffaba7a2afbee3aeacbfbfa4a8bfe3aea2a0e8ffaba8a3e8ffaba7a2afe8ffaba0b8a0afaca4e8ffaba0aca3acaaa8bfe0bebfe0a0aca3acaaa8bfe0a5bbacaee0a3acb9a4a2a3aca1e0acaeaea2b8a3b9bee8ffabfff4fff5f4e8ffabfcfdf9f4fafbf5fdfcf9f8fbe8feabb8b9a092bea2b8bfaea8e8fea9a8a0aca4a1e8fffbb8b9a092a0a8a9a4b8a0e8fea9bea2aea4aca192bda2beb9e8fffbb8b9a092aeaca0bdaca4aaa3e8fea98eacbfbfa4a8bf92bea2aea4aca1)</li>
+</ul>
+<p>Explore Location</p>
+<h3>Explore Jobs at Carrier</h3>
+<ul>
+<li>[Featured Jobs](#featured-jobs-tab)</li>
+</ul>
+<ul>
+<li>[Recently Viewed Jobs](#recently-viewed-jobs-tab)</li>
+</ul>
+<ul>
+<li>[Saved Jobs](#saved-jobs-tab)</li>
+</ul>
+<p>You currently have no recently viewed jobs.</p>
+<p>You currently have no recently viewed jobs.</p>
+<h3>Explore More at Carrier</h3>
+<h3>Inclusion</h3>
+<p>Carrier remains steadfast in our goal to create a workplace that is truly and genuinely inclusive, and where all employees feel like they <b>_belong</b>.</p>
+<h3>Carrier Business Services</h3>
+<p>Explore Careers in Carrier Business Services.</p>
+<h3>Who We Are: About Carrier</h3>
+<p>For over a century we have led the way. Today, we're redefining what's possible. We are the new Carrier.</p>
+<h3>Carrier Unscripted: Why Employees Love Carrier</h3>
+<p>There's no script for changing the world. Hear what current employees have to say about working with Carrier.</p>
+<h3>Work With Us - Why Carrier?</h3>
+<p>Learn more about working at Carrier.</p>
+<p>[](https://www.corporate.carrier.com/careers/work-with-us/)</p>
+<h3>Get Job Alerts</h3>
+<p>Sign up below to receive job alerts, our monthly newsletter and advice from our recruiters straight to your inbox.</p>
+<p>Sign Up</p>
+<h3>Check Application Status</h3>
+<p>Already applied for a job at Carrier? Log in to check your application's status.</p>
+<h3>Join Our Talent Community</h3>
+<p>Not seeing the right role right now? Join our Talent Community and be the first to hear about new opportunities.</p>
+<h3>WORKPLACE NOTICES</h3>
+<ul>
+<li>[EEO is the Law](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.EEO%20is%20the%20Law.English%20(002).pdf)</li>
+</ul>
+<ul>
+<li>[EEO is the Law - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.EEO%20is%20the%20Law.Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[OFCCP EEO Supplement](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.OFCCP_EEO_Supplement_English.pdf)</li>
+</ul>
+<ul>
+<li>[OFCCP EEO Supplement - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.OFCCP_EEO_Supplement_Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[E-Verify Participation](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.E-Verify%20Participation.English%20(003).pdf)</li>
+</ul>
+<ul>
+<li>[E-Verify Participation - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.E-Verify%20Participation.Spanish.pdf)</li>
+</ul>
+<ul>
+<li>[FMLA Pay Transparency](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.FMLA.pdf)</li>
+</ul>
+<ul>
+<li>[Right to Work](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.Right%20to%20Work_English.pdf)</li>
+</ul>
+<ul>
+<li>[Right to Work - en Español](https://tbcdn.talentbrew.com/company/1566/v1_0/img/Poster.Right%20to%20Work_English.pdf)</li>
+</ul>
+<ul>
+<li>[Request an Accommodation](/cdn-cgi/l/email-protection#d497b5a6a6bdb1a6fa86b1b7a6a1bda0bdbab394b7b5a6a6bdb1a6fab7bbb9)</li>
+</ul>
+<ul>
+<li>[Candidate Account Assistance](/cdn-cgi/l/email-protection#5f3c3e2d2d363a2d712d3a3c2d2a362b3631381f3c3e2d2d363a2d713c3032)</li>
+</ul>
+<ul>
+<li>[Twitter](https://twitter.com/carrier)</li>
+</ul>
+<ul>
+<li>[Facebook](https://www.facebook.com/CarrierGlobal/)</li>
+</ul>
+<ul>
+<li>[Instagram](https://www.instagram.com/carrier/)</li>
+</ul>
+<ul>
+<li>[Our Company ](https://corporate.carrier.com/our-company)</li>
+</ul>
+<ul>
+<li>[Corporate Responsibility](https://corporate.carrier.com/corporate-responsibility/)</li>
+</ul>
+<ul>
+<li>[News](https://www.corporate.carrier.com/news/)</li>
+</ul>
+<ul>
+<li>[Our Segments](https://corporate.carrier.com/our-segments/)</li>
+</ul>
+<p>&amp;copy; 2026 Carrier. All Rights Reserved.</p>
+<ul>
+<li>[Privacy Notice](https://corporate.carrier.com/legal/privacy-notice/)</li>
+</ul>
+<ul>
+<li>[Sitemap](/sitemap)</li>
+</ul>
+<ul>
+<li>[Terms of Use](https://corporate.carrier.com/legal/terms-of-use/)</li>
+</ul>
+<ul>
+<li>[Cookie Preference](/cookie-management)</li>
+</ul>
+<p>By submitting the form, I understand that my data will be processed according to the [Job Applicant Privacy Notice](https://www.carrier.com/us/en/privacy-notice-job-applicant/) to reply to my request and receive a notification for the posted job updates in my selected categories.</p>
+<h3>Job Alerts</h3>
+<p>Email Address</p>
+<p>First Name</p>
+<p>Last Name</p>
+<p>Areas of InterestSelect a category, location, or category/location pair, and click "Add" to create your job alert. Sign up for multiple categories/locations to stay on top of all the latest opportunities at Carrier.Job CategorySelect a Job CategoryAdministrationAftermarket &amp; ServiceDigital TechnologyEarly CareersEH&amp;SEngineeringFinanceGeneral ManagementHuman ResourcesLegalMarketing &amp; CommunicationsOperationsQualityRemoteSalesStrategic PlanningSupply Chain</p>
+<p>Location</p>
+<p>Add</p>
+<ul>
+<li>Sales, Mumbai, Maharashtra, India[Remove](#)</li>
+<li>[Remove](#)</li>
+</ul>
+<p>Want to be the first to know about a job opportunity that matches your profile? Make sure you click this box so our Carrier Recruitment Team can contact you proactively in case of an interesting job opportunity for youSelectYes</p>
+<p>Confirm Email</p>
+<p>Subscribe</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b2d62a1ddf93b0572df3af8?src=adzuna]]></url>
+    <location><![CDATA[Mumbai, Maharashtra]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>0</remote>
+    <company><![CDATA[Carrier]]></company>
+    <category>5</category>
+    <contract_type>contract</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-24T18:21:21.230Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b2d60d2435abcd2c30281be]]></id>
     <title><![CDATA[Territory Manager - Sales]]></title>
     <description><![CDATA[<p>The Territory Sales Manager – Retail will lead the expansion and performance of NOVATEUR ELECTRICAL &amp; DIGITAL SYSTEMS PRIVATE LIMITED’s (NEDS) trade sales in the Jammu division while spearheading market entry in Pathankot and Amritsar. Reporting to the L7 Indoasian Trade Sales department, you will own end‑to‑end sales processes, nurture retailer and distributor relationships, ensure timely collections, execute promotional schemes, generate demand, and conduct on‑site visits to bungalows and electrician meet‑ups to capture market insights and drive revenue growth.</p>
@@ -2731,7 +3661,7 @@
 <li>Willingness to travel extensively across the assigned territory.</li>
 </ul>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b2d60d2435abcd2c30281be?src=adzuna]]></url>
-    <location><![CDATA[Amritsar, IN]]></location>
+    <location><![CDATA[Amritsar, Punjab]]></location>
     <country><![CDATA[IN]]></country>
     <remote>0</remote>
     <company><![CDATA[Legrand]]></company>
@@ -2811,7 +3741,7 @@
 <li>Valid driver’s license.</li>
 </ul>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b2d60d21987dea6b8fb23fa?src=adzuna]]></url>
-    <location><![CDATA[Patna, IN]]></location>
+    <location><![CDATA[Patna, Bihar]]></location>
     <country><![CDATA[IN]]></country>
     <remote>0</remote>
     <company><![CDATA[Legrand]]></company>
@@ -2849,7 +3779,7 @@
 <li><b>Soft Skills: </b>Strong organization, attention to detail, and clear coordination with operators, quality, and maintenance.</li>
 </ul>]]></description>
     <url><![CDATA[https://sourceo.io/jobs/6b2d6031e5f6d776ee8a3971?src=adzuna]]></url>
-    <location><![CDATA[Verna, Goa, India, IN]]></location>
+    <location><![CDATA[Verna, Goa, India, Goa]]></location>
     <country><![CDATA[IN]]></country>
     <remote>0</remote>
     <company><![CDATA[CommScope]]></company>
@@ -5725,7 +6655,7 @@
   </job>
   <job>
     <id><![CDATA[6b2ad574760c8e52b2ae6043]]></id>
-    <title><![CDATA[Copy of Global Travel Experience Manager]]></title>
+    <title><![CDATA[Global Travel Experience Manager]]></title>
     <description><![CDATA[<p>Want to be a part of Asia Pacific &amp; Middle East's (APME) largest, most innovative, and rapidly growing data centre company?</p>
 <p>AirTrunk is a hyperscale data centre company with a powerful purpose - to scale and sustain the relentless growth of the region’s digital future. We do this by continuously redefining and delivering the digital infrastructure that meet the needs of our customers - the world’s most transformational companies. And we’re doing so sustainably, for today and tomorrow.</p>
 <p>Having opened Australia’s first and largest hyperscale data centres in 2017, we set our eyes on rapid expansion and now operate a platform of hyperscale data centres across the APME region. With backing from our investors, including Blackstone, this is just the beginning…</p>
@@ -22530,178 +23460,6 @@
     <date><![CDATA[2026-12-16T19:21:21.768Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b22e4b15a350976c0c911cd]]></id>
-    <title><![CDATA[Senior Engineer, Application Development (Java Full Stack)]]></title>
-    <description><![CDATA[<h3>What you will do</h3>
-<ul>
-<li>Develop, and maintain scalable enterprise applications using Angular, Spring Boot, and Java.</li>
-<li>Develop responsive and user-friendly web interfaces using Angular, TypeScript, HTML5, CSS3, and modern UI frameworks.</li>
-<li>Build and maintain RESTful APIs and microservices using Spring Boot and Java.</li>
-<li>Develop data-intensive UI applications</li>
-</ul>
-<ul>
-<li>Collaborate with architects, product owners, business analysts, and QA teams to deliver high-quality solutions.</li>
-<li>Ensure application security, performance, scalability, and maintainability.</li>
-<li>Integrate applications with third-party systems, databases, and cloud services.</li>
-<li>Troubleshoot production issues and provide timely resolutions.</li>
-</ul>
-<h3>What we're looking for</h3>
-<h3><b>Frontend</b></h3>
-<ul>
-<li>Angular (v10+ preferred)</li>
-</ul>
-<ul>
-<li>React.js with TypeScript</li>
-</ul>
-<ul>
-<li>JavaScript (ES6+)</li>
-</ul>
-<ul>
-<li>HTML5, CSS3, SCSS</li>
-</ul>
-<ul>
-<li>Angular Material / Bootstrap</li>
-</ul>
-<ul>
-<li>Node Js</li>
-</ul>
-<ul>
-<li>Responsive Web Design</li>
-</ul>
-<h3><b>Backend</b></h3>
-<ul>
-<li>Java 8/11/17/21+</li>
-</ul>
-<ul>
-<li>Spring Boot</li>
-</ul>
-<ul>
-<li>Spring MVC</li>
-</ul>
-<ul>
-<li>Spring Security</li>
-</ul>
-<ul>
-<li>Spring Data JPA</li>
-</ul>
-<ul>
-<li>Hibernate/JPA</li>
-</ul>
-<ul>
-<li>Microservices Architecture</li>
-</ul>
-<ul>
-<li>Kafka ,Temporal</li>
-</ul>
-<h3><b>API &amp; Integration</b></h3>
-<ul>
-<li>REST APIs</li>
-</ul>
-<ul>
-<li>SOAP Services (preferred)</li>
-</ul>
-<ul>
-<li>API Gateway</li>
-</ul>
-<ul>
-<li>AG Grid</li>
-</ul>
-<ul>
-<li>JSON/XML</li>
-</ul>
-<ul>
-<li>JWT/OAuth2 Authentication</li>
-</ul>
-<ul>
-<li>Mapbox / Google Maps, GeoJSON</li>
-</ul>
-<ul>
-<li>Messaging platforms such as Kafka or RabbitMQ</li>
-</ul>
-<ul>
-<li>Geolocation and mapping capabilities</li>
-</ul>
-<h3><b>Database</b></h3>
-<ul>
-<li>Oracle</li>
-</ul>
-<ul>
-<li>PostgreGIS</li>
-</ul>
-<ul>
-<li>MongoDB</li>
-</ul>
-<ul>
-<li>SQL performance tuning</li>
-</ul>
-<ul>
-<li>Database design and optimization</li>
-</ul>
-<h3><b>Cloud &amp; DevOps</b></h3>
-<ul>
-<li>Docker</li>
-</ul>
-<ul>
-<li>Kubernetes</li>
-</ul>
-<ul>
-<li>CI/CD pipelines</li>
-</ul>
-<ul>
-<li>Maven</li>
-</ul>
-<ul>
-<li>Jenkins, GitHub Actions, or Azure DevOps</li>
-</ul>
-<ul>
-<li>Greate to have AWS, Azure, or GCP exposure</li>
-</ul>
-<h3>What we offer you:</h3>
-<h3><b>Looking to make a mark?</b></h3>
-<p>At Colt, you’ll make a difference. Because around here, we empower people. We don’t tell you what to do.</p>
-<p>Instead, we employ people we trust, who come together across the globe to create intelligent solutions.</p>
-<p>Our global teams are full of ambitious, driven people, all working together towards one shared purpose: to put the power of the digital universe in the hands of our customers wherever, whenever and however they want.</p>
-<p>We give our people the opportunity to inspire and lead teams, and work on projects that connect people, cities, businesses, and ideas. We want you to help us change the world, for the better.</p>
-<h3><b>Diversity and inclusion</b></h3>
-<ul>
-<li>Inclusion and valuing diversity of thought and experience are at the heart of our culture here at Colt. From day one, you’ll be encouraged to be yourself because we believe that’s what helps our people to thrive. We welcome people with diverse backgrounds and experiences, regardless of their gender identity or expression, sexual orientation, race, religion, disability, neurodiversity, age, marital status, pregnancy status, or place of birth.</li>
-</ul>
-<p>Most recently we have:</p>
-<ul>
-<li>Signed the UN Women Empowerment Principles which guide our Gender Action Plan</li>
-</ul>
-<ul>
-<li>Trained 60 (and growing) Colties to be Mental Health First Aiders</li>
-</ul>
-<ul>
-<li>Please speak with a member of our recruitment team if you require adjustments to our recruitment process to support you. For more information about our Inclusion and Diversity agenda, visit our [DEI pages](https://www.colt.net/about/inclusion-diversity/).</li>
-</ul>
-<h3>Benefits</h3>
-<p>Our benefits support you through all parts of life, for both physical and mental health.</p>
-<ul>
-<li>Flexible working hours and the option to work from home.</li>
-<li>Extensive induction program with experienced mentors and buddies.</li>
-<li>Opportunities for further development and educational opportunities.</li>
-<li>Global Family Leave Policy.</li>
-<li>Employee Assistance Program.</li>
-<li>Internal inclusion &amp; diversity employee networks.</li>
-</ul>
-<h3><b>A global network</b></h3>
-<ul>
-<li>When you join Colt you become part of our global network. We are proud of our colleagues and the stories and experience they bring – take a look at ‘Our People’ site including our Empowered Women in Tech.</li>
-</ul>
-<p><b>Job Segment:</b> Developer, Java, Application Developer, .NET, ERP, Technology</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b22e4b15a350976c0c911cd?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, IN, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Colt DCS]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-16T19:21:21.330Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b22e4b026a3b8a28547df3b]]></id>
     <title><![CDATA[Technical Lead, Application Development (Seibel)]]></title>
     <description><![CDATA[<h3>What you will do</h3>
@@ -22791,55 +23549,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-12-16T19:12:10.205Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6b22e28a8ceb524c9e80530b]]></id>
-    <title><![CDATA[Product Designer]]></title>
-    <description><![CDATA[<p>At Meta, we’re shaping innovative experiences in service of giving people the power to build community and bring the world closer together. Our multidisciplinary design teams are creating new ways to help people connect, find communities and grow businesses. Together, we are committed to building innovative technologies — Facebook, Instagram, Messenger, WhatsApp, Ads and more — to serve billions of people around the globe.</p>
-<p>As a product designer at Meta, you’ll have the opportunity to play a central role in the way we build technologies — ensuring they are valuable, easy to use and well-crafted and thoughtfully executed. You’ll be involved in every aspect of the product development process, from brainstorming the next great product innovation to tweaking pixels right before launch. We’ll expect you to utilize your full range of product design, interaction design and visual design skills, while contributing to high-level strategic decisions with product and executive partners.</p>
-<p>Join a multidisciplinary team working on products that impact billions of people.</p>
-<p>This posting represents different full-time roles across the Meta company.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Take broad, conceptual ideas and turn them into something useful and valuable for our 2 billion plus users</li>
-<li>Design flows and experiences that simplify and distill down complex actions into usable interfaces</li>
-<li>Design new experiences or layouts that evolve and define visual systems</li>
-<li>Contribute to strategic decisions around the future direction of Facebook products</li>
-<li>Give and solicit feedback from designers and a broader product team in order to continually improve for quality</li>
-<li>Drive a partnership with product managers, engineers, researchers and content strategists in order to oversee the user experience of a product from conception until launch</li>
-<li>Represent work to a broader product team and other leaders, clearly and succinctly articulating the goals and concepts</li>
-</ul>
-<h3>Minimum Qualifications</h3>
-<ul>
-<li>Bachelor's degree in Design, Human-Computer Interaction, Computer Science, or a related field</li>
-<li>4+ years of experience building and shipping multiple features that are broad/ambiguous in scope and encompass an end-to-end experience across a variety of platforms</li>
-<li>4+ years of interaction design experience with knowledge to define how an experience should behave based on understanding people's needs, plus consideration of how this product will scale. Experience using appropriate prototyping tools to demonstrate how a particular flow or interaction will work</li>
-<li>4+ years of visual design experience with proficiency in typography, desktop/mobile UI, color, layout, iconography, and aesthetic sense, and how these elements impact product function</li>
-<li>4+ years of strategic product thinking with experience in developing product goals, identifying opportunities, and making decisions based on the impact to people and the company</li>
-<li>Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Experience adhering to and implementing responsible, ethical AI practices (e.g., risk assessment, bias mitigation, quality and accuracy reviews)</li>
-<li>Examples of leadership in non-product dimensions that have made a team stronger and positively impacted the work environment, such as taking on mentorship opportunities</li>
-<li>Demonstrated ability to integrate AI tools to optimize/redesign workflows and drive measurable impact (e.g., efficiency gains, quality improvements)</li>
-<li>Demonstrated ongoing AI skill development (e.g., prompt/context engineering, agent orchestration) and staying current with emerging AI technologies</li>
-<li>Experience connecting your work with other related initiatives across the company while driving collaboration</li>
-</ul>
-<p>Meta builds technologies that help people connect, find communities, and grow businesses. When Facebook launched in 2004, it changed the way people connect. Apps like Messenger, Instagram and WhatsApp further empowered billions around the world. Now, Meta is moving beyond 2D screens toward immersive experiences like augmented and virtual reality to help build the next evolution in social technology. People who choose to build their careers by building with us at Meta help shape a future that will take us beyond what digital connection makes possible today—beyond the constraints of screens, the limits of distance, and even the rules of physics.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b22e28a8ceb524c9e80530b?src=adzuna]]></url>
-    <location><![CDATA[Singapore]]></location>
-    <country><![CDATA[SG]]></country>
-    <remote>0</remote>
-    <salary_min>11910</salary_min>
-    <salary_max>17750</salary_max>
-    <salary_frequency>annual</salary_frequency>
-    <salary_currency>SGD</salary_currency>
-    <company><![CDATA[Meta]]></company>
-    <category>5</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-12-16T19:12:10.153Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b22e1300522ccc784d0292e]]></id>
@@ -60371,53 +61080,6 @@
     <date><![CDATA[2026-11-25T20:01:57.209Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6b073a61c7826e95f5a2076e]]></id>
-    <title><![CDATA[Technical Specialist, Satellite Support]]></title>
-    <description><![CDATA[<p>Sydney, Australia</p>
-<h3>Company</h3>
-<p>Singtel Group</p>
-<p>Optus Satellite operates satellites and provides connectivity where terrestrial networks are limited. We support TV and radio broadcasting, broadband and data links, and communications for businesses and remote or regional communities. We also offers specialist services such as satellite fleet management and spacecraft tracking and control.</p>
-<p>Based in Belrose – Sydney, you will help establish and evolve the ground systems, software and operational capability for Optus satellite services. You’ll contribute to Optus LEO operations and support the ongoing operation, engineering, maintenance and enhancement of Optus’ GEO fleet and customer spacecraft.</p>
-<p>Working with the Satellite Support team, internal specialists and external satellite and systems providers, you’ll help deliver safe, reliable spacecraft operations across telemetry, tracking and command (TT&amp;C) systems, software, networks, ground stations and payload interfaces. The role is primarily day work, with occasional support for critical issues outside normal hours.</p>
-<h3>What you’ll do</h3>
-<ul>
-<li>Design and evolve TT&amp;C systems, interfaces and operational concepts for Optus LEO, while supporting GEO fleet systems and operational requirements.</li>
-<li>Contribute to technical oversight, requirements, testing and integration for spacecraft, payload and ground-system projects and changes.</li>
-<li>Integrate and support operations software, Optus networks and computing infrastructure, and third-party ground-station systems; test for operational readiness; promote appropriate DevOps methods and tools in</li>
-</ul>
-<ul>
-<li>Develop and maintain spacecraft operations procedures, tools and training, including scripting, simulation, pass planning and data analysis.</li>
-<li>Support on-orbit operations of Optus and customer spacecraft across LEO and GEO missions. Troubleshoot operational systems, improve capability and deliver customer payload interfaces and data flows.</li>
-</ul>
-<h3>What you’ll bring</h3>
-<ul>
-<li>A degree in Aerospace, Electrical or Software Engineering, or a related discipline—or equivalent experience.</li>
-<li>Three to five years’ software development experience on Linux, plus experience with LEO satellite ground systems, related software and operations.</li>
-<li>Strong scripting and programming skills, such as Python or Lua and C/C++, Go or Java; experience with SQL/PostgreSQL, Git, and web or real-time applications; experience of applicable DevOps methods and tools.</li>
-<li>Understanding of satellite control software, systems integration, testing and technical troubleshooting.</li>
-<li>Clear communication and stakeholder skills, with a proactive, collaborative approach and the ability to manage priorities and escalate issues.</li>
-<li>Ability to obtain an NV1 Defence Security Clearance. Existing Baseline or higher clearance is an advantage.</li>
-<li>Experience with network design, Kubernetes or containerisation, RF engineering, digital signal processing, or training and mentoring is an advantage.</li>
-</ul>
-<h3>The good stuff…</h3>
-<ul>
-<li>Competitive remuneration, an $80 monthly credit, 25% off Optus products and retail partner discounts.</li>
-<li>Additional ‘Connected’ days and inclusive, carer-neutral paid Parental Leave of up to 16 weeks.</li>
-<li>Employee-led networks, free 24/7 counselling and support.</li>
-</ul>
-<p>At Optus, we value diversity and individual differences. We’re committed to equal employment opportunity and an inclusive recruitment process for people of all backgrounds, including people with disability, LGBTQIA+ people, veterans and Aboriginal and/or Torres Strait Islander peoples.</p>
-<p>For adjustments or accessibility support during recruitment, email [accessiblerecruitment@optus.com.au](mailto:accessiblerecruitment@optus.com.au) or call 1800 309 170. Find out more about [Diversity, Inclusion &amp; Belonging at Optus](https://www.optus.com.au/about/inclusion-diversity).</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6b073a61c7826e95f5a2076e?src=adzuna]]></url>
-    <location><![CDATA[Sydney, New South Wales]]></location>
-    <country><![CDATA[AU]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Singtel Digital InfraCo]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-25T19:43:29.732Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6b073a5c2bedd259735a9c8b]]></id>
     <title><![CDATA[Senior Manager, Portfolio Management & Op Excellence]]></title>
     <description><![CDATA[<p>Singapore, Singapore</p>
@@ -60689,6 +61351,75 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-25T19:43:23.594Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
+    <title><![CDATA[Senior AI Engineer]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
   </job>
   <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
@@ -71650,60 +72381,6 @@
     <date><![CDATA[2026-11-18T20:11:33.775Z]]></date>
   </job>
   <job>
-    <id><![CDATA[6afe0675de6f06d2fff08c3a]]></id>
-    <title><![CDATA[ServiceNow HRSD Developer]]></title>
-    <description><![CDATA[<p>IND | Bangalore | Level 10, CITRINE Block, WTC-4, Bagmane World Technology Center</p>
-<p>Full time</p>
-<p>J0109411</p>
-<p>At Iron Mountain we know that work, when done well, makes a positive impact for our customers, our employees, and our planet. That’s why we need smart, committed people to join us. Whether you’re looking to start your career or make a change, talk to us and see how you can elevate the power of your work at Iron Mountain.</p>
-<p>We provide expert, sustainable solutions in records and information management, digital transformation services, data centers, asset lifecycle management, and fine art storage, handling, and logistics. We proudly partner every day with our 225,000 customers around the world to preserve their invaluable artifacts, extract more from their inventory, and protect their data privacy in innovative and socially responsible ways.</p>
-<p>Are you curious about being part of our growth stor​y while evolving your skills in a culture that will welcome your unique contributions? If so, let's start the conversation.</p>
-<p>Iron Mountain is seeking an innovative ServiceNow HRSD Developer to join our HR Technology team.</p>
-<p>In this role, you’ll play a key part in transforming how Mountaineers engage with HR from Day One and throughout their entire career lifecycle. Working at the intersection of human resources and enterprise workflow technology, you’ll have the opportunity to build personalized Employee Journeys, develop Workday integrations, and support AI-enabled capabilities like NowAssist. Here, your technical expertise will help modernize our employee experience platform and deliver intuitive, proactive HR support across the organization.</p>
-<p>What You’ll Do (Responsibilities) In this role, you will:</p>
-<ul>
-<li>Employee Journey Development: Design and build multi-step Employee Onboarding Journeys using ServiceNow's low-code/no-code and custom development tools.</li>
-</ul>
-<ul>
-<li>Workday &amp; API Integrations: Develop and maintain bi-directional Workday-to-ServiceNow integrations and REST/SOAP APIs to ensure seamless data flow across enterprise systems.</li>
-</ul>
-<ul>
-<li>HRSD &amp; AI Module Configuration: Configure Case and Knowledge Management, Employee Center, Service Catalog, and AI-enabled tools like NowAssist and Virtual Agent.</li>
-</ul>
-<ul>
-<li>Cross-Functional Delivery &amp; Governance: Partner with HR, IT, and business stakeholders to gather requirements, manage workflow security, lead system testing, and create user training materials.</li>
-</ul>
-<p>What You’ll Bring (Skills &amp; Qualifications) The ideal candidate will have:</p>
-<ul>
-<li>3–5 years of hands-on ServiceNow development experience, with a strong focus on the HR Service Delivery (HRSD) product suite.</li>
-</ul>
-<ul>
-<li>Strong knowledge of ServiceNow Employee Journeys, JavaScript, Flow Designer, Business Rules, Script Includes, UI Policies, ACLs, and Integration Hub.</li>
-</ul>
-<ul>
-<li>Proven ability to build Workday-to-ServiceNow integrations and translate core HR lifecycle processes into scalable technical solutions.</li>
-</ul>
-<ul>
-<li>Familiarity with ServiceNow AI capabilities (such as NowAssist, Virtual Agent, or AI Search) and ServiceNow CAD or CIS-HR certifications are a strong plus.</li>
-</ul>
-<p>Category: Information Technology</p>
-<p>Iron Mountain is a global leader in storage and information management services trusted by more than 225,000 organizations in 60 countries. We safeguard billions of our customers’ assets, including critical business information, highly sensitive data, and invaluable cultural and historic artifacts. Take a look at our history here.</p>
-<p>Iron Mountain helps lower cost and risk, comply with regulations, recover from disaster, and enable digital and sustainable solutions, whether in information management, digital transformation, secure storage and destruction, data center operations, cloud services, or art storage and logistics. Please see our Values and Code of Ethics for a look at our principles and aspirations in elevating the power of our work together.</p>
-<p>If you have a physical or mental disability that requires special accommodations, please let us know by sending an email to accommodationrequest@ironmountain.com. See the Supplement to learn more about Equal Employment Opportunity.</p>
-<p>Iron Mountain is committed to a policy of equal employment opportunity. We recruit and hire applicants without regard to race, color, religion, sex (including pregnancy), national origin, disability, age, sexual orientation, veteran status, genetic information, gender identity, gender expression, or any other factor prohibited by law.</p>
-<p>To view the Equal Employment Opportunity is the Law posters and the supplement, as well as the Pay Transparency Policy Statement, CLICK HERE</p>
-<p><b>Requisition:</b> J0109411</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6afe0675de6f06d2fff08c3a?src=adzuna]]></url>
-    <location><![CDATA[Bangalore, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Iron Mountain]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-11-18T20:11:33.715Z]]></date>
-  </job>
-  <job>
     <id><![CDATA[6afe0675ebc054b791a1ca24]]></id>
     <title><![CDATA[Business Development Executive]]></title>
     <description><![CDATA[<p>SGP | Singapore | 28, Quality Road</p>
@@ -76911,6 +77588,75 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
+    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb62bac1bad11c59ae1f89]]></id>
@@ -138334,70 +139080,6 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-10-04T19:53:28.790Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6ac2aa485775459a539188b3]]></id>
-    <title><![CDATA[Principal Global Account Manager - IT/ITeS Industry, AGS-APJ-India-ITS]]></title>
-    <description><![CDATA[<p>Do you want to own the global cloud relationship with one of the world's largest System Integrators and drive its transformation on AWS? AWS is seeking a Principal Account Manager to serve as the Global Account Director for a strategic GSI, owning AWS revenue and adoption across the customer's worldwide operations.</p>
-<p>AWS Global Sales drives adoption of the AWS cloud worldwide, enabling customers of all sizes to innovate and expand in the cloud. Our team empowers every customer to grow by providing tailored service, unmatched technology, and consistent support. We dive deep to understand each customer's unique challenges, then craft innovative solutions that accelerate their success. This customer-first approach is how we built the world's most adopted cloud. Join us and help us grow.</p>
-<p>As the Global Account Director for a strategic GSI, you will own the end-to-end global sales relationship with a customer that operates across dozens of countries and hundreds of thousands of employees. This is a role for a leader with roughly twenty years of experience who can operate at the highest level of ownership, set global account strategy, and orchestrate a large, distributed virtual team across geographies. You will be the single global owner of the account, aligning regional sellers across NAMER, EMEA, and India, and driving AWS adoption across the customer's internal platforms, engineering environments, and lines of business. You will engage the customer's most senior executives, define a multi-year global strategy, structure the largest and most complex commercial constructs, and represent the voice of the customer inside AWS to shape product roadmaps and investment priorities. Success is measured by global revenue growth, consumption, and the depth of AWS's strategic position within the account worldwide.</p>
-<p>Key job responsibilities</p>
-<ul>
-<li>Own the Global Account Strategy: Serve as the single global owner for the account. Define and drive a multi-year global account plan that aligns AWS capabilities with the customer's worldwide business objectives and technology roadmap.</li>
-<li>Drive a Large-Scale Global Migration Motion: Lead the migration of the customer's on-premises, co-located, and competitor-cloud workloads to AWS at global scale. Build and execute multi-year migration and modernization programs across the customer's internal platforms, data centers, and delivery environments in every region, and drive the consumption growth that follows.</li>
-<li>Accelerate Enterprise-Wide AI Adoption: Position AWS as the customer's platform of choice for AI and GenAI. Drive adoption of Amazon Bedrock, Amazon Q, and the broader AWS AI and data stack across the customer's engineering, product, and internal-productivity use cases worldwide, and convert early experimentation into production workloads at scale.</li>
-<li>Drive a Global, Multi-Geography Sales Motion: Lead one consistent global motion across NAMER, EMEA, India, and other regions. Set global revenue objectives, then align and mobilize regional account teams to execute against a single coherent plan rather than disconnected local efforts.</li>
-<li>Executive Relationship Building at the Highest Level: Establish and sustain relationships with the customer's most senior global executives, including the CEO, CTO, President, and business unit and delivery leaders. Position AWS as the customer's primary strategic cloud provider and influence board-level technology decisions.</li>
-<li>Structure the Most Complex Global Deals: Lead the large multi-year, multi-region commercial engagements, including PPAs, global framework agreements, and custom pricing constructs. Navigate complex global procurement, legal, and commercial processes across multiple jurisdictions.</li>
-<li>Orchestrate Extended Teams: Operate as the single-threaded global leader, orchestrating across regional Account Managers, Solutions Architects, Professional Services, Specialist sellers, and Product teams to deliver unified outcomes for the customer.</li>
-<li>Global Revenue Ownership and Forecasting: Own global revenue targets for the account, build and manage a healthy worldwide pipeline, forecast accurately across regions, and drive consumption growth across GenAI, data and analytics, migration, and modernization.</li>
-<li>Segment Strategy Shaping: Contribute to AWS's global GSI segment strategy by identifying trends, competitive dynamics, and whitespace across the account. Provide inputs that shape go-to-market priorities and product direction.</li>
-<li>Lead Without Authority: Set direction for a large virtual team that does not report to you. Align senior stakeholders across AWS regions and functions, resolve conflicting regional priorities, and drive execution through influence.</li>
-<li>Mentor and Raise the Bar: Coach senior and junior Account Managers across the account team, share best practices for global account management, and act as a role model for how AWS engages its most strategic customers.</li>
-</ul>
-<p>A day in the life As the Global Account Director for a strategic GSI, you own the worldwide sales relationship and are responsible for the customer's global cloud journey on AWS. Your day combines global strategy, senior executive engagement, cross-region orchestration, and complex deal leadership.</p>
-<p>A typical day may include:</p>
-<ul>
-<li>Global Strategy and Alignment: Reviewing the global account plan, analyzing consumption and pipeline across regions, and aligning NAMER, EMEA, and India account leads on shared priorities and resourcing for the largest opportunities.</li>
-<li>Executive Engagement: Running global steering committees and executive briefings with the customer's senior leadership, and joining regional business reviews to keep the worldwide plan on track.</li>
-<li>Internal Orchestration: Engaging Solutions Architects and Product teams on technical proposals and roadmap needs, and coordinating across time zones with regional account teams.</li>
-<li>Deal Leadership: Advancing the most complex global commercial engagements, structuring multi-region agreements, and removing blockers across legal, procurement, and commercial functions in multiple countries.</li>
-<li>Advocacy: Bringing the voice of the customer into AWS, informing product roadmaps and investment decisions, and representing AWS at senior customer and industry forums.</li>
-</ul>
-<p>About the team Amazon Web Services (AWS) is the world's most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating, that's why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses.</p>
-<p>Inclusive Team Culture AWS values curiosity and connection. Our employee-led and company-sponsored affinity groups promote inclusion and empower our people to take pride in what makes us unique. Our inclusion events foster stronger, more collaborative teams. Our continual innovation is fueled by the bold ideas, fresh perspectives, and passionate voices our teams bring to everything we do.</p>
-<p>Mentorship &amp; Career Growth We're continuously raising our performance bar as we strive to become Earth's Best Employer. That's why you'll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional.</p>
-<p>Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive for flexibility as part of our working culture. When we feel supported in the workplace and at home, there's nothing we can't achieve.</p>
-<h3>Basic Qualifications</h3>
-<ul>
-<li>Bachelor's degree or above, or MBA</li>
-<li>Experience managing and growing large accounts, product marketing or management consulting roles</li>
-<li>Experience working with and presenting to C-level executives, IT, and lines of businesses across organizations or equivalent</li>
-<li>Experience leading matrixed virtual teams that create and execute strategic programs</li>
-</ul>
-<ul>
-<li>15+ years of technology sales or strategic account management experience selling enterprise software, infrastructure, managed services, or cloud computing services.</li>
-<li>- Experience consistently exceeding revenue targets in complex, multi-stakeholder, multi-geography environments.</li>
-</ul>
-<h3>Preferred Qualifications</h3>
-<ul>
-<li>Experience as primary account manager of a global federated enterprise working with multiple business units and influencing governance and policy or equivalent</li>
-<li>AWS or other cloud certification</li>
-<li>Experience in the advertising, media or agency landscape, and proven track record of reaching and exceeding sales revenue goals via new and existing business</li>
-</ul>
-<ul>
-<li>Prior experience of managing large GSI/IT &amp; ITES customers.</li>
-</ul>
-<p>Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit [https://amazon.jobs/content/en/how-we-hire/accommodations](https://amazon.jobs/content/en/how-we-hire/accommodations) for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6ac2aa485775459a539188b3?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Amazon Web Services]]></company>
-    <category>2</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-10-04T19:34:32.247Z]]></date>
   </job>
   <job>
     <id><![CDATA[6ac2aa4848e6a4bc11e1b552]]></id>
@@ -221544,316 +222226,5 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-10T03:50:44.056Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa229130bfe767d1e5d1de0]]></id>
-    <title><![CDATA[Territory Manager - Sales (Projects)]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>We are seeking a talented and experienced Territory Manager to join our dynamic team at NEDS. The successful candidate will play a crucial role in driving sales and business growth for our organization. They will be responsible for implementing strategic business objectives, establishing new products, and consolidating market share in the Navi Mumbai region. This role offers an exciting opportunity to work with a leading multinational company and make a significant impact on our business.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Ensure targeted contribution of new products to overall sales as per desired contribution.</li>
-<li>Liaison with Contractor, Builders, Architects, Consultants, Interior Designer, Government agencies (Commercial &amp; Hospitality) to generate business opportunities.</li>
-<li>Implement and execute strategic business objectives effectively.</li>
-<li>Develop local sales strategies to enhance market share for existing products.</li>
-<li>Identify new markets, expand geographies, and segments through business development initiatives.</li>
-<li>Maintain optimal trade discounting percentages to ensure organizational profitability.</li>
-<li>Meet customer SLAs to deliver an enhanced customer experience.</li>
-<li>Achieve desired levels of 'daily sales outstanding' (DSO).</li>
-<li>Provide market development insights, competition analysis, and pricing strategy reports.</li>
-<li>Ensure compliance with customer documentation policies.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Minimum 2 to 8 years of experience in project sales and product sales.</li>
-<li>Previous experience in the manufacturing industry and a multinational environment is preferred.</li>
-<li>Highly proficient in MS-Office applications and enterprise software.</li>
-<li>Excellent communication and presentation skills.</li>
-<li>BE/B.Tech. degree or equivalent.</li>
-<li>In-depth understanding of project and retail sales.</li>
-<li>Exposure to solutions and product sales is an advantage.</li>
-<li>Competent in managing stockists and setting up monitoring mechanisms.</li>
-<li>Strong analytical skills and business acumen.</li>
-<li>Ability to work within approved budgets and resources.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa229130bfe767d1e5d1de0?src=adzuna]]></url>
-    <location><![CDATA[Mumbai, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>contract</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:50:43.902Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa2291383e9ac48034ca2f4]]></id>
-    <title><![CDATA[Senior Executive - Sales (Trade)]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>To have full market knowledge in Trade in the given territory with good communication skills and contact with electricians and retailers. Strong interpersonal skills and product knowledge of our W/d &amp; P/d.</p>
-<h3>Responsibilities</h3>
-<p>To handle primary , secondary &amp; tertiary sales in the given territory by handling ADS,RDSs, Retailers and electricians. Also should be in a position to handle PSAs &amp; guide them to improvement of business</p>
-<h3>Qualifications</h3>
-<p>Any graduation, MBA ll be an added advantage</p>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa2291383e9ac48034ca2f4?src=adzuna]]></url>
-    <location><![CDATA[Vijayawada, Andhra Pradesh]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:50:43.694Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa2291331c1279040cda801]]></id>
-    <title><![CDATA[Senior PCB Engineer]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Service Engineer in our L7 - IN - NUMERIC - Customer Service department, you will play a crucial role in delivering exceptional service and support to our clients. Your expertise in PCB technology and soldering will be utilized to diagnose and resolve technical issues, ensuring the smooth operation of our electrical and digital systems. You will work closely with our team to provide timely and effective solutions, building strong relationships with our customers.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Provide on-site and remote technical support for 3-phase UPS systems.</li>
-<li>Diagnose and troubleshoot electrical and digital system issues.</li>
-<li>Perform preventive maintenance and repairs on PCB assemblies.</li>
-<li>Ensure timely response to customer inquiries and provide accurate technical advice.</li>
-<li>Maintain accurate records of service activities and generate reports.</li>
-<li>Collaborate with the engineering team to identify and implement process improvements.</li>
-<li>Stay updated with the latest industry trends and technologies.</li>
-<li>Conduct training sessions for customers on system operation and maintenance.</li>
-<li>Ensure compliance with health and safety regulations during service activities.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Minimum of 3 years of experience as a Service Engineer or in a similar role.</li>
-<li>Strong technical expertise in PCB technology and soldering techniques.</li>
-<li>Experience with 3-phase UPS systems is highly preferred.</li>
-<li>Excellent problem-solving and analytical skills.</li>
-<li>Good communication and customer service abilities.</li>
-<li>Ability to work independently and manage multiple tasks.</li>
-<li>Willingness to travel for on-site service as required.</li>
-<li>Familiarity with health and safety regulations in electrical systems.</li>
-<li>Proficiency in using diagnostic tools and equipment.</li>
-<li>A degree in Electrical Engineering or a related field is advantageous.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa2291331c1279040cda801?src=adzuna]]></url>
-    <location><![CDATA[Jaipur, Rajasthan]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>12</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:50:43.491Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa229139041e59ba032643c]]></id>
-    <title><![CDATA[Territory Manager - Sales (Trade)]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Territory Manager - Sales (Trade), you will play a crucial role in driving sales and revenue growth for our organization. Your key responsibilities will include achieving sales and revenue targets, identifying and developing distributors, implementing distribution strategies, expanding product availability, and establishing new products in the region. Additionally, you will build effective relationships with channel partners, manage DSO levels, ensure compliance with organizational policies, and execute channel schemes.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Achieve primary sales and revenue targets across all assigned products and territories.</li>
-<li>Identify, select, appoint, and develop distributors in line with organizational policies.</li>
-<li>Implement distribution strategies as per guidelines to expand product availability.</li>
-<li>Ensure targeted contribution of new products to overall sales through the retail segment.</li>
-<li>Establish new products in the region and consolidate market share for existing products.</li>
-<li>Build and maintain effective relationships with channel partners.</li>
-<li>Manage and attain desired 'daily sales outstanding' (DSO) levels for all channel partners.</li>
-<li>Ensure strict compliance with channel documentation and organizational policies.</li>
-<li>Execute channel schemes in adherence to organizational guidelines.</li>
-<li>Monitor and report market and business intelligence, including market development, competition analysis, and pricing strategies.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's degree or MBA preferred.</li>
-<li>Experience in project sales and product sales.</li>
-<li>In-depth understanding of retail sales and solutions.</li>
-<li>Exposure to solutions and product sales.</li>
-<li>Competence in managing channels, dealers, and retailers.</li>
-<li>Strong analytical and business acumen.</li>
-<li>Excellent critical thinking and analytical skills.</li>
-<li>Exceptional communication and presentation skills (verbal and written).</li>
-<li>Keen attention to detail and stakeholder management abilities.</li>
-<li>Ability to work independently and as part of a team.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa229139041e59ba032643c?src=adzuna]]></url>
-    <location><![CDATA[Thane, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:50:43.302Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa228c0c7641b3a34d09d36]]></id>
-    <title><![CDATA[Territory Manager]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Territory Manager, you will play a crucial role in expanding our market presence and driving sales for cable management solution products. Your primary focus will be on generating enquiries and building strong relationships with contractors, end customers, builders, government departments, and OEM's. You will be responsible for understanding their needs and offering tailored solutions.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Generate enquiries and leads for cable management solution products through various channels and strategies.</li>
-<li>Build and maintain strong relationships with contractors, end customers, builders, government departments, and OEM's.</li>
-<li>Understand the unique requirements of each client and offer customized solutions to meet their needs.</li>
-<li>Stay updated with industry trends and competitor activities to provide valuable insights to the sales team.</li>
-<li>Collaborate with the sales team to develop effective sales strategies and ensure successful implementation.</li>
-<li>Provide regular feedback and reports on market trends, customer preferences, and competitor activities.</li>
-<li>Attend industry events, trade shows, and conferences to represent the company and network with potential clients.</li>
-<li>Maintain accurate records of customer interactions, sales data, and market intelligence for future reference.</li>
-<li>Support the sales team in preparing proposals, quotations, and presentations for potential clients.</li>
-<li>Ensure timely and effective communication with clients, addressing their queries and concerns promptly.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's degree in Business, Sales, Marketing, or a related field is preferred.</li>
-<li>Minimum 3-8 years of experience in a sales or business development role, preferably in the electrical or digital systems industry.</li>
-<li>Proven track record of generating sales and building strong client relationships.</li>
-<li>Excellent communication and interpersonal skills, with the ability to build rapport and negotiate effectively.</li>
-<li>Strong organizational and time management skills, with the ability to prioritize tasks and meet deadlines.</li>
-<li>Proficiency in using CRM systems and Microsoft Office suite.</li>
-<li>Ability to work independently and as part of a team, with a results-driven mindset.</li>
-<li>Willingness to travel within the assigned territory as required for business development and client meetings.</li>
-<li>Strong problem-solving skills and the ability to think creatively to overcome sales challenges.</li>
-<li>A self-motivated and proactive approach to work, with a passion for continuous learning and improvement.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa228c0c7641b3a34d09d36?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:49:20.000Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa228bf0a272f30a120bdba]]></id>
-    <title><![CDATA[Territory Manager]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Territory Manager, you will be responsible for generating enquiries and managing sales for cable solution management products. This role is ideal for a mid-level professional with experience in B2B and B2G sales. You will engage with a diverse range of stakeholders, including contractors, end customers, OEMs, builders, and consultants/architects, to promote and sell our innovative electrical and digital systems.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Generate and qualify leads for cable solution management products through various channels.</li>
-<li>Build and maintain strong relationships with contractors, end customers, OEMs, builders, and consultants/architects.</li>
-<li>Understand customer needs and provide tailored solutions, ensuring a high level of customer satisfaction.</li>
-<li>Collaborate with the sales team to develop and execute sales strategies for the assigned territory.</li>
-<li>Stay updated with industry trends and competitor activities to identify new business opportunities.</li>
-<li>Prepare and deliver presentations and demonstrations to showcase product features and benefits.</li>
-<li>Negotiate and close deals, ensuring profitable sales and meeting sales targets.</li>
-<li>Provide post-sales support and ensure timely resolution of customer queries and issues.</li>
-<li>Maintain accurate records of sales activities, customer interactions, and market insights.</li>
-<li>Attend industry events, trade shows, and conferences to represent the company and expand the network.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Minimum 3-8 years of experience in B2B and B2G sales, preferably in the electrical or digital systems industry.</li>
-<li>Proven track record of generating and converting leads into successful sales.</li>
-<li>Excellent communication and interpersonal skills, with the ability to build rapport and trust with clients.</li>
-<li>Strong negotiation and problem-solving abilities, with a customer-centric approach.</li>
-<li>Ability to work independently and manage a diverse range of stakeholders.</li>
-<li>Proficiency in using CRM systems and sales analytics tools.</li>
-<li>Familiarity with cable solution management products and the latest industry trends is an advantage.</li>
-<li>Willingness to travel within the assigned territory for business development purposes.</li>
-<li>A self-motivated and results-driven mindset, with a passion for sales and customer satisfaction.</li>
-<li>Bachelor's degree in Business, Sales, or a related field is preferred.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa228bf0a272f30a120bdba?src=adzuna]]></url>
-    <location><![CDATA[Bengaluru, Karnataka]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:49:19.832Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa228bf6af19842a35ebefe]]></id>
-    <title><![CDATA[Deputy Manager - AMC Credit Control]]></title>
-    <description><![CDATA[<p>Chennai, Tamil Nadu, India</p>
-<p>(Hybrid)</p>
-<p>As the Deputy Manager - AMC Credit Control, you will play a crucial role in our Finance team, focusing on accounts receivable and credit control for the NUMERIC UPS division. Your primary objective is to ensure efficient and effective management of customer payments, minimize the risk of bad debts, and contribute to the overall financial stability and growth of the organization. You will report to the Manager - Credit Control and work closely with the accounting and sales teams to achieve these goals.</p>
-<ul>
-<li>Prepare, Monitor, manage &amp; analysis customer outstanding receivables, he/she has to report overdue %</li>
-<li>Ensure timely collection of payments and reduce overdue balances, Follow customer for overdue OS as well</li>
-</ul>
-<ul>
-<li>Prepare and analyze ageing reports and collection MIS, also to prepare other reports related to CC work as and when required</li>
-</ul>
-<ul>
-<li>Perform debtor (customer ledger) reconciliations and resolve discrepancies</li>
-</ul>
-<ul>
-<li>Monitor Bad &amp; doubtful debts and preparation of Bad Debts files with all logical reason for management approval.</li>
-</ul>
-<ul>
-<li>Collaborate with Sales, Dispatch, and Finance teams for smooth operations</li>
-<li>Arrange OS review with regional stake holders to manage the OS status in weekly basis.</li>
-</ul>
-<ul>
-<li>Prepare &amp; Track key metrics such as DSO (Days Sales Outstanding)</li>
-</ul>
-<ul>
-<li>Preparation bank statement</li>
-</ul>
-<ul>
-<li>Coordinating with regional SPOC for Payment Advice of the payment credited and handle the unaccounted credits as well as advances posted in customer ledger to monitor that would be clear as soon as possible.</li>
-</ul>
-<ul>
-<li>Commerce graduate along with a professional degree like MBA Finance / CA Inter / CMA Inter</li>
-</ul>
-<ul>
-<li>strong fundamentals in accounting</li>
-</ul>
-<ul>
-<li>Clear conceptual understanding of credit control and receivables management</li>
-</ul>
-<ul>
-<li>Proven experience in a <b>manufacturing /trading organization</b></li>
-</ul>
-<ul>
-<li>Strong analytical and problem-solving skills</li>
-</ul>
-<ul>
-<li>Good communication (Hindi &amp; English must) and negotiation abilities</li>
-</ul>
-<ul>
-<li>Ability to manage multiple priorities and meet deadlines</li>
-</ul>
-<ul>
-<li><i> </i></li>
-</ul>
-<ul>
-<li><b>Technical Skills:</b></li>
-</ul>
-<ul>
-<li>Proficiency in <b>MS Office,</b> (especially Advance excel - like Power BI, VBA etc.)</li>
-</ul>
-<ul>
-<li>Must have experience in ERP systems <b>SAP FICO</b></li>
-</ul>
-<ul>
-<li>Strong knowledge of accounting principles and financial processes</li>
-<li><b>Experience Required:</b></li>
-</ul>
-<ul>
-<li>5 – 8 Years</li>
-</ul>
-<ul>
-<li><b>Qualification:</b></li>
-</ul>
-<ul>
-<li>B.Com (Mandatory) plus MBA Finance / CA Inter / CMA Inter</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa228bf6af19842a35ebefe?src=adzuna]]></url>
-    <location><![CDATA[Chennai, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>1</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>1</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:49:19.601Z]]></date>
   </job>
 </jobs>
