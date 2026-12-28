@@ -1,6 +1,182 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <jobs>
   <job>
+    <id><![CDATA[6b3162d13e32774706c726f9]]></id>
+    <title><![CDATA[Technical Lead, Application Development (Java Full Stack)]]></title>
+    <description><![CDATA[<h3>What you will do</h3>
+<ul>
+<li>Design, develop, and maintain scalable enterprise applications using Angular, Spring Boot, and Java.</li>
+<li>Develop responsive and user-friendly web interfaces using Angular, TypeScript, HTML5, CSS3, and modern UI frameworks.</li>
+<li>Build and maintain RESTful APIs and microservices using Spring Boot and Java.</li>
+<li>Develop data-intensive UI applications</li>
+</ul>
+<ul>
+<li>Collaborate with architects, product owners, business analysts, and QA teams to deliver high-quality solutions.</li>
+<li>Participate in application architecture, design reviews, and technical decision-making.</li>
+<li>Ensure application security, performance, scalability, and maintainability.</li>
+<li>Perform code reviews and mentor junior developers.</li>
+<li>Integrate applications with third-party systems, databases, and cloud services.</li>
+<li>Troubleshoot production issues and provide timely resolutions.</li>
+<li>Contribute to CI/CD implementation, DevOps practices, and automation initiatives.</li>
+<li>Follow Agile/Scrum methodologies and participate in sprint planning, grooming, and retrospectives.</li>
+</ul>
+<h3>What we're looking for</h3>
+<h3><b>Frontend</b></h3>
+<ul>
+<li>Angular (v10+ preferred)</li>
+</ul>
+<ul>
+<li>React.js with TypeScript</li>
+</ul>
+<ul>
+<li>JavaScript (ES6+)</li>
+</ul>
+<ul>
+<li>HTML5, CSS3, SCSS</li>
+</ul>
+<ul>
+<li>Angular Material / Bootstrap</li>
+</ul>
+<ul>
+<li>Node Js</li>
+</ul>
+<ul>
+<li>Responsive Web Design</li>
+</ul>
+<h3><b>Backend</b></h3>
+<ul>
+<li>Java 8/11/17/21+</li>
+</ul>
+<ul>
+<li>Spring Boot</li>
+</ul>
+<ul>
+<li>Spring MVC</li>
+</ul>
+<ul>
+<li>Spring Security</li>
+</ul>
+<ul>
+<li>Spring Data JPA</li>
+</ul>
+<ul>
+<li>Hibernate/JPA</li>
+</ul>
+<ul>
+<li>Microservices Architecture</li>
+</ul>
+<ul>
+<li>Kafka ,Temporal</li>
+</ul>
+<h3><b>API &amp; Integration</b></h3>
+<ul>
+<li>REST APIs</li>
+</ul>
+<ul>
+<li>SOAP Services (preferred)</li>
+</ul>
+<ul>
+<li>API Gateway</li>
+</ul>
+<ul>
+<li>AG Grid</li>
+</ul>
+<ul>
+<li>JSON/XML</li>
+</ul>
+<ul>
+<li>JWT/OAuth2 Authentication</li>
+</ul>
+<ul>
+<li>Mapbox / Google Maps, GeoJSON</li>
+</ul>
+<ul>
+<li>Messaging platforms such as Kafka or RabbitMQ</li>
+</ul>
+<ul>
+<li>Geolocation and mapping capabilities</li>
+</ul>
+<h3><b>Database</b></h3>
+<ul>
+<li>Oracle</li>
+</ul>
+<ul>
+<li>PostgreGIS</li>
+</ul>
+<ul>
+<li>MongoDB</li>
+</ul>
+<ul>
+<li>SQL performance tuning</li>
+</ul>
+<ul>
+<li>Database design and optimization</li>
+</ul>
+<h3><b>Cloud &amp; DevOps</b></h3>
+<ul>
+<li>Docker</li>
+</ul>
+<ul>
+<li>Kubernetes</li>
+</ul>
+<ul>
+<li>CI/CD pipelines</li>
+</ul>
+<ul>
+<li>Maven</li>
+</ul>
+<ul>
+<li>Jenkins, GitHub Actions, or Azure DevOps</li>
+</ul>
+<ul>
+<li>Greate to have AWS, Azure, or GCP exposure</li>
+</ul>
+<h3>What we offer you:</h3>
+<h3><b>Looking to make a mark?</b></h3>
+<p>At Colt, you’ll make a difference. Because around here, we empower people. We don’t tell you what to do.</p>
+<p>Instead, we employ people we trust, who come together across the globe to create intelligent solutions.</p>
+<p>Our global teams are full of ambitious, driven people, all working together towards one shared purpose: to put the power of the digital universe in the hands of our customers wherever, whenever and however they want.</p>
+<p>We give our people the opportunity to inspire and lead teams, and work on projects that connect people, cities, businesses, and ideas. We want you to help us change the world, for the better.</p>
+<h3><b>Diversity and inclusion</b></h3>
+<ul>
+<li>Inclusion and valuing diversity of thought and experience are at the heart of our culture here at Colt. From day one, you’ll be encouraged to be yourself because we believe that’s what helps our people to thrive. We welcome people with diverse backgrounds and experiences, regardless of their gender identity or expression, sexual orientation, race, religion, disability, neurodiversity, age, marital status, pregnancy status, or place of birth.</li>
+</ul>
+<p>Most recently we have:</p>
+<ul>
+<li>Signed the UN Women Empowerment Principles which guide our Gender Action Plan</li>
+</ul>
+<ul>
+<li>Trained 60 (and growing) Colties to be Mental Health First Aiders</li>
+</ul>
+<ul>
+<li>Please speak with a member of our recruitment team if you require adjustments to our recruitment process to support you. For more information about our Inclusion and Diversity agenda, visit our [DEI pages](https://www.colt.net/about/inclusion-diversity/).</li>
+</ul>
+<h3>Benefits</h3>
+<p>Our benefits support you through all parts of life, for both physical and mental health.</p>
+<ul>
+<li>Flexible working hours and the option to work from home.</li>
+<li>Extensive induction program with experienced mentors and buddies.</li>
+<li>Opportunities for further development and educational opportunities.</li>
+<li>Global Family Leave Policy.</li>
+<li>Employee Assistance Program.</li>
+<li>Internal inclusion &amp; diversity employee networks.</li>
+</ul>
+<h3><b>A global network</b></h3>
+<ul>
+<li>When you join Colt you become part of our global network. We are proud of our colleagues and the stories and experience they bring – take a look at ‘Our People’ site including our Empowered Women in Tech.</li>
+</ul>
+<p><b>Job Segment:</b> Java, Developer, Application Developer, ERP, Database, Technology</p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b3162d13e32774706c726f9?src=adzuna]]></url>
+    <location><![CDATA[Bangalore, IN, IN]]></location>
+    <country><![CDATA[IN]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Colt DCS]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-12-27T19:11:13.427Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b3013b51c2c056ea2a81539]]></id>
     <title><![CDATA[Retail Sales & Service Consultant | Box Hill, Chadstone, Glen Waverley, Springvale]]></title>
     <description><![CDATA[<h3>What You'll Do</h3>
@@ -61742,6 +61918,75 @@
     <date><![CDATA[2026-11-25T19:43:23.594Z]]></date>
   </job>
   <job>
+    <id><![CDATA[6b073a5afaea67d9c31cc089]]></id>
+    <title><![CDATA[Senior AI Engineer]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6b073a5afaea67d9c31cc089?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-25T19:43:22.364Z]]></date>
+  </job>
+  <job>
     <id><![CDATA[6b0737e0947a77599c5c591a]]></id>
     <title><![CDATA[Transformation & Continuous Improvement Specialist]]></title>
     <description><![CDATA[<p>IND | Bangalore | 12/3, Bommasandra</p>
@@ -77908,6 +78153,75 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-11-16T20:34:35.561Z]]></date>
+  </job>
+  <job>
+    <id><![CDATA[6afb68cb79f6e413c4d2cd6a]]></id>
+    <title><![CDATA[Senior AI Engineer #AIDA]]></title>
+    <description><![CDATA[<p>Singapore, Singapore</p>
+<h3>Company</h3>
+<p>Singtel Group</p>
+<h3>Powering the Future with AIDA</h3>
+<p>To lead the next phase of our AI evolution, we’ve launched a new business unit AIDA – Artificial Intelligence &amp; Data Analytics – a strategic engine driving our transformation designed to scale our AI ambitions with precision and purpose. This marks a pivotal shift in how we operate, innovate, and serve to embed intelligence into every layer of our business.</p>
+<p>At Singtel, this is more than a technology upgrade. It’s a strategic transformation that redefines how value is created across the enterprise core—augmenting human capabilities and unlocking entirely new potential. It is a transformation journey by aligning people, platforms, and processes under one cohesive strategy. Our mission is to build AI literacy and foster a culture where intelligence empowers people.</p>
+<p>We welcome you to join us on a transformational journey that’s reshaping the telecommunications industry — and redefining what’s possible with AI at its core. Grow with us in a workplace that champions innovation, embraces agility, and puts human potential at the heart of everything we do.</p>
+<p>We are seeking a highly skilled AI Engineer to design, build, and scale AI and Agentic AI solutions that drive real business impact. You will collaborate closely with solution architects and Lead AI Engineers to translate requirements into robust AI-driven systems, ensuring solutions are secure, scalable, and production-ready.</p>
+<p>This role requires a strong balance of applied AI development, full stack (front end/backend) software engineer, R&amp;D curiosity, and operational ownership.</p>
+<h3>How you will make an impact</h3>
+<ul>
+<li>Build end-to-end AI Agentic applications using Agents SDK or equivalents, frontier Large Language Models, and node.js/python runtimes</li>
+</ul>
+<ul>
+<li>Develop and maintain integration of AI Agentic solutions with enterprise systems via MCPs, A2A, and related frameworks.</li>
+<li>Work with architects to understand requirements and define solution approaches, while partnering with software engineers for system integration.</li>
+<li>Enhance and maintain user interfaces for usability and continuous improvement across various Channels including Voice/Telephony, Web Messaging, Mobile Applications, and WhatsApp</li>
+</ul>
+<ul>
+<li>Design hybrid solutions combining backend, frontend, LLM, prompting, A2A for agentic integration, MCP, and human-in- the-loop workflows</li>
+</ul>
+<ul>
+<li>Maintain middleware components including SSO, authentication, and authorization mechanisms.</li>
+<li>Monitor production AI agents, track KPIs, and proactively resolve performance or reliability issues.</li>
+<li>Implement security best practices, establish fallback/backup strategies, and mitigate potential risks in AI solutions.</li>
+<li>Maintain and enhance existing solution with right and relevant AI capabilities across Enterprise, Consumer, IT, Networks and Corporate Functions domain.</li>
+<li>Support and optimize the marketplace recommender system, ensuring updated offers and business rules are integrated smoothly.</li>
+<li>Monitor, troubleshoot, and improve production pipelines, backend and frontend application and AI services for reliability, performance, and scalability.</li>
+<li>Stay up to date with the latest advancements in Agentic AI and conduct applied research to enrich internal capabilities.</li>
+<li>Apply software engineering standards, including modular code design, reproducibility, and rigorous testing.</li>
+<li>Faced new problems which does not exist a tested approach and requires some level of R&amp;D</li>
+</ul>
+<ul>
+<li>Balancing between process and approval management vs project timelines</li>
+</ul>
+<h3>Skills for Success</h3>
+<ul>
+<li>Bachelor’s or Master’s degree in Computer Science, Engineering, Data, AI/ML, or related field.</li>
+<li>5 years of proven experience developing and deploying software and AI solutions, with exposure to agentic AI frameworks.</li>
+<li>Proficient in Python, and/or TypeScript/nodejs, or functional languages</li>
+</ul>
+<ul>
+<li>Hands-on experience with Agents SDK, LangChain, or similar AI frameworks.</li>
+<li>Good knowledge in LLM integration and orchestration.</li>
+<li>Knowledge in prompt engineering.</li>
+<li>Experience with system integration - RESTful, gRPC, MCP a plus.</li>
+<li>Knowledge of middleware systems, including SSO and access control (OAuth2, JWT, etc.).</li>
+<li>Familiar with version control (GitHub, GitLab, Bitbucket).</li>
+<li>Exposure to cloud platforms (Azure, AWS, GCP preferred).</li>
+<li>Passion for applied R&amp;D, staying ahead of AI advancements, and bringing innovative ideas into production.</li>
+<li>Strong problem-solving ability, attention to detail, and ability to collaborate effectively across teams.</li>
+<li>Comfortable working in a cross-functional team (Software/AI engineers, data platform, business users).</li>
+<li>Experience in building secure, enterprise-grade integrations.</li>
+</ul>
+<h3>Are you ready to say hello to BIG Possibilities?</h3>
+<p><b>Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact.</b></p>]]></description>
+    <url><![CDATA[https://sourceo.io/jobs/6afb68cb79f6e413c4d2cd6a?src=adzuna]]></url>
+    <location><![CDATA[Singapore]]></location>
+    <country><![CDATA[SG]]></country>
+    <remote>1</remote>
+    <company><![CDATA[Singtel Digital InfraCo]]></company>
+    <category>2</category>
+    <contract_type>permanent</contract_type>
+    <contract_time>full_time</contract_time>
+    <date><![CDATA[2026-11-16T20:34:19.489Z]]></date>
   </job>
   <job>
     <id><![CDATA[6afb62bac1bad11c59ae1f89]]></id>
@@ -222210,127 +222524,5 @@
     <contract_type>permanent</contract_type>
     <contract_time>full_time</contract_time>
     <date><![CDATA[2026-09-10T03:52:31.326Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa2297f3d58d63d5d8c9652]]></id>
-    <title><![CDATA[Senior Manager - Manufacturing Engineering]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As the Senior Manager - Manufacturing Engineering at IN - NOVATEUR ELECTRICAL &amp; DIGITAL SYSTEMS PRIVATE LIMITED (NEDS), you will play a crucial role in driving our manufacturing operations and ensuring the successful launch of new products. Your expertise in engineering techniques and process design will be instrumental in optimizing our production processes and achieving our business goals.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Design and implement efficient manufacturing processes to enhance production output and product quality.</li>
-<li>Lead the industrialization process for new products, including budgeting, timeline management, plant layout design, machine installation, testing, and production rollout.</li>
-<li>Apply engineering techniques such as MOST and PMTS to optimize operational sequences and time standards.</li>
-<li>Collaborate with cross-functional teams and department heads to align manufacturing strategies with business objectives.</li>
-<li>Ensure compliance with industry regulations and maintain high standards of health, safety, and environmental practices.</li>
-<li>Manage change management processes effectively, adapting to evolving business needs and market trends.</li>
-<li>Stay updated with the latest advancements in manufacturing engineering and incorporate innovative solutions.</li>
-<li>Mentor and guide a team of manufacturing engineers, fostering a culture of continuous improvement.</li>
-<li>Analyze production data and identify areas for process improvement, cost reduction, and waste elimination.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Bachelor's degree in Engineering, preferably in Industrial Management or a related field.</li>
-<li>Minimum 10-15 years of relevant work experience, with at least 5 years of experience heading the ME function in a similar setup.</li>
-<li>Excellent knowledge of engineering processes, tools, and design, including fixtures design and assembly process.</li>
-<li>Proficiency in using engineering techniques like MOST and PMTS for process optimization.</li>
-<li>Strong business acumen and financial understanding to align manufacturing strategies with business goals.</li>
-<li>Proven track record of successfully managing complex manufacturing projects and teams.</li>
-<li>Excellent leadership, communication, and collaboration skills to influence and work effectively with diverse teams.</li>
-<li>Ability to manage multiple projects simultaneously and meet tight deadlines.</li>
-<li>Analytical mindset with problem-solving skills to identify and resolve manufacturing challenges.</li>
-<li>Willingness to stay updated with industry trends and best practices in manufacturing engineering.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa2297f3d58d63d5d8c9652?src=adzuna]]></url>
-    <location><![CDATA[Jalgaon, Maharashtra]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>12</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:52:31.191Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa2297fdaa15c1cecdaa5a6]]></id>
-    <title><![CDATA[Territory Manager - Sales (Trade)]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Territory Manager, you will be responsible for developing and executing sales strategies to achieve revenue targets. This role requires a strong understanding of the market and the ability to build and maintain relationships with key stakeholders. You will work closely with the sales team to ensure effective implementation of sales plans and provide support and guidance to achieve sales objectives.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Develop and implement sales strategies to penetrate and grow the assigned territory.</li>
-<li>Build and maintain strong relationships with key customers and stakeholders.</li>
-<li>Identify and target new business opportunities within the region.</li>
-<li>Monitor market trends and competitor activities to stay updated and adapt strategies.</li>
-<li>Provide regular sales reports and analysis to the management team.</li>
-<li>Collaborate with the marketing team to develop and execute promotional campaigns.</li>
-<li>Train and mentor the sales team on product knowledge and sales techniques.</li>
-<li>Ensure compliance with company policies and procedures in sales operations.</li>
-<li>Maintain a high level of professionalism and represent the company's brand.</li>
-<li>Achieve individual and team sales targets as per the defined KPIs.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>A minimum of 8 years of experience in channel sales, with a focus on secondary and primary sales.</li>
-<li>Proven track record of successful sales management and territory development.</li>
-<li>MBA or equivalent qualification in Sales, Marketing, or a related field.</li>
-<li>Strong knowledge of the Salem, Dhampur, Namakkal, Hosur, and Krishnagiri markets.</li>
-<li>Excellent communication and interpersonal skills for building relationships.</li>
-<li>Ability to work independently and manage a team effectively.</li>
-<li>Proficiency in sales analytics and data-driven decision-making.</li>
-<li>Familiarity with sales enablement tools and CRM systems.</li>
-<li>Willingness to travel within the assigned territory for business development.</li>
-<li>A results-driven and customer-centric approach to sales.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa2297fdaa15c1cecdaa5a6?src=adzuna]]></url>
-    <location><![CDATA[Coimbatore, Tamil Nadu]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:52:31.020Z]]></date>
-  </job>
-  <job>
-    <id><![CDATA[6aa22914cdc83059dd8fb670]]></id>
-    <title><![CDATA[Territory Manager - Sales]]></title>
-    <description><![CDATA[<h3>Job Description</h3>
-<p>As a Territory Manager - Sales in Sikar , you will play a crucial role in expanding our market presence and achieving sales targets. Your primary responsibility will be to develop and execute sales strategies to increase product awareness and drive sales in your assigned territory. This role offers an exciting opportunity to work with a dynamic team and make a significant impact on the company's success.</p>
-<h3>Responsibilities</h3>
-<ul>
-<li>Develop and implement sales plans to achieve quarterly and annual sales targets.</li>
-<li>Build and maintain strong relationships with key customers, distributors, and partners in the assigned territory.</li>
-<li>Identify and target new business opportunities to expand the customer base.</li>
-<li>Conduct market research and analysis to understand customer needs and industry trends.</li>
-<li>Provide product demonstrations and technical support to customers and partners.</li>
-<li>Collaborate with the marketing team to create and execute effective marketing campaigns.</li>
-<li>Monitor and analyze sales performance, providing regular reports and insights to the management team.</li>
-<li>Stay updated with industry developments and competitor activities to ensure a competitive edge.</li>
-<li>Ensure compliance with company policies and procedures, including health and safety regulations.</li>
-<li>Travel within the assigned territory as required to meet customers and attend industry events.</li>
-</ul>
-<h3>Qualifications</h3>
-<ul>
-<li>Minimum graduate degree in a relevant field (e.g., Business, Marketing, Sales, or Engineering).</li>
-<li>At least 4-5 years of trade sales experience, preferably in the electrical or digital systems industry.</li>
-<li>Strong knowledge of sales strategies and techniques, with a proven track record of achieving sales targets.</li>
-<li>Excellent communication and interpersonal skills, with the ability to build rapport and negotiate effectively.</li>
-<li>Proficiency in using Microsoft Office and basic computer skills.</li>
-<li>Comfortable with frequent travel within the assigned territory.</li>
-<li>Ability to work independently and manage a diverse range of tasks and responsibilities.</li>
-<li>Analytical mindset with the ability to interpret data and make informed decisions.</li>
-<li>Strong organizational skills and attention to detail.</li>
-<li>A self-motivated and results-driven approach to work.</li>
-</ul>]]></description>
-    <url><![CDATA[https://sourceo.io/jobs/6aa22914cdc83059dd8fb670?src=adzuna]]></url>
-    <location><![CDATA[Sikar, Rajasthan]]></location>
-    <country><![CDATA[IN]]></country>
-    <remote>0</remote>
-    <company><![CDATA[Legrand]]></company>
-    <category>3</category>
-    <contract_type>permanent</contract_type>
-    <contract_time>full_time</contract_time>
-    <date><![CDATA[2026-09-10T03:50:44.520Z]]></date>
   </job>
 </jobs>
